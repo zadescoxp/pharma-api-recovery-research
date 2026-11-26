@@ -1,0 +1,6 @@
+# Large raw file (>100 MB, GitHub limit) — fetch with knowledge_base/scripts/fetch_hf.sh
+knowledge_base/data/raw/hf/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store

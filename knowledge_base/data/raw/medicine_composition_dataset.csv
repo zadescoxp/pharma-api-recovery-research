@@ -1,0 +1,20 @@
+﻿ID,Medicine,Use,Active_Composition,Formula,Typical_Shelf_Life_Months,Stays_Unaltered_After_Expiry,What_Degrades,Plant_Nutrient_Relevance,Reuse_Suitability,Caution
+1,Calcium carbonate,Antacid / calcium supplement,Calcium carbonate,CaCO3,36,Ca2+ and carbonate (very stable inorganic),Almost nothing; binders may soften,Calcium source; raises soil pH,Good,Best for acidic soil
+2,Ferrous sulfate,Iron supplement,Ferrous sulfate,FeSO4,24,Iron and sulfate,Fe2+ partly oxidizes to Fe3+; tablet coating breaks down,Iron and sulfur micronutrients,Good (small amounts),Use only for iron deficiency
+3,Zinc sulfate,Dispersible zinc tablets,Zinc sulfate,ZnSO4,30,Zinc and sulfate,Little,Zinc micronutrient,Good (very small amounts),Excess zinc is toxic to plants
+4,Magnesium hydroxide,Milk of magnesia,Magnesium hydroxide,Mg(OH)2,36,Magnesium,Suspension may separate,Magnesium source; liming effect,Good,Raises soil pH
+5,Magnesium sulfate,Epsom salt / injection,Magnesium sulfate,MgSO4,48,Magnesium and sulfate,Nothing significant,Magnesium and sulfur,Very good,Injection-grade must be sterile-waste handled first
+6,Potassium chloride,Oral solution / tablets,Potassium chloride,KCl,36,Potassium and chloride,Nothing significant,Potassium source,Good,Chloride can harm sensitive crops
+7,Oral rehydration salts (ORS),Rehydration,"NaCl, KCl, sodium citrate, glucose",NaCl/KCl/C6H5Na3O7/C6H12O6,24,"Na, K, Cl, citrate",Glucose clumps and may ferment,Small K contribution,Poor,Sodium builds up in soil
+8,Sodium bicarbonate,Antacid,Sodium bicarbonate,NaHCO3,36,Na+ and bicarbonate,Slowly loses CO2,None useful,Not recommended,Sodium harms soil structure
+9,Aluminium hydroxide,Antacid,Aluminium hydroxide,Al(OH)3,36,Aluminium,Nothing significant,None,Not recommended,Al is toxic to plants in acidic soil
+10,Paracetamol,Analgesic / antipyretic,Paracetamol,C8H9NO2,36,Core molecule fairly stable,Slow hydrolysis to 4-aminophenol,Contains N but not usable as nutrient,Not suitable,Ecotoxic
+11,Ibuprofen,NSAID,Ibuprofen,C13H18O2,36,Core molecule,Slow oxidation,None,Not suitable,Bioactive; aquatic toxicity
+12,Metformin,Antidiabetic,Metformin hydrochloride,C4H11N5,30,Core molecule,Minimal,N-rich but bioactive,Not suitable,Persists in water and soil
+13,Amoxicillin,Antibiotic,Amoxicillin,C16H19N3O5S,24,Little,Beta-lactam ring hydrolyzes,None,Never reuse,Residues drive antibiotic resistance
+14,Vitamin C,Supplement,Ascorbic acid,C6H8O6,30,Carbon skeleton only,Oxidizes to dehydroascorbic acid,Negligible,Compostable (tiny amounts),Minimal value
+15,Folic acid / B-complex,Supplement,Folic acid and B vitamins,C19H19N7O6,24,Partly,Light and moisture degrade it,Minor N,Compostable (tiny amounts),Minimal value
+16,Starch / lactose / MCC,Excipient (filler),"Starch, lactose, microcrystalline cellulose",(C6H10O5)n / C12H22O11,N/A,Stable if dry,Moisture causes microbial growth,Carbon source,Compostable,Biodegradable
+17,Magnesium stearate,Excipient (lubricant),Magnesium stearate,Mg(C18H35O2)2,N/A,Stable,Little,Contains Mg,Compostable,Tiny quantities
+18,Talc,Excipient (glidant),Magnesium silicate,Mg3Si4O10(OH)2,N/A,Very stable,Nothing,Inert,Inert,Adds no nutrient
+19,Titanium dioxide,Excipient (coating),Titanium dioxide,TiO2,N/A,Very stable,Nothing,Inert,Not useful,Persists in environment
