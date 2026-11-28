@@ -4,3 +4,9 @@ __pycache__/
 *.pyc
 .ipynb_checkpoints/
 .DS_Store
+# Large generated datasets
+identification/data/processed/india_products_normalized.csv
+# Generated OCR outputs
+identification/ocr/output/
+# Python environment
+.venv/
