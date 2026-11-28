@@ -48,7 +48,7 @@ async function main() {
     `${baseUrl}/api/records/${encodeURIComponent(record.record_id)}/verify`,
   ).then((response) => response.json());
   process.stdout.write(`verification ${verification.valid ? "PASS" : "FAIL"}\n`);
-  process.stdout.write(`dashboard ${baseUrl}/?record_id=${record.record_id}\n`);
+  process.stdout.write(`record API ${baseUrl}/api/records/${encodeURIComponent(record.record_id)}\n`);
 }
 
 main().catch((error) => {

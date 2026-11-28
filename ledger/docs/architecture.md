@@ -13,8 +13,8 @@ flowchart LR
     H --> SC[MedicineLifecycleLedger contract]
     H --> OS[(Controlled off-chain JSONL in prototype)]
     SC --> EV[(Consortium EVM event log)]
-    OS --> UI[Lifecycle dashboard + verifier]
-    EV --> UI
+    OS --> Verify[Lifecycle history and verification API]
+    EV --> Verify
 ```
 
 The API receives the shared record, validates stage-specific fields, removes the top-level

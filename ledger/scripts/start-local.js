@@ -36,7 +36,7 @@ async function main() {
   app.listen(port, () => {
     process.stdout.write(`Local permissioned EVM started in-process.\n`);
     process.stdout.write(`Contract: ${contract.target}\n`);
-    process.stdout.write(`API and dashboard: http://127.0.0.1:${port}\n`);
+    process.stdout.write(`Ledger API: http://127.0.0.1:${port}\n`);
     process.stdout.write("Local mode disables API keys; the contract still enforces roles.\n");
   });
 }

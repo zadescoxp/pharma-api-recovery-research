@@ -39,6 +39,11 @@ describe("ledger REST API", function () {
     await fs.rm(temporaryDirectory, { recursive: true, force: true });
   });
 
+  it("serves the API without a frontend at the root URL", async function () {
+    await request(app).get("/").expect(404);
+    await request(app).get("/api/health").expect(200);
+  });
+
   it("writes, reads and verifies a collected record", async function () {
     const record = {
       record_id: "api-record-1",

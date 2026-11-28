@@ -8,7 +8,6 @@ This folder completes the P3 module for the expired-medicine API reuse framework
 - REST API that canonicalizes the team's shared record, writes its SHA-256 hash,
   and returns the transaction receipt;
 - append-only local off-chain event store and on-chain/off-chain integrity check;
-- small browser dashboard for writing and viewing one item's lifecycle;
 - repeatable 10,000-record load test with latency, throughput, gas, and lifecycle cost;
 - architecture, security, paper draft, and team-integration documentation.
 
@@ -35,7 +34,7 @@ npm run dev
 ```
 
 `npm run dev` starts an ephemeral local EVM, deploys the contract, grants the development
-wallet all six operational roles, and serves both the API and dashboard at
+wallet all six operational roles, and serves the REST API at
 <http://127.0.0.1:3000>. Local mode disables API keys; Solidity role checks remain active.
 
 In a second terminal, exercise the full recovery path:
@@ -117,9 +116,9 @@ stateDiagram-v2
 2. Copy `.env.example` to `.env` and use dedicated development secrets.
 3. Deploy with `npm run deploy:local` (or `npx hardhat run scripts/deploy.js --network external`).
 4. Put the deployed address in `CONTRACT_ADDRESS`, then run `npm run api`.
-5. Set `AUTH_DISABLED=false`, configure `AUDITOR_API_KEY` and an explicit `CORS_ORIGIN`,
-   and use separate writer keys and, in production, separate role wallets
-   or signer services backed by a KMS/HSM.
+5. Set `AUTH_DISABLED=false`, configure `AUDITOR_API_KEY`, and use separate writer keys.
+   Configure `CORS_ORIGIN` only for a cross-origin browser client. In production, use
+   separate role wallets or signer services backed by a KMS/HSM.
 
 Never commit `.env`, production private keys, patient data, pricing data, or the runtime
 event store. A real consortium deployment must add TLS, institutional identity enrollment,
@@ -130,7 +129,6 @@ backups, retention rules, key rotation, monitoring, and independent contract rev
 ```text
 contracts/   Solidity ledger and access control
 src/         API, hashing, validation, authentication, and off-chain store
-dashboard/   Lifecycle web interface
 scripts/     Deployment, demo, and load-test runners
 test/        Contract, canonical-hash, and API tests
 docs/        Architecture, OpenAPI, paper draft, and team workflow

@@ -12,11 +12,11 @@ https://claude.ai/artifact/FKdVqcbKZzaLMiS6r1g8VL
 ## Team
 - P1: OCR identification, dataset matching, integration, final paper editor
 - P2: knowledge base + hazard gate + feasibility score + routing
-- **P3 (current assignment): blockchain ledger, REST API, dashboard, load tests**
+- **P3 (current assignment): blockchain ledger, REST API, load tests**
 
 ## Current P3 scope
 The implemented P3 module is in `ledger/`. It owns the role-controlled lifecycle contract,
-canonical shared-record hashing, REST interface, off-chain integrity verification, dashboard,
+canonical shared-record hashing, REST interface, off-chain integrity verification,
 10,000-record load test, and traceability/security paper draft. See `ledger/README.md` and
 `ledger/ROLE_AND_TEAM_WORKFLOW.md`.
 

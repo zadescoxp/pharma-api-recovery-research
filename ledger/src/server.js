@@ -16,5 +16,5 @@ const app = createApp({
 });
 
 app.listen(port, () => {
-  process.stdout.write(`Ledger API and dashboard: http://127.0.0.1:${port}\n`);
+  process.stdout.write(`Ledger API: http://127.0.0.1:${port}\n`);
 });

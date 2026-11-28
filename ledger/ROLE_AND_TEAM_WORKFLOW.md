@@ -11,7 +11,7 @@ Your deliverables are:
 
 1. the lifecycle smart contract and role permissions;
 2. the REST API used by P1 and P2;
-3. the dashboard that shows one item's complete history;
+3. the API endpoint that returns one item's complete history;
 4. integrity verification between the off-chain record and on-chain hash;
 5. load-test numbers for latency, throughput, and gas per lifecycle;
 6. the traceability-ledger, security, architecture, and evaluation text for the paper.
@@ -72,7 +72,7 @@ is a production consortium.
 |---|---|---|
 | 1 | Freeze chain choice, shared record, stages, roles, hash boundary | Confirm fields/routes with P1 and P2 |
 | 2–3 | Contract, tests, API, integrity verifier | Give P1 the OpenAPI file and example; test P2's gated payload |
-| 4 | Dashboard and integrated record run | P1 runs one item through all three modules; fix schema mismatches only |
+| 4 | Integrated record run and history check | P1 runs one item through all three modules |
 | 5 | 10,000-record benchmark and result tables | Share JSON/Markdown results so P1 can use exact numbers |
 | 5–6 | Write traceability, security, architecture, evaluation | P2 supplies shared references; P1 edits for one voice |
 | 7 | Reproduce from a clean checkout | Give P1 commands, limitations, and figure/table captions |
@@ -83,7 +83,7 @@ is a production consortium.
 > gate, feasibility score, and route. My API canonicalizes each version of that shared
 > record, stores its SHA-256 hash on a role-controlled EVM ledger, and returns the
 > transaction receipt. The full record stays off-chain, so patient or pricing data is not
-> exposed. The dashboard reconstructs the lifecycle, and the verifier proves that stored
+> exposed. The API returns the lifecycle history, and the verifier checks that stored
 > snapshots still match the on-chain events. I evaluate this layer on 10,000 simulated
 > records and report confirmation latency, throughput, gas, and the cost of each valid
 > lifecycle branch.
@@ -91,7 +91,7 @@ is a production consortium.
 ## What is complete and what still needs team input
 
 Complete in this folder: chain decision, contract, roles, transitions, REST API, canonical
-hashing, local event store, verifier, dashboard, automated tests, load-test runner,
+hashing, local event store, verifier, automated tests, load-test runner,
 architecture/security description, and paper-section draft.
 
 Team-dependent work: P1 must call the API from the integrated pipeline; P2 must confirm
