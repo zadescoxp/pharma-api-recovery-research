@@ -1,0 +1,50 @@
+{
+  "record_id": "demo-record-001",
+  "collection": {
+    "site_id": "TB-PUNE-014",
+    "collected_at": "2026-12-01T10:30:00Z",
+    "units_collected": 30
+  },
+  "identification": {
+    "ocr_text": {
+      "name": "Glycomet 500",
+      "batch": "GM2309",
+      "expiry": "2025-08"
+    },
+    "matched_product_id": 112233,
+    "match_confidence": 0.94,
+    "apis": [
+      {
+        "name": "metformin",
+        "pubchem_cid": 4091,
+        "atc": "A10BA02",
+        "strength_mg": 500
+      }
+    ],
+    "dosage_form": "tablet"
+  },
+  "assessment": {
+    "gate": {
+      "passed": true,
+      "reason": null
+    },
+    "feasibility_score": 0.71,
+    "route": "recover_and_purify",
+    "evidence_ids": [
+      "S0731708525004315"
+    ]
+  },
+  "quantities": {
+    "units_tested": 5,
+    "units_recovered": 20,
+    "units_left": 5
+  },
+  "destination": {
+    "type": "reference_standard",
+    "receiver_id": "LAB-07"
+  },
+  "ledger": {
+    "tx_hashes": [],
+    "record_hash": null
+  }
+}
