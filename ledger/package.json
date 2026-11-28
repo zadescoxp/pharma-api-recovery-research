@@ -1,0 +1,32 @@
+{
+  "name": "expired-medicine-lifecycle-ledger",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Permissioned EVM lifecycle ledger for the expired-medicine API reuse framework",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "deploy:local": "hardhat run scripts/deploy.js --network localhost",
+    "api": "node src/server.js",
+    "dev": "hardhat run scripts/start-local.js",
+    "demo": "node scripts/demo-record.js",
+    "load:test": "hardhat run scripts/load-test.js"
+  },
+  "dependencies": {
+    "canonicalize": "^2.1.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "ethers": "^6.13.5",
+    "express": "^4.21.2",
+    "helmet": "^8.0.0"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "hardhat": "^2.22.18",
+    "solc": "0.8.24",
+    "supertest": "^7.0.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
