@@ -1,0 +1,125 @@
+openapi: 3.0.3
+info:
+  title: Expired-Medicine Lifecycle Ledger API
+  version: 1.0.0
+  description: Hashes the team's shared record and appends authorized lifecycle events.
+servers:
+  - url: http://127.0.0.1:3000
+paths:
+  /api/health:
+    get:
+      summary: Check the API, chain, and contract connection
+      responses:
+        "200":
+          description: Healthy
+  /api/config:
+    get:
+      summary: List fixed stages, stage roles, and reuse routes
+      responses:
+        "200":
+          description: Configuration
+  /api/records/{recordId}/events:
+    post:
+      summary: Append one lifecycle stage
+      security:
+        - RoleApiKey: []
+      parameters:
+        - $ref: "#/components/parameters/RecordId"
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [stage, record]
+              properties:
+                stage:
+                  $ref: "#/components/schemas/Stage"
+                record:
+                  $ref: "#/components/schemas/SharedRecord"
+      responses:
+        "201":
+          description: Transaction confirmed and snapshot stored
+        "400":
+          description: Invalid stage or shared record
+        "403":
+          description: Missing or invalid role credential
+        "500":
+          description: Contract transaction failed
+  /api/records/{recordId}:
+    get:
+      summary: Return current contract state and stored snapshots
+      security:
+        - AuditorApiKey: []
+      parameters:
+        - $ref: "#/components/parameters/RecordId"
+      responses:
+        "200":
+          description: Record lifecycle
+        "404":
+          description: Record not found
+  /api/records/{recordId}/verify:
+    get:
+      summary: Recompute snapshot hashes and compare them with contract events
+      security:
+        - AuditorApiKey: []
+      parameters:
+        - $ref: "#/components/parameters/RecordId"
+      responses:
+        "200":
+          description: Every stored and on-chain hash matches
+        "409":
+          description: Integrity or event-count mismatch
+components:
+  securitySchemes:
+    RoleApiKey:
+      type: apiKey
+      in: header
+      name: x-api-key
+    AuditorApiKey:
+      type: apiKey
+      in: header
+      name: x-api-key
+  parameters:
+    RecordId:
+      in: path
+      name: recordId
+      required: true
+      schema:
+        type: string
+      description: Must exactly equal record.record_id in a write request.
+  schemas:
+    Stage:
+      type: string
+      enum: [collected, identified, gated, tested, recovered, dispatched, disposed]
+    SharedRecord:
+      type: object
+      required: [record_id, collection]
+      properties:
+        record_id:
+          type: string
+        collection:
+          type: object
+          required: [units_collected]
+          properties:
+            site_id: { type: string }
+            collected_at: { type: string, format: date-time }
+            units_collected: { type: integer, minimum: 1 }
+        identification:
+          type: object
+          description: Required from the identified stage onward.
+        assessment:
+          type: object
+          description: Required from the gated stage onward.
+        quantities:
+          type: object
+          properties:
+            units_tested: { type: integer, minimum: 0 }
+            units_recovered: { type: integer, minimum: 0 }
+            units_left: { type: integer, minimum: 0 }
+        destination:
+          type: object
+          description: type and receiver_id are required for dispatched.
+        ledger:
+          type: object
+          description: Receipt metadata; excluded from the canonical record hash.
