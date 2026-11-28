@@ -1,0 +1,96 @@
+{
+  "generated_at": "2026-11-28T18:14:36.772Z",
+  "environment": {
+    "network": "hardhat",
+    "chain_id": 31337,
+    "node_version": "v22.19.0",
+    "contract_address": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+    "note": "Hardhat in-process development EVM; not a production network benchmark"
+  },
+  "bulk_collection": {
+    "records": 10000,
+    "batch_size": 50,
+    "transactions": 200,
+    "duration_seconds": 1.354592792,
+    "throughput_records_per_second": 7382.292345757587,
+    "latency_ms": {
+      "mean": 4.360359985000001,
+      "p50": 4.310959000000025,
+      "p95": 5.332999999999856,
+      "max": 7.904875000000175
+    },
+    "gas": {
+      "total": 522455380,
+      "mean_per_record": 52245.538,
+      "development_chain_fee_wei": "530369160182896024"
+    }
+  },
+  "lifecycle_cost": {
+    "recovery_and_dispatch": {
+      "event_count": 6,
+      "total_gas": 289446,
+      "total_fee_wei": "289446002315568",
+      "mean_event_latency_ms": 0.4744859999999562,
+      "events": [
+        {
+          "latency_ms": 0.6331250000000637,
+          "gas_used": 75952,
+          "fee_wei": "75952000607616"
+        },
+        {
+          "latency_ms": 0.47699999999986176,
+          "gas_used": 42478,
+          "fee_wei": "42478000339824"
+        },
+        {
+          "latency_ms": 0.4471249999999145,
+          "gas_used": 42576,
+          "fee_wei": "42576000340608"
+        },
+        {
+          "latency_ms": 0.4286250000000109,
+          "gas_used": 42712,
+          "fee_wei": "42712000341696"
+        },
+        {
+          "latency_ms": 0.4312079999999696,
+          "gas_used": 42809,
+          "fee_wei": "42809000342472"
+        },
+        {
+          "latency_ms": 0.42983299999991686,
+          "gas_used": 42919,
+          "fee_wei": "42919000343352"
+        }
+      ]
+    },
+    "gated_disposal": {
+      "event_count": 4,
+      "total_gas": 203889,
+      "total_fee_wei": "203889001631112",
+      "mean_event_latency_ms": 0.44966674999994893,
+      "events": [
+        {
+          "latency_ms": 0.4326669999998103,
+          "gas_used": 75952,
+          "fee_wei": "75952000607616"
+        },
+        {
+          "latency_ms": 0.4450000000001637,
+          "gas_used": 42478,
+          "fee_wei": "42478000339824"
+        },
+        {
+          "latency_ms": 0.47129199999994853,
+          "gas_used": 42576,
+          "fee_wei": "42576000340608"
+        },
+        {
+          "latency_ms": 0.4497079999998732,
+          "gas_used": 42883,
+          "fee_wei": "42883000343064"
+        }
+      ]
+    }
+  }
+}
