@@ -1,0 +1,73 @@
+{
+  "source": "knowledge_base/data/raw/A_Z_medicines_dataset_of_India.csv",
+  "duplicate_note": "The audit identifies indian_medicine_data.csv as a duplicate (line endings differ); it is absent from the workspace. The only India catalog ingested was A_Z_medicines_dataset_of_India.csv. The raw source was retained unchanged.",
+  "rows": {
+    "input_rows": 253973,
+    "products_written": 253973,
+    "products_with_two_source_slots": 112171,
+    "distinct_product_ids": 253973,
+    "duplicate_ids_removed": 0,
+    "duplicate_records_removed": 0
+  },
+  "dosage_form_counts": {
+    "tablet": 152601,
+    "syrup": 13367,
+    "cream": 5082,
+    "oral suspension": 8123,
+    "capsule": 22251,
+    "spray": 669,
+    "solution": 1229,
+    "injection": 32225,
+    "lozenge": 29,
+    "inhalation": 130,
+    "dry syrup": 4907,
+    "drops": 5756,
+    "kit": 241,
+    "gel": 1706,
+    "lotion": 1035,
+    "ointment": 1667,
+    "paint": 42,
+    "infusion": 772,
+    "powder": 586,
+    "liquid": 166,
+    "soap": 527,
+    "suppository": 125,
+    "paste": 34,
+    "shampoo": 270,
+    "rinse": 201,
+    "oral solution": 5,
+    "emulsion": 16,
+    "gummy": 2,
+    "patch": 61,
+    "elixir": 4,
+    "strip": 59,
+    "pen": 3,
+    "nebuliser": 1,
+    "cartridge": 2,
+    "foam": 9,
+    "enema": 7,
+    "serum": 10,
+    "inhalation device": 23,
+    "film": 4,
+    "device": 5,
+    "dressing": 2,
+    "gum": 17,
+    "bar": 2
+  },
+  "ingredient_count_per_product": {
+    "2": 112171,
+    "1": 141802
+  },
+  "strength_parse_status_counts": {
+    "parsed": 358420,
+    "parsed_with_qualifier": 2328,
+    "not_reported": 5377,
+    "unparsed": 19
+  },
+  "limitations": [
+    "The source has at most two composition slots; composition_complete is unknown, not assumed true.",
+    "API names are whitespace-normalized and case-folded, not chemically synonym-normalized or CID-mapped.",
+    "Strength values retain source units; percentages, IU and concentration denominators are not converted.",
+    "Dosage form is inferred by transparent keyword rules from pack-size label and product name."
+  ]
+}
