@@ -1,4 +1,4 @@
-# Expired-Medicine API Reuse Framework — P2 workspace
+# Expired-Medicine API Reuse Framework — shared workspace
 
 ## What this project is
 A framework paper (no lab experiments) for reusing active pharmaceutical ingredients (APIs)
@@ -11,10 +11,16 @@ https://claude.ai/artifact/FKdVqcbKZzaLMiS6r1g8VL
 
 ## Team
 - P1: OCR identification, dataset matching, integration, final paper editor
-- **P2 (me): knowledge base + hazard gate + feasibility score + routing**
-- P3: blockchain ledger, REST API, dashboard, load tests
+- P2: knowledge base + hazard gate + feasibility score + routing
+- **P3 (current assignment): blockchain ledger, REST API, dashboard, load tests**
 
-## My scope (P2)
+## Current P3 scope
+The implemented P3 module is in `ledger/`. It owns the role-controlled lifecycle contract,
+canonical shared-record hashing, REST interface, off-chain integrity verification, dashboard,
+10,000-record load test, and traceability/security paper draft. See `ledger/README.md` and
+`ledger/ROLE_AND_TEAM_WORKFLOW.md`.
+
+## P2 scope
 1. Normalise all 1,710 API names in the India dataset to PubChem CIDs and WHO ATC codes
    (fix spellings: Amoxycillin→Amoxicillin, sulphate→sulfate, etc.).
 2. Build the reuse knowledge base for the top 50 APIs (they cover 60.7% of products), graded A/B/C.

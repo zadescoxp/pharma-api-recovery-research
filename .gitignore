@@ -10,3 +10,13 @@ identification/data/processed/india_products_normalized.csv
 identification/ocr/output/
 # Python environment
 .venv/
+
+# Blockchain ledger build/runtime artifacts
+ledger/.env
+ledger/node_modules/
+ledger/artifacts/
+ledger/cache/
+ledger/coverage/
+ledger/data/events.jsonl
+ledger/deployments/localhost.json
+ledger/deployments/hardhat.json
