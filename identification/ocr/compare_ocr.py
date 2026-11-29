@@ -2,6 +2,7 @@
 import cv2
 import pytesseract
 import pandas as pd
+import tempfile
 
 from pathlib import Path
 from paddleocr import PaddleOCR
@@ -30,6 +31,28 @@ paddle_ocr = PaddleOCR(
     use_textline_orientation=False
 )
 
+
+def prepare_ocr_image(image):
+    """Upscale and improve local contrast for small package print."""
+    height, width = image.shape[:2]
+    enlarged = cv2.resize(
+        image, (width * 2, height * 2), interpolation=cv2.INTER_CUBIC
+    )
+    lab = cv2.cvtColor(enlarged, cv2.COLOR_BGR2LAB)
+    lightness, a_channel, b_channel = cv2.split(lab)
+    lightness = cv2.createCLAHE(clipLimit=2.0, tileGridSize=(8, 8)).apply(lightness)
+    enhanced = cv2.cvtColor(
+        cv2.merge((lightness, a_channel, b_channel)), cv2.COLOR_LAB2BGR
+    )
+    return cv2.addWeighted(enhanced, 1.35, cv2.GaussianBlur(enhanced, (0, 0), 2), -0.35, 0)
+
+
+def paddle_text_from_results(results):
+    lines = []
+    for result in results:
+        lines.extend(result["rec_texts"])
+    return "\n".join(lines)
+
 # Load ground truth
 df = pd.read_csv(GROUND_TRUTH).fillna("")
 
@@ -56,22 +79,37 @@ for _, row in df.iterrows():
     print(f"Processing: {filename}")
 
     image = cv2.imread(str(image_path))
+    if image is None:
+        print(f"Could not read image: {filename}")
+        continue
+    enhanced_image = prepare_ocr_image(image)
 
-    # Tesseract OCR
-    tess_text = pytesseract.image_to_string(
-        image,
-        lang="eng"
+    # Keep both original and enhanced reads; field extraction can use agreement
+    # across these independent OCR passes.
+    tess_original = pytesseract.image_to_string(image, lang="eng", config="--psm 11")
+    tess_enhanced = pytesseract.image_to_string(
+        enhanced_image, lang="eng", config="--psm 6"
     )
+    tess_text = f"{tess_original}\n{tess_enhanced}"
 
-    # PaddleOCR
-    paddle_results = paddle_ocr.predict(str(image_path))
-
-    paddle_text = []
-
-    for result in paddle_results:
-        paddle_text.extend(result["rec_texts"])
-
-    paddle_text = " ".join(paddle_text)
+    with tempfile.NamedTemporaryFile(suffix=".png", delete=False) as temp_file:
+        paddle_image_path = Path(temp_file.name)
+    try:
+        # Re-encode through OpenCV to a canonical PNG. PaddleX's decoder can fail
+        # on some source JPEGs even when OpenCV and Tesseract read them correctly.
+        if not cv2.imwrite(str(paddle_image_path), image):
+            raise OSError(f"Could not prepare PaddleOCR input for {filename}")
+        # Keep PaddleOCR to one inference per image to limit runtime and memory
+        # pressure from its static inference backend.
+        paddle_text = paddle_text_from_results(
+            paddle_ocr.predict(str(paddle_image_path))
+        )
+    except Exception as error:
+        # A PaddleX runtime failure on one image should not stop the full batch.
+        print(f"PaddleOCR failed for {filename}: {error}")
+        paddle_text = ""
+    finally:
+        paddle_image_path.unlink(missing_ok=True)
 
     # Store results
     results.append({
