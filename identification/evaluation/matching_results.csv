@@ -1,0 +1,790 @@
+﻿image_filename,actual_product_id,extracted_medicine_name,raw_ocr_text,top_candidates_json,top1_product_id,top1_product_name,top1_similarity_score,top1_dosage_form,top1_api_composition_json,top2_product_id,top2_product_name,top2_similarity_score,top2_dosage_form,top2_api_composition_json,top3_product_id,top3_product_name,top3_similarity_score,top3_dosage_form,top3_api_composition_json,prediction_error
+tab_1000_jpg.rf.1850a1c82eaa61a0337913fb524a89b6.jpg,35166,Cefuroxime Axetil,"Tablets IP 5
+from light & moisture
+Storage: Store below 25°C Portected
+Dosage( As directed by the Physiciao.
+Keap all medicines out of reach of
+Colour: Titanium Dioxide IP
+children.
+Excipients
+Eq, to Cefuroxime
+Composition:
+Celuroxime Axetil IP
+Cefaprime-500
+Nit to be mond hy fetall wiijeuil afe pe
+SCHEOULE HPAFUCPIPTION DRUD-
+Each flm-coated tablet contains
+Composition:
+Tablets IP 500 mg
+Cefaprime-500
+Cefuroxime Axetil
+coated tablet contains
+P-200
+500 mg
+P9-900
+-200
+q.s.
+500
+Leeford
+Mfg. Lic. No.: L/20/2426/MB
+Leeford Healthcare Ltd.
+Mig.Lic No. L/20/2426/MB
+Cefaprone-500
+Gealord in
+0207
+BATCHNO.LPL
+22262
+M.R.P.Rs.240.00
+MFG.DATENOV.2022
+PER 4 TABS.
+TAXES
+INCLOFALLT
+EXPIRYDATEOCT.2024","[{""rank"": 1, ""product_id"": ""94524"", ""product_name"": ""Genericart Cefuroxime Axetil 250mg Tablet"", ""similarity_score"": 0.756, ""dosage_form"": ""tablet"", ""api_composition"": [{""api_name"": ""Cefuroxime"", ""strength"": {""raw"": ""250mg"", ""value"": ""250"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}], ""composition_complete"": ""unknown""}, {""rank"": 2, ""product_id"": ""34976"", ""product_name"": ""Cefuroxime Sodium 750mg Injection"", ""similarity_score"": 0.706, ""dosage_form"": ""injection"", ""api_composition"": [{""api_name"": ""Cefuroxime"", ""strength"": {""raw"": ""750mg"", ""value"": ""750"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}], ""composition_complete"": ""unknown""}, {""rank"": 3, ""product_id"": ""44775"", ""product_name"": ""Cefuroxil 500mg Tablet"", ""similarity_score"": 0.692, ""dosage_form"": ""tablet"", ""api_composition"": [{""api_name"": ""Cefuroxime"", ""strength"": {""raw"": ""500mg"", ""value"": ""500"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}], ""composition_complete"": ""unknown""}]",94524,Genericart Cefuroxime Axetil 250mg Tablet,0.756,tablet,"[{""api_name"": ""Cefuroxime"", ""strength"": {""raw"": ""250mg"", ""value"": ""250"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}]",34976,Cefuroxime Sodium 750mg Injection,0.706,injection,"[{""api_name"": ""Cefuroxime"", ""strength"": {""raw"": ""750mg"", ""value"": ""750"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}]",44775,Cefuroxil 500mg Tablet,0.692,tablet,"[{""api_name"": ""Cefuroxime"", ""strength"": {""raw"": ""500mg"", ""value"": ""500"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}]",
+tab_1001_jpg.rf.14385dd37679ae15ecf022e2dc3351b8.jpg,35301,Cardiozen-FB Ru- Cardlozen-FB,"Cardlozen-FB
+Dosage: As directed by the Physician.
+Colour: Titanium Dioxide IP
+Excipients
+Fenofibrate IP
+Eq. to Atorvastatin
+Atorvastatin Calcium IP
+Each film coated tablet contains:
+Composition:
+Cardiozen-FB Ru- Cardlozen-FB
+Dosage: As directed by the Physician.
+Cardiozen-FB
+okcaian-w Cardlozen-FB
+160 mg
+10 mg
+q.s.
+risk factor for development of renal failure
+conditions that may suggests myopathy or serve as
+Warning:Withrold Atorvastatin in any accute serious
+of children
+Keep all medicines out of reach
+Protect from direct sunlight.
+Store in a cool, dry and dark place.
+SCHEDULE H PRESCRIPTION DRUG-CAUTION
+Storage:
+nisk factor for development of renal failure
+condmons thar may suggests myopathy or serve as
+Not to be soild by retail without the prescription
+of a Registered Medical Practitioner.
+Fenofibrate
+wRaknd-yo Cardlozen-FB
+PR- Cardiozen-F8
+Consumer Care (Toll Free No.)
+Email: customercare@leeforc.in
+Visit us at: www.leeford.in
+Distt. Solan 173205 (H.P.)
+Phase-II, Vill. Thana, Tehsil Baddi
+At: Plot No. 79-A & 79-B, EPIP
+Leeford Healthcare Ltd.
+Manufactured by
+Lesfoced
+Mfg. Lic. No.:L/17/2023/MNB&
+1800-180-2322
+1800-180-2322
+Censumer Care (Toll Free Noy
+Email:customercare@leeford
+Tablets
+L/17/2024015
+8906032959465
+HUUTC4PEBLIO037R01
+D01
+B.No.427
+M
+MFG.DAT
+01/2022
+EXPIRYD
+XATE12/2023
+M.R.P.
+实
+00
+AXES)
+CINCL","[{""rank"": 1, ""product_id"": ""35301"", ""product_name"": ""Cardiozen FB Tablet"", ""similarity_score"": 0.6, ""dosage_form"": ""tablet"", ""api_composition"": [{""api_name"": ""Atorvastatin"", ""strength"": {""raw"": ""10mg"", ""value"": ""10"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}, {""api_name"": ""Fenofibrate"", ""strength"": {""raw"": ""160mg"", ""value"": ""160"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}], ""composition_complete"": ""unknown""}, {""rank"": 2, ""product_id"": ""35253"", ""product_name"": ""Cardiorostin FB Tablet"", ""similarity_score"": 0.558, ""dosage_form"": ""tablet"", ""api_composition"": [{""api_name"": ""Fenofibrate"", ""strength"": {""raw"": ""160mg"", ""value"": ""160"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}, {""api_name"": ""Rosuvastatin"", ""strength"": {""raw"": ""10mg"", ""value"": ""10"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}], ""composition_complete"": ""unknown""}, {""rank"": 3, ""product_id"": ""52890"", ""product_name"": ""Cardiozen EZ 10mg/10mg Tablet"", ""similarity_score"": 0.55, ""dosage_form"": ""tablet"", ""api_composition"": [{""api_name"": ""Atorvastatin"", ""strength"": {""raw"": ""10mg"", ""value"": ""10"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}, {""api_name"": ""Ezetimibe"", ""strength"": {""raw"": ""10mg"", ""value"": ""10"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}], ""composition_complete"": ""unknown""}]",35301,Cardiozen FB Tablet,0.6,tablet,"[{""api_name"": ""Atorvastatin"", ""strength"": {""raw"": ""10mg"", ""value"": ""10"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}, {""api_name"": ""Fenofibrate"", ""strength"": {""raw"": ""160mg"", ""value"": ""160"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}]",35253,Cardiorostin FB Tablet,0.558,tablet,"[{""api_name"": ""Fenofibrate"", ""strength"": {""raw"": ""160mg"", ""value"": ""160"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}, {""api_name"": ""Rosuvastatin"", ""strength"": {""raw"": ""10mg"", ""value"": ""10"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}]",52890,Cardiozen EZ 10mg/10mg Tablet,0.55,tablet,"[{""api_name"": ""Atorvastatin"", ""strength"": {""raw"": ""10mg"", ""value"": ""10"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}, {""api_name"": ""Ezetimibe"", ""strength"": {""raw"": ""10mg"", ""value"": ""10"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}]",
+tab_1002_jpg.rf.723843a62d583044d9c8c4640988b568.jpg,35301,Atorvastatin and Fenofibrate,"Dosage: As directed by the Physician.
+condmons thar may suggests myopathy or serve as
+Email:customercarer@leeford.in
+risk factor for development of renal failure
+Consumer Care (Toll Free Noy
+1800-180-2322
+Cardiozen-FB
+R3
+Cardlozen-FB
+PR子-0
+Cardiozen-F8
+Atorvastatin and Fenofibrate
+AXES
+e Tablets
+022
+2NO
+Cardiozen-F8
+Storage:
+Mfg.Lic. No.: L/17/2023/MN8&
+01
+Store in a cool, dry and dark place
+L/17/2024015
+00
+n-
+Protect from direct sunlight
+Keep all medicines out of reach
+Composition:
+2
+DA
+of children.
+Each film coated tablet contains:
+8906032959465
+4
+KP
+Manufactured by:
+Atorvastatin Calcium iP
+SCHEDULE H PRESCRIPTION DRUG-CAUTION
+GPRR
+Leeford Healthcare Ltd.
+ON
+Not to be soid by retail without the prescription
+Eq. to Atorvastatin
+10 mg
+of a Registered Medical Practitioner.
+Fenofibrate IP
+160 mg
+At: Plot No. 79-A & 79-B, EPIP
+FX
+Phase-II, Vill. Thana, Tehsil Baddi
+BMEMP
+SS
+Excipients
+q.s.
+Distt. Solan 173205 (H.P.)
+Warning: Withrold Atorvastatin in any accute serious
+Colour: Titanium Dioxide IP
+Visit us at: www.leeford.in
+conditions that may suggests myopathy or serve as
+Email:customercare@leeforc.in
+Dosage: As directed by the Physician.
+risk factor for development of renal failure
+Gonsumer Care (Toll Free No.)
+1800-160-2322
+Cardlozen-FB
+oRasianaa-qo
+Cardlozen-FB
+oRaksno-yo
+Cardlozen-FB","[{""rank"": 1, ""product_id"": ""60702"", ""product_name"": ""Danavish Atorvastatin+Fenofibrate Tablet"", ""similarity_score"": 0.842, ""dosage_form"": ""tablet"", ""api_composition"": [{""api_name"": ""Atorvastatin"", ""strength"": {""raw"": ""10mg"", ""value"": ""10"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}, {""api_name"": ""Fenofibrate"", ""strength"": {""raw"": ""160mg"", ""value"": ""160"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}], ""composition_complete"": ""unknown""}, {""rank"": 2, ""product_id"": ""94703"", ""product_name"": ""Genericart Atorvastatin+Fenofibrate 10mg/160mg Tablet"", ""similarity_score"": 0.814, ""dosage_form"": ""tablet"", ""api_composition"": [{""api_name"": ""Atorvastatin"", ""strength"": {""raw"": ""10mg"", ""value"": ""10"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}, {""api_name"": ""Fenofibrate"", ""strength"": {""raw"": ""160mg"", ""value"": ""160"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}], ""composition_complete"": ""unknown""}, {""rank"": 3, ""product_id"": ""19253"", ""product_name"": ""Avistatin Forte 20mg Tablet"", ""similarity_score"": 0.718, ""dosage_form"": ""tablet"", ""api_composition"": [{""api_name"": ""Atorvastatin"", ""strength"": {""raw"": ""20mg"", ""value"": ""20"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}], ""composition_complete"": ""unknown""}]",60702,Danavish Atorvastatin+Fenofibrate Tablet,0.842,tablet,"[{""api_name"": ""Atorvastatin"", ""strength"": {""raw"": ""10mg"", ""value"": ""10"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}, {""api_name"": ""Fenofibrate"", ""strength"": {""raw"": ""160mg"", ""value"": ""160"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}]",94703,Genericart Atorvastatin+Fenofibrate 10mg/160mg Tablet,0.814,tablet,"[{""api_name"": ""Atorvastatin"", ""strength"": {""raw"": ""10mg"", ""value"": ""10"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}, {""api_name"": ""Fenofibrate"", ""strength"": {""raw"": ""160mg"", ""value"": ""160"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}]",19253,Avistatin Forte 20mg Tablet,0.718,tablet,"[{""api_name"": ""Atorvastatin"", ""strength"": {""raw"": ""20mg"", ""value"": ""20"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}]",
+tab_1003_jpg.rf.404683ade72b35a4bcd6b1acbdfc7540.jpg,88378,CLAVULANATE TABLETS,"FIXIME
+CEFIXIME&POTASSIUM
+CLAVULANATE TABLETS
+3040/PB-10
+(WHO-GMP Certified Unit)
+(An ISO 9001:2015 Certified Co.)
+Teh. Baddi, Distt Solan- 174103 (HP)
+Plot No. 53, EPIP, Phase-1, Jharmajr
+Raddison Pharmaceuticals
+Manufactured in India by
+Keep the medicine out of reach of children.
+exceeding 25°C. Do not refrigerate.
+moisture, at a temperature not
+Storage : Store protected from light &
+Dosage: As directed by the Physician
+Colour: Titanium Dioxide IP
+Excipients
+equivalent to Clavulanic acid
+Potassium Clavulanate Diluted IP
+equivalent to anhydrous Cefixime
+Cefixime (as Trihydrate) IP
+Each film coated tablet contains
+Composition:
+FIXIME
+CLAVULANATE TABLETS
+CEFIXIME & POTASSIUM
+R
+CV
+125 mg
+200mg
+Q.S.
+Tridoss Laboratories Pvt. Ltd.
+® Registered Trademark of
+167, Dr. A. B. Road, Mumbai-400.018
+Tridoss Laboratories Pvt. Ltd
+Marketed by:
+Mfg. Lic. No.: MB/16/921
+SCHEDULE H1 PRESCRIPTIONDRUG
+Practitioner.
+prescuption- of a-Registered Medical
+Not to be sold by relall without the
+advice
+excapt-in accordance with ihe rmadical
+it is dangerous to take this preparation
+CAUTION
+L:LNo.TOG/3
+XIME
+CV
+FIXIME
+CV
+FIXIME
+CV
+BATCH NoRDT 22002
+MFG.DATE38AY2022
+EXPIRY DATE OCT 2023
+INCL.OF ALL TAXES","[{""rank"": 1, ""product_id"": ""43119"", ""product_name"": ""Clavunate 250mg/125mg Tablet"", ""similarity_score"": 0.9, ""dosage_form"": ""tablet"", ""api_composition"": [{""api_name"": ""Amoxycillin"", ""strength"": {""raw"": ""250mg"", ""value"": ""250"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}, {""api_name"": ""Clavulanic Acid"", ""strength"": {""raw"": ""125mg"", ""value"": ""125"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}], ""composition_complete"": ""unknown""}, {""rank"": 2, ""product_id"": ""44935"", ""product_name"": ""Clavunate Syrup"", ""similarity_score"": 0.9, ""dosage_form"": ""syrup"", ""api_composition"": [{""api_name"": ""Amoxycillin"", ""strength"": {""raw"": ""250mg"", ""value"": ""250"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}, {""api_name"": ""Clavulanic Acid"", ""strength"": {""raw"": ""125mg"", ""value"": ""125"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}], ""composition_complete"": ""unknown""}, {""rank"": 3, ""product_id"": ""12746"", ""product_name"": ""Avunate 500mg/125mg Tablet"", ""similarity_score"": 0.778, ""dosage_form"": ""tablet"", ""api_composition"": [{""api_name"": ""Amoxycillin"", ""strength"": {""raw"": ""500mg"", ""value"": ""500"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}, {""api_name"": ""Clavulanic Acid"", ""strength"": {""raw"": ""125mg"", ""value"": ""125"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}], ""composition_complete"": ""unknown""}]",43119,Clavunate 250mg/125mg Tablet,0.9,tablet,"[{""api_name"": ""Amoxycillin"", ""strength"": {""raw"": ""250mg"", ""value"": ""250"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}, {""api_name"": ""Clavulanic Acid"", ""strength"": {""raw"": ""125mg"", ""value"": ""125"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}]",44935,Clavunate Syrup,0.9,syrup,"[{""api_name"": ""Amoxycillin"", ""strength"": {""raw"": ""250mg"", ""value"": ""250"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}, {""api_name"": ""Clavulanic Acid"", ""strength"": {""raw"": ""125mg"", ""value"": ""125"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}]",12746,Avunate 500mg/125mg Tablet,0.778,tablet,"[{""api_name"": ""Amoxycillin"", ""strength"": {""raw"": ""500mg"", ""value"": ""500"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}, {""api_name"": ""Clavulanic Acid"", ""strength"": {""raw"": ""125mg"", ""value"": ""125"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}]",
+tab_1004_jpg.rf.42c753770efbc356e45183da8356409d.jpg,88378,CLAVULANATE TABLETS,"CEFIXIME & POTASSIUM
+XI C
+CLAVULANATE TABLETS
+FIXIME
+CV
+Composition:
+Each film coated tablet contains
+Cefixime (as Trihydrate) IP
+equivalent to anhydrous Cefixime .200 mg
+Mfg. Lic. No.: MB/16/921
+Potassium Clavulanate Diluted IP
+equivalent to Clavulanic acid
+125 mg
+SCHEDULE H1 PRESCRIPTIONDRUG
+22002
+TAXES
+Excipients
+Q.s
+CAUTION
+Colour: Titanium Dioxide IP
+It is dangerous to take this preparation
+Dosage : As directed-by the Physician
+except-in accordance withihe rmedical
+30
+Storage : Store protected from light &
+advice
+No.-TO03
+10
+moisture, at a temperature not
+Notto be sold by retail without the
+LL
+exceeding 25°C. Do not refrigerate
+prescriptien of a-Registered Medical
+FIXIME
+Practitioner.
+Keep the medicine out of reach of children.
+ON
+OF
+Manufactured in India by
+Raddison Pharmaceuticals
+Marketed by:
+Plot No. 53, EPIP, Phase-1, Jharmajr
+Tridoss Laboratories Pvt. Ltd
+Teh. Baddi, Distt Solan-174103 (HP)
+167, Dr. A. B. Road, Mumbai-400 018.
+(An ISO 9001:2015 Certified Co.)
+BAIBIRN
+® Registered Trademark of
+(WHO-GMP Certified Unit)
+Tridoss Laboratories Pvt. Ltd.
+3040/PB-10
+X
+CEFIXIME&POTASSIUM
+YC
+CLAVULANATE TABLETS
+FIXIME","[{""rank"": 1, ""product_id"": ""43119"", ""product_name"": ""Clavunate 250mg/125mg Tablet"", ""similarity_score"": 0.9, ""dosage_form"": ""tablet"", ""api_composition"": [{""api_name"": ""Amoxycillin"", ""strength"": {""raw"": ""250mg"", ""value"": ""250"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}, {""api_name"": ""Clavulanic Acid"", ""strength"": {""raw"": ""125mg"", ""value"": ""125"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}], ""composition_complete"": ""unknown""}, {""rank"": 2, ""product_id"": ""44935"", ""product_name"": ""Clavunate Syrup"", ""similarity_score"": 0.9, ""dosage_form"": ""syrup"", ""api_composition"": [{""api_name"": ""Amoxycillin"", ""strength"": {""raw"": ""250mg"", ""value"": ""250"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}, {""api_name"": ""Clavulanic Acid"", ""strength"": {""raw"": ""125mg"", ""value"": ""125"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}], ""composition_complete"": ""unknown""}, {""rank"": 3, ""product_id"": ""12746"", ""product_name"": ""Avunate 500mg/125mg Tablet"", ""similarity_score"": 0.778, ""dosage_form"": ""tablet"", ""api_composition"": [{""api_name"": ""Amoxycillin"", ""strength"": {""raw"": ""500mg"", ""value"": ""500"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}, {""api_name"": ""Clavulanic Acid"", ""strength"": {""raw"": ""125mg"", ""value"": ""125"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}], ""composition_complete"": ""unknown""}]",43119,Clavunate 250mg/125mg Tablet,0.9,tablet,"[{""api_name"": ""Amoxycillin"", ""strength"": {""raw"": ""250mg"", ""value"": ""250"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}, {""api_name"": ""Clavulanic Acid"", ""strength"": {""raw"": ""125mg"", ""value"": ""125"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}]",44935,Clavunate Syrup,0.9,syrup,"[{""api_name"": ""Amoxycillin"", ""strength"": {""raw"": ""250mg"", ""value"": ""250"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}, {""api_name"": ""Clavulanic Acid"", ""strength"": {""raw"": ""125mg"", ""value"": ""125"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}]",12746,Avunate 500mg/125mg Tablet,0.778,tablet,"[{""api_name"": ""Amoxycillin"", ""strength"": {""raw"": ""500mg"", ""value"": ""500"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}, {""api_name"": ""Clavulanic Acid"", ""strength"": {""raw"": ""125mg"", ""value"": ""125"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}]",
+tab_1009_jpg.rf.d42351a7b171c926704065ae34921a8a.jpg,59592,Metformin Hydrochloride 1P 500 mg,"not to be chewed, crushad and broke
+Tablet to be swallowed whole and
+Colour: Tartrazine
+Excipients
+Glimepiride
+(as prolonged-rejease)
+Metformin Hydrochloride 1P 500 mg
+Each bilayered uncoated tablet.comains.
+Composition:
+SCHEDULEG PRESCRIPTION ORUG CAUTION
+SCHEDULEH-PRESCRIPTION DIK
+It is dengejous to take this prepem
+Not to be sold br reseiu wharact th
+Glimepiride
+Prolonged-release
+Glimepiride
+Prolonged-release
+DAILYGLIM M1
+Önder medical supar
+f
+Tablets IP
+Tablets IP
+Leeford Healthcare Ltd.
+Wo.0C No:017/2023/MNB & L/17/2024/MB
+Leeford
+plece Protect from direct sunlight.
+Storage: Store in a cool. dry & dark
+Dosage: As directed by the Physician
+Comsumer Care (Toll Free No.) 1800-180-2322
+h 30n 173205 (H.P.)
+1
+medicres out of reach of children.
+Thana. Tehsil Baddi,
+579-8,EPIP,
+and
+89060329505541>
+and
+LHL/TC/PPBL1113/R01
+D
+DAILYGL
+IM
+M1
+GL
+IM
+M1
+M.R.P.
+AA
+55.00
+B.No.6043002
+PER 10 TABS.
+MFG.DATE 01/2023
+EXPIRY DATE 12/2024
+(INCL.OF ALL TAXES)","[{""rank"": 1, ""product_id"": ""115695"", ""product_name"": ""Ketamine Hydrochloride 50mg Injection"", ""similarity_score"": 0.792, ""dosage_form"": ""injection"", ""api_composition"": [{""api_name"": ""Ketamine"", ""strength"": {""raw"": ""50mg"", ""value"": ""50"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}], ""composition_complete"": ""unknown""}, {""rank"": 2, ""product_id"": ""94423"", ""product_name"": ""Genericart Metformin Hydrochloride 500mg Tablet"", ""similarity_score"": 0.767, ""dosage_form"": ""tablet"", ""api_composition"": [{""api_name"": ""Metformin"", ""strength"": {""raw"": ""500mg"", ""value"": ""500"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}], ""composition_complete"": ""unknown""}, {""rank"": 3, ""product_id"": ""94766"", ""product_name"": ""Genericart Metformin Hydrochloride 250mg Tablet"", ""similarity_score"": 0.767, ""dosage_form"": ""tablet"", ""api_composition"": [{""api_name"": ""Metformin"", ""strength"": {""raw"": ""250mg"", ""value"": ""250"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}], ""composition_complete"": ""unknown""}]",115695,Ketamine Hydrochloride 50mg Injection,0.792,injection,"[{""api_name"": ""Ketamine"", ""strength"": {""raw"": ""50mg"", ""value"": ""50"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}]",94423,Genericart Metformin Hydrochloride 500mg Tablet,0.767,tablet,"[{""api_name"": ""Metformin"", ""strength"": {""raw"": ""500mg"", ""value"": ""500"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}]",94766,Genericart Metformin Hydrochloride 250mg Tablet,0.767,tablet,"[{""api_name"": ""Metformin"", ""strength"": {""raw"": ""250mg"", ""value"": ""250"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}]",
+tab_1010_jpg.rf.8b68b10ec5df773ee8f836610799e564.jpg,184657,gelatin capsule shells IP.,"RABIWOK DSR
+CAPSULES
+(AS SUSTAINED RELEASE)
+DOMPERIDONE
+(AS ENTERIC COATED) &
+Excipients
+Domperidone IP
+Rabeprazole Sodium IP
+Each hard gelatin capsule contains:
+RABEPRAZOLE
+gelatin capsule shelis IP
+Colours: Red Oxide of Iron & Sunset
+(as sustained release pellets)
+(as enteric coated pellets)
+Composition:
+R
+Approved colours used in empty hard
+TM Trademark of Tridoss Laboratories Pvt. Ltd
+167, Dr. A. B. Road, Mumbai - 400 018
+Tridoss Laboratories Pvt. Ltd.
+Marketed by:
+Parwanoo, Distt. Solan (H.P)-173 220.
+ejlow FCF (In Pellets)
+Plot No. 12-B, Sector-2,
+Morepen Laboratories Limited
+Manufactured in India by
+Mfg. Lic. No.: MNB/96/6
+Keep the medicine out of reach of children
+not to be opened, chewed or crushed
+Capsules to he swallowed whole and
+exceeding 30°C.
+& moisture, at a temperature not
+Storage: Store protected from light
+Dosage: As directed by the Physician.
+gelatin capsule shells IP.
+Each hard gelatin capsule contains:
+RABIWOKDSR
+CAPSULES
+Approved colours used in empty hard
+YellowFCF (In Pellets)
+Colours: Red Oxide of Iron & Sunset
+Rabeprazole Sodium IP
+(AS SUSTAINED
+DOMPERIDONE
+(AS ENTERIC COATED) &
+Excipients
+(as sustained release pellets)
+Domperidone IP
+(as enteric coated peilets)
+Composition:
+TM
+30mg
+20mg
+30mg
+20mg
+q.s.
+.q.s.
+RELEASE)
+RUG--CAUTION
+SCHCOULEHHPRESCRIPTION DRUG-CAUTION
+pd5eithout the
+Not to be sold by retail without the
+Medical Practitioner
+prescription ofa Registered Medical Practitioner.
+水
+L.I.No. TQG/076/1
+RABIWOK DSR
+RABIWOK DSR
+RABIWOK DSR
+DSR
+RABIWOK DSR
+B.No.
+MOT23003
+.P.Rs.
+146.30
+R
+MFG.DATE:JAN.
+.2023
+PER
+10 CAPS.
+EXPIRY DATE:DEC.2024
+INCL.
+ALLTAXES","[{""rank"": 1, ""product_id"": ""9660"", ""product_name"": ""Amigatin LS 100mg/10mg Tablet"", ""similarity_score"": 0.64, ""dosage_form"": ""tablet"", ""api_composition"": [{""api_name"": ""Gabapentin"", ""strength"": {""raw"": ""100mg"", ""value"": ""100"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}, {""api_name"": ""Amitriptyline"", ""strength"": {""raw"": ""10mg"", ""value"": ""10"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}], ""composition_complete"": ""unknown""}, {""rank"": 2, ""product_id"": ""98574"", ""product_name"": ""Gastin L Capsule SR"", ""similarity_score"": 0.64, ""dosage_form"": ""capsule"", ""api_composition"": [{""api_name"": ""Levosulpiride"", ""strength"": {""raw"": ""75mg"", ""value"": ""75"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}, {""api_name"": ""Rabeprazole"", ""strength"": {""raw"": ""20mg"", ""value"": ""20"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}], ""composition_complete"": ""unknown""}, {""rank"": 3, ""product_id"": ""72960"", ""product_name"": ""Elzin LS Syrup"", ""similarity_score"": 0.636, ""dosage_form"": ""syrup"", ""api_composition"": [{""api_name"": ""Levocetirizine"", ""strength"": {""raw"": ""NA"", ""value"": """", ""unit"": """", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": """", ""parse_status"": ""not_reported""}}], ""composition_complete"": ""unknown""}]",9660,Amigatin LS 100mg/10mg Tablet,0.64,tablet,"[{""api_name"": ""Gabapentin"", ""strength"": {""raw"": ""100mg"", ""value"": ""100"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}, {""api_name"": ""Amitriptyline"", ""strength"": {""raw"": ""10mg"", ""value"": ""10"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}]",98574,Gastin L Capsule SR,0.64,capsule,"[{""api_name"": ""Levosulpiride"", ""strength"": {""raw"": ""75mg"", ""value"": ""75"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}, {""api_name"": ""Rabeprazole"", ""strength"": {""raw"": ""20mg"", ""value"": ""20"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}]",72960,Elzin LS Syrup,0.636,syrup,"[{""api_name"": ""Levocetirizine"", ""strength"": {""raw"": ""NA"", ""value"": """", ""unit"": """", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": """", ""parse_status"": ""not_reported""}}]",
+tab_1013_jpg.rf.bcc5a021e16dc18b835ca497a7c5816a.jpg,94260,Potassium Chloride USP,"Dosage: As directed hv the Phvsician
+Colours: Yellow Oxide of Iron &
+Excipients
+Diacerein IP
+S
+Methylsulfonylmethane USP
+Eq. to Glucosamine
+Potassium Chloride USP
+Glucosamine Sulfate
+Each film coated tablet contains
+Composition:
+Protect from moisture and sunlight.
+Storage: Store in a cool, dry & dark place.
+Dosage: As directed by the Physician.
+Colours: Yellow Oxide of Iron &
+Excipients
+Diacerein IP
+Glucozone
+Titanium Dioxide IP
+Titanium Dioxide IP
+g91
+250 mg
+446 mg
+750 mg
+50 mg
+ss
+50mg
+ss
+Manufactured by:
+Phase-ll, Vill. Thana, Tehsli Baddi
+At: Plot No. 79-A & 79-8 EPIP,
+Leeford Healthcare Ltd.
+Leeford
+Mfg. Lic. No.: L/17/2023/MNB & L/17/2024/MB
+Practitioner
+the prescription of e Registered Medical
+Caution: Not to ba sold by retail without
+Keep all medicines out of reach of children.
+1800-180-2322
+Consumer Care (Toll Free No.)
+Email: customercare@leeford.in
+Visit us at: www.leeford.in
+Distt. Solan 173205 (H.P.)
+Phase-ll, Vill. Thana, Tehsil Baddi,
+At: Plot No. 79-A & 79-B, EPIP,
+Leeford Healthcare Ltd.
+1004250606864>
+PPBLI0121/R01
+LHL/TC/PPBLI0121
+Glucozone
+g
+Glucozone
+可roa
+gstara
+Glucozone
+N
+556
+2
+0
+.0
+A
+159.00
+P
+MFG.DATE 12/2022
+PER
+10
+TABS.
+EXPIRY DATE 11/2024
+INCL.OF ALL TAXES)","[{""rank"": 1, ""product_id"": ""199725"", ""product_name"": ""Sodium Chloride Injection"", ""similarity_score"": 0.788, ""dosage_form"": ""injection"", ""api_composition"": [{""api_name"": ""Sodium Chloride"", ""strength"": {""raw"": ""NA"", ""value"": """", ""unit"": """", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": """", ""parse_status"": ""not_reported""}}], ""composition_complete"": ""unknown""}, {""rank"": 2, ""product_id"": ""69706"", ""product_name"": ""Dotrasulide 40mg/100mg Tablet"", ""similarity_score"": 0.621, ""dosage_form"": ""tablet"", ""api_composition"": [{""api_name"": ""Drotaverine"", ""strength"": {""raw"": ""40mg"", ""value"": ""40"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}, {""api_name"": ""Nimesulide"", ""strength"": {""raw"": ""100mg"", ""value"": ""100"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}], ""composition_complete"": ""unknown""}, {""rank"": 3, ""product_id"": ""202189"", ""product_name"": ""Sodium Chloride Infusion"", ""similarity_score"": 0.619, ""dosage_form"": ""infusion"", ""api_composition"": [{""api_name"": ""Dextrose"", ""strength"": {""raw"": ""5% w/v"", ""value"": ""5"", ""unit"": ""%"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""w/v"", ""parse_status"": ""parsed""}}, {""api_name"": ""Sodium Chloride"", ""strength"": {""raw"": ""0.9% w/v"", ""value"": ""0.9"", ""unit"": ""%"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""w/v"", ""parse_status"": ""parsed""}}], ""composition_complete"": ""unknown""}]",199725,Sodium Chloride Injection,0.788,injection,"[{""api_name"": ""Sodium Chloride"", ""strength"": {""raw"": ""NA"", ""value"": """", ""unit"": """", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": """", ""parse_status"": ""not_reported""}}]",69706,Dotrasulide 40mg/100mg Tablet,0.621,tablet,"[{""api_name"": ""Drotaverine"", ""strength"": {""raw"": ""40mg"", ""value"": ""40"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}, {""api_name"": ""Nimesulide"", ""strength"": {""raw"": ""100mg"", ""value"": ""100"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}]",202189,Sodium Chloride Infusion,0.619,infusion,"[{""api_name"": ""Dextrose"", ""strength"": {""raw"": ""5% w/v"", ""value"": ""5"", ""unit"": ""%"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""w/v"", ""parse_status"": ""parsed""}}, {""api_name"": ""Sodium Chloride"", ""strength"": {""raw"": ""0.9% w/v"", ""value"": ""0.9"", ""unit"": ""%"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""w/v"", ""parse_status"": ""parsed""}}]",
+tab_1014_jpg.rf.d2898ef6be8473f5bfce3096e42476e8.jpg,94260,Potassium Chloride USP,"Diacerein IP
+50 mg
+Leeford Healthcare Ltd.
+H1
+Excipients
+q.s
+At: Plot No. 79-A & 79-B, EPIP,
+Colours: Yellow Oxide of Iron &
+Phase-ll, Vill. Thana, Tehsil Baddi,
+Titanium Dioxide IP
+Distt. Solan 173205 (H.P.)
+Dosage: As directed by the Physician.
+Visit us at: www.leeford.in
+O0
+TAXES)
+Email: customercare@leeford.in
+Gluczone
+Storage: Store in a cool, dry & dark place.
+Consumer Care (Toll Free No.)
+5.
+9.
+Protect from moisture and sunlight.
+TAB
+1800-180-2322
+5
+ALL
+1
+QD
+Glucozone
+Keep all medicines out of reach of children.
+gal
+山
+Caution: Not to be sold by retail without
+Gluncoznne
+p
+Composition:
+the prescription ofa Registered Medical
+Practitioner
+Each film coated tablef contains :
+Mfg. Lic. No.: L/17/2023/MNB & L/17/2024/MB
+Glucosamine Sulfate
+5620
+D I2
+Potassium Chloride USP
+750 mg Manufactured by:
+Eq. to Glucosamine
+446 mg
+5
+Leeford
+BL1/R01
+Methylsulfonylmethane USP
+250 mg
+8004250606864>
+G
+Z
+Diacerein IP
+50 mg
+lucozone
+Leeford Healthcare Ltd.
+Excipients
+q.s.
+At: Plot No. 79-A & 79-8 EPIP,
+Colours: Yellow Oxide of Iron &
+Phase-Il, Vill. Thana. Tehsli Baddi
+Titanium Dioxide IP
+Distt Solan 17","[{""rank"": 1, ""product_id"": ""199725"", ""product_name"": ""Sodium Chloride Injection"", ""similarity_score"": 0.788, ""dosage_form"": ""injection"", ""api_composition"": [{""api_name"": ""Sodium Chloride"", ""strength"": {""raw"": ""NA"", ""value"": """", ""unit"": """", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": """", ""parse_status"": ""not_reported""}}], ""composition_complete"": ""unknown""}, {""rank"": 2, ""product_id"": ""69706"", ""product_name"": ""Dotrasulide 40mg/100mg Tablet"", ""similarity_score"": 0.621, ""dosage_form"": ""tablet"", ""api_composition"": [{""api_name"": ""Drotaverine"", ""strength"": {""raw"": ""40mg"", ""value"": ""40"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}, {""api_name"": ""Nimesulide"", ""strength"": {""raw"": ""100mg"", ""value"": ""100"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}], ""composition_complete"": ""unknown""}, {""rank"": 3, ""product_id"": ""202189"", ""product_name"": ""Sodium Chloride Infusion"", ""similarity_score"": 0.619, ""dosage_form"": ""infusion"", ""api_composition"": [{""api_name"": ""Dextrose"", ""strength"": {""raw"": ""5% w/v"", ""value"": ""5"", ""unit"": ""%"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""w/v"", ""parse_status"": ""parsed""}}, {""api_name"": ""Sodium Chloride"", ""strength"": {""raw"": ""0.9% w/v"", ""value"": ""0.9"", ""unit"": ""%"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""w/v"", ""parse_status"": ""parsed""}}], ""composition_complete"": ""unknown""}]",199725,Sodium Chloride Injection,0.788,injection,"[{""api_name"": ""Sodium Chloride"", ""strength"": {""raw"": ""NA"", ""value"": """", ""unit"": """", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": """", ""parse_status"": ""not_reported""}}]",69706,Dotrasulide 40mg/100mg Tablet,0.621,tablet,"[{""api_name"": ""Drotaverine"", ""strength"": {""raw"": ""40mg"", ""value"": ""40"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}, {""api_name"": ""Nimesulide"", ""strength"": {""raw"": ""100mg"", ""value"": ""100"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}]",202189,Sodium Chloride Infusion,0.619,infusion,"[{""api_name"": ""Dextrose"", ""strength"": {""raw"": ""5% w/v"", ""value"": ""5"", ""unit"": ""%"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""w/v"", ""parse_status"": ""parsed""}}, {""api_name"": ""Sodium Chloride"", ""strength"": {""raw"": ""0.9% w/v"", ""value"": ""0.9"", ""unit"": ""%"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""w/v"", ""parse_status"": ""parsed""}}]",
+tab_1015_jpg.rf.a5d00a604bce9f6c3595968b7992f892.jpg,162274,Omniclav 375,"Amoxycillin Trihydrate IP
+375
+equivalent to Amoxycillin
+.250 mg
+SCHEDULEHPRESCRIPTIONDRUG-CAUTION
+Potassium Clavulanate Diluted IP
+Not to be sold by retail withou: the prescription of
+mav
+equivalent to Clavulanic Acid....125 mg
+a Registered Medical Practitioner.
+Lis
+10
+Colour: Titanium Dioxide IP
+CE
+Mfd. under the technical guidance of CIPLA LTD.
+®Registered Trademark
+NI)
+TAX
+by Medispray Laboratories Pvt. Ltd.
+Cipla
+M.L.926
+346-348, Kundaim Industrial Estate, Goa 403 115 INDIA
+21089264
+Rx
+R
+PBL
+m 375
+AP]
+A
+M60
+Omniclav 375
+0560
+Dosage: As directed by the Physician
+silrilaria 4
+2
+R
+Store below 25°C. Protect from moisture.
+2
+4
+Keep out of reach of children.
+2T2
+Each film-coated tablet contains
+OCP
+Amoxycillin Trihydrate IP
+KOE
+m 375
+.250 mg
+SCHEDULE H PRESCRIPTION DRUG-CAUTION
+equivalent to Amoxycillin
+NO FE
+EXP.SE
+Potassium Clavulanate Diluted IP
+Not to be sold by retail withouf the prescription of
+equivalent to Clavulanic Acid.... 125 mg
+a Registered Medical Practitioner
+B.M
+Colour: Titanium Dioxide IP
+©Registered Trademark
+Mfd. under the technical guidence of CIPLA LTD.
+M.L.928
+by Medispray Laboratories Py
+Cipla
+346-348. Kundaim Industrial Esta
+21089264","[{""rank"": 1, ""product_id"": ""162274"", ""product_name"": ""Omniclav 375 Tablet"", ""similarity_score"": 1.0, ""dosage_form"": ""tablet"", ""api_composition"": [{""api_name"": ""Amoxycillin"", ""strength"": {""raw"": ""250mg"", ""value"": ""250"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}, {""api_name"": ""Clavulanic Acid"", ""strength"": {""raw"": ""125mg"", ""value"": ""125"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}], ""composition_complete"": ""unknown""}, {""rank"": 2, ""product_id"": ""196074"", ""product_name"": ""Ronclav 375 Tablet"", ""similarity_score"": 0.87, ""dosage_form"": ""tablet"", ""api_composition"": [{""api_name"": ""Amoxycillin"", ""strength"": {""raw"": ""250mg"", ""value"": ""250"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}, {""api_name"": ""Clavulanic Acid"", ""strength"": {""raw"": ""125mg"", ""value"": ""125"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}], ""composition_complete"": ""unknown""}, {""rank"": 3, ""product_id"": ""32331"", ""product_name"": ""Beniclav 375 Tablet"", ""similarity_score"": 0.833, ""dosage_form"": ""tablet"", ""api_composition"": [{""api_name"": ""Amoxycillin"", ""strength"": {""raw"": ""250mg"", ""value"": ""250"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}, {""api_name"": ""Clavulanic Acid"", ""strength"": {""raw"": ""125mg"", ""value"": ""125"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}], ""composition_complete"": ""unknown""}]",162274,Omniclav 375 Tablet,1.0,tablet,"[{""api_name"": ""Amoxycillin"", ""strength"": {""raw"": ""250mg"", ""value"": ""250"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}, {""api_name"": ""Clavulanic Acid"", ""strength"": {""raw"": ""125mg"", ""value"": ""125"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}]",196074,Ronclav 375 Tablet,0.87,tablet,"[{""api_name"": ""Amoxycillin"", ""strength"": {""raw"": ""250mg"", ""value"": ""250"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}, {""api_name"": ""Clavulanic Acid"", ""strength"": {""raw"": ""125mg"", ""value"": ""125"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}]",32331,Beniclav 375 Tablet,0.833,tablet,"[{""api_name"": ""Amoxycillin"", ""strength"": {""raw"": ""250mg"", ""value"": ""250"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}, {""api_name"": ""Clavulanic Acid"", ""strength"": {""raw"": ""125mg"", ""value"": ""125"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}]",
+tab_1016_jpg.rf.d81985c72e2f652e72513c166e3762da.jpg,235363,Vildagliptin and Metformin Hydrochloride,"Keep out of reach of children.
+Dosage : As directed by the Physician
+at a temperature not exceeding 30C
+Store protected from moisture,
+Ferric Oxide (Yellow) USP NF
+VidalipM 50mg/500mg
+Colours: Titanium Dioxide IP
+Metformin Hydrochloride IP
+Tablets IP 50 mg/500 mg
+Vildagliptin and Metformin Hydrochloride
+Excipients
+Vildagliptin IP
+Each film coated tablet contains:
+Keep out of reach of children
+Dosage : As directed by the Physician.
+at a temperature not exceeding 30°C.
+Store protected from moisture,
+Ferric Oxide (Yellow) USP NF
+Colours: Titanium Dioxide IP
+medical supervision
+It is dangerous to take this preparation except under
+SCHEDULE G PRESCRIPTION DRUG-CAUTION
+Excipients
+Metformin Hydrochloride IP
+prescription of a Registered Medical Practitioner.
+CAUTION : Not to be sold by retail without the
+medical supervision.
+It is dangerous to take this preparation except under
+SCHEDULE G PRESCRIPTION DRUG-CAUTION
+q.s.
+500 mg
+50 mg
+q.s.
+500 mg
+- /o羽
+TM: Trademark Under Registration
+Industrial Area, Haryana-131028
+Killa No. 32/17 (8-0), 24/1 (7-11), Kundli
+WELLGEN MEDICARE LLP
+Marketed by:
+Under Trademark Licence by
+Dist. Valsad.
+Selvas Road, Vapi - 396 195,
+Plot No.: 133/1 & 133/2, G.ID.C
+WALLACE
+Dist. Valsad.
+Selvas Road, Vapi - 396 195,
+Plot No.: 133/1 & 133/2, G.I.D.C
+Exemed Pharmaceuticals
+Manufactured in India by:
+Mfg. Lic. No. : G/25/2011
+WELLGEN MEDICARE LLP
+Marketed by
+Under Trademark Licence by:
+sto
+WALLACE
+PHARMACEUTICALSPVT. LTD.
+PHARMACEUTICALSPVT.LTD
+B.No.EMV230198,MFG.Dt.02/2023.EXP.Dt.01/2025
+M.R.P.RS.190.00 PER 15 TABS. INCL.OFALL TAXES","[{""rank"": 1, ""product_id"": ""94423"", ""product_name"": ""Genericart Metformin Hydrochloride 500mg Tablet"", ""similarity_score"": 0.771, ""dosage_form"": ""tablet"", ""api_composition"": [{""api_name"": ""Metformin"", ""strength"": {""raw"": ""500mg"", ""value"": ""500"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}], ""composition_complete"": ""unknown""}, {""rank"": 2, ""product_id"": ""94766"", ""product_name"": ""Genericart Metformin Hydrochloride 250mg Tablet"", ""similarity_score"": 0.771, ""dosage_form"": ""tablet"", ""api_composition"": [{""api_name"": ""Metformin"", ""strength"": {""raw"": ""250mg"", ""value"": ""250"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}], ""composition_complete"": ""unknown""}, {""rank"": 3, ""product_id"": ""97043"", ""product_name"": ""Genericart Metformin Hydrochloride 850mg Tablet"", ""similarity_score"": 0.771, ""dosage_form"": ""tablet"", ""api_composition"": [{""api_name"": ""Metformin"", ""strength"": {""raw"": ""850mg"", ""value"": ""850"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}], ""composition_complete"": ""unknown""}]",94423,Genericart Metformin Hydrochloride 500mg Tablet,0.771,tablet,"[{""api_name"": ""Metformin"", ""strength"": {""raw"": ""500mg"", ""value"": ""500"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}]",94766,Genericart Metformin Hydrochloride 250mg Tablet,0.771,tablet,"[{""api_name"": ""Metformin"", ""strength"": {""raw"": ""250mg"", ""value"": ""250"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}]",97043,Genericart Metformin Hydrochloride 850mg Tablet,0.771,tablet,"[{""api_name"": ""Metformin"", ""strength"": {""raw"": ""850mg"", ""value"": ""850"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}]",
+tab_1017_jpg.rf.6c5a6788eaeea16c7a5202c26350f859.jpg,235363,VidalipM 50mg/500mg,"Metformin Hydrochloride IP
+500 mg
+Plot No.: 133/1 & 133/2, G.I.D.C
+Excipients
+q.s.
+Colours: Titanium Dioxide IP
+Selvas Road, Vapi - 396 195
+Ferric Oxide (Yellow) USP NF
+Dist. Valsad.
+Store protected from moisture,
+at a temperature not exceeding 30°C.
+GenAce
+Dosage : As directed by the Physician.
+X2
+Keep out of reach of children.
+Under Trademark Licence by:
+FES
+WALLACE
+SCHEDULE G PRESCRIPTION DRUG-CAUTION
+sto
+It is dangerous to take this preparation except under
+PHARMACEUTICALSPVT.LTD.
+medical supervision.
+Marketed by:
+WELLGEN MEDICARE LLP
+CAUTION : Not to be sold by retail without the
+Killa No. 32/17 (8-0), 24/1 (7-11), Kundli
+Industrial Area, Haryana-131028
+prescription of a Registered Medical Practitioner.
+TM:Trademark Under Registration
+Vildagliptin and Metformin Hydrochloride
+Tablets IP 50 mg/500 mg
+-四/
+VidalipM 50mg/500mg
+Mfg. Lic. No. : G/25/2011
+Manufactured in India by:
+Each film coated tablet contains:
+50 mg
+Vildagliptin IP
+Exemed Pharmaceuticals
+Metformin Hydrochloride IP
+500 mg
+Plot No.: 133/1 & 133/2, G.I.D.C
+Excipients
+q.s.
+Selvas Road, Vapi - 396 195
+Colours: Titanium Dioxide IP
+Ferric Oxide (Yellow) USP NF
+Dist. Valsad.
+Store protected from moisture,
+at a temperature not exceeding 30C
+GenAce
+Dosage : As directed by the Physician.
+Under Trademark Licence by:
+BM.
+Keep out of reach of children.
+WALLACE
+△to
+SCHEDULE G PRESCRIPTION DRUG-CAUTION
+PHARMACEUTICALSPVT.LTD
+It is dangerous to take this preparation except under
+Marketed by
+medical supervision.
+WELLGEN MEDICARELLP","[{""rank"": 1, ""product_id"": ""234208"", ""product_name"": ""Vidalip M 500mg/50mg Tablet"", ""similarity_score"": 0.941, ""dosage_form"": ""tablet"", ""api_composition"": [{""api_name"": ""Metformin"", ""strength"": {""raw"": ""500mg"", ""value"": ""500"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}, {""api_name"": ""Vildagliptin"", ""strength"": {""raw"": ""50mg"", ""value"": ""50"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}], ""composition_complete"": ""unknown""}, {""rank"": 2, ""product_id"": ""235921"", ""product_name"": ""Vildaglipt M 500mg/50mg Tablet"", ""similarity_score"": 0.8, ""dosage_form"": ""tablet"", ""api_composition"": [{""api_name"": ""Metformin"", ""strength"": {""raw"": ""500mg"", ""value"": ""500"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}, {""api_name"": ""Vildagliptin"", ""strength"": {""raw"": ""50mg"", ""value"": ""50"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}], ""composition_complete"": ""unknown""}, {""rank"": 3, ""product_id"": ""235570"", ""product_name"": ""Vildalin M 500mg/50mg Tablet"", ""similarity_score"": 0.778, ""dosage_form"": ""tablet"", ""api_composition"": [{""api_name"": ""Metformin"", ""strength"": {""raw"": ""500mg"", ""value"": ""500"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}, {""api_name"": ""Vildagliptin"", ""strength"": {""raw"": ""50mg"", ""value"": ""50"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}], ""composition_complete"": ""unknown""}]",234208,Vidalip M 500mg/50mg Tablet,0.941,tablet,"[{""api_name"": ""Metformin"", ""strength"": {""raw"": ""500mg"", ""value"": ""500"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}, {""api_name"": ""Vildagliptin"", ""strength"": {""raw"": ""50mg"", ""value"": ""50"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}]",235921,Vildaglipt M 500mg/50mg Tablet,0.8,tablet,"[{""api_name"": ""Metformin"", ""strength"": {""raw"": ""500mg"", ""value"": ""500"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}, {""api_name"": ""Vildagliptin"", ""strength"": {""raw"": ""50mg"", ""value"": ""50"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}]",235570,Vildalin M 500mg/50mg Tablet,0.778,tablet,"[{""api_name"": ""Metformin"", ""strength"": {""raw"": ""500mg"", ""value"": ""500"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}, {""api_name"": ""Vildagliptin"", ""strength"": {""raw"": ""50mg"", ""value"": ""50"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}]",
+tab_1018_jpg.rf.468b086c3dba55f4e211bdf9021acc4f.jpg,233714,Vildader Met 50 mg/500 mg,"Vda d Metormin HCTableP50mg/500mg
+Vildagliptin IP
+Each film coated tablet contains:
+-0/
+Vildader Met 50 mg/500 mg
+Keep out of reach of children.
+Dosage : As directed by the Physician
+at a temperature not exceeding 30C.
+Store protected from moisture,
+Ferric Oxide (Yellow) USP NF
+Colours: Titanium Dioxide IP
+Excipients
+Metformin Hydrochloride IP
+Vildagliptin IP
+Each film coated tablet contains
+Vldaglin ad Metormin HCI Tablet P50 mg/500mg
+prescription of a Registered Medical Practitioner
+CAUTION: Not to be sold by retail without the
+/
+Vildader Met 50 mg/500 mg
+medical supervision.
+It is dangerous to take this preparation except under
+SCHEDULE G PRESCRIPTION DRUG-CAUTION
+prescription of a Registered Medical Practitioner
+CAUTION
+to be sold by retalr without the
+50mg
+q.s.
+500 mg
+50mg
+Manufactured in India by
+Mfg. Lic. No.: G/25/2011
+Goregaon West, Mumbai-400 104
+Near Ayappa Temple, Bangur Nagar,
+Kunthu Commerce Centre,
+302, 3rd Floor, Plot No.174
+Marketed by:
+Dist. Valsad
+Selvas Road, Vapi - 396 195,
+Plot No.: 133/1 & 133/2, G.I.D.C,
+Exemed Pharmaceuticals
+Manufactured in India by:
+Mfg. Lic. No. : G/25/2011
+Goregaon West, Mumbai – 400 104
+neai nyappaiempic, wanyui maya
+B.No.AB23022,MFG.Dt.05/2023,EXP.Dt.04/2025
+M.R.P.RS.209.00 PER15 TABS.INCL.OFALL TAXES","[{""rank"": 1, ""product_id"": ""233714"", ""product_name"": ""Vildader Met 500mg/50mg Tablet"", ""similarity_score"": 1.0, ""dosage_form"": ""tablet"", ""api_composition"": [{""api_name"": ""Metformin"", ""strength"": {""raw"": ""500mg"", ""value"": ""500"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}, {""api_name"": ""Vildagliptin"", ""strength"": {""raw"": ""50mg"", ""value"": ""50"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}], ""composition_complete"": ""unknown""}, {""rank"": 2, ""product_id"": ""234820"", ""product_name"": ""Vildader Met 1000mg/50mg Tablet"", ""similarity_score"": 1.0, ""dosage_form"": ""tablet"", ""api_composition"": [{""api_name"": ""Metformin"", ""strength"": {""raw"": ""1000mg"", ""value"": ""1000"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}, {""api_name"": ""Vildagliptin"", ""strength"": {""raw"": ""50mg"", ""value"": ""50"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}], ""composition_complete"": ""unknown""}, {""rank"": 3, ""product_id"": ""236144"", ""product_name"": ""Vildamor Met 500mg/50mg Tablet"", ""similarity_score"": 0.833, ""dosage_form"": ""tablet"", ""api_composition"": [{""api_name"": ""Metformin"", ""strength"": {""raw"": ""500mg"", ""value"": ""500"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}, {""api_name"": ""Vildagliptin"", ""strength"": {""raw"": ""50mg"", ""value"": ""50"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}], ""composition_complete"": ""unknown""}]",233714,Vildader Met 500mg/50mg Tablet,1.0,tablet,"[{""api_name"": ""Metformin"", ""strength"": {""raw"": ""500mg"", ""value"": ""500"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}, {""api_name"": ""Vildagliptin"", ""strength"": {""raw"": ""50mg"", ""value"": ""50"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}]",234820,Vildader Met 1000mg/50mg Tablet,1.0,tablet,"[{""api_name"": ""Metformin"", ""strength"": {""raw"": ""1000mg"", ""value"": ""1000"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}, {""api_name"": ""Vildagliptin"", ""strength"": {""raw"": ""50mg"", ""value"": ""50"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}]",236144,Vildamor Met 500mg/50mg Tablet,0.833,tablet,"[{""api_name"": ""Metformin"", ""strength"": {""raw"": ""500mg"", ""value"": ""500"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}, {""api_name"": ""Vildagliptin"", ""strength"": {""raw"": ""50mg"", ""value"": ""50"", ""unit"": ""mg"", ""denominator_value"": """", ""denominator_unit"": """", ""basis"": ""amount"", ""parse_status"": ""parsed""}}]",
