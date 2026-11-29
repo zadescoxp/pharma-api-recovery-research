@@ -1,8 +1,12 @@
 
 import pandas as pd
 import re
-from collections import Counter
 from pathlib import Path
+
+try:
+    from .field_extraction import extract_batch_number, extract_expiry_date
+except ImportError:
+    from field_extraction import extract_batch_number, extract_expiry_date
 
 ROOT = Path(__file__).resolve().parents[2]
 
@@ -15,45 +19,6 @@ OUTPUT_DIR = Path(__file__).parent / "output"
 OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
 
-def extract_batch_number(text):
-    pattern = (
-        r"\b(?:BATCH\s*(?:(?:NO|NUMBER)\b\.?\s*)?|"
-        r"B\s*\.?\s*NO\b\.?\s*|LOT\s*(?:NO\b\.?\s*)?)"
-        r"\s*[:#=\-]?\s*([A-Z0-9]+(?:[\-/][A-Z0-9]+)*)"
-    )
-    candidates = [
-        match.group(1).strip(" .,:;-")
-        for match in re.finditer(pattern, str(text), re.IGNORECASE)
-    ]
-    return Counter(candidates).most_common(1)[0][0] if candidates else ""
-
-
-def extract_expiry_date(text):
-    label = r"\b(?:EXP(?:IRY)?\.?|USE\s*BEFORE)(?:\s*DATE)?[\s:;#=.-]*"
-    month_date = (
-        r"(JAN(?:UARY)?|FEB(?:RUARY)?|MAR(?:CH)?|APR(?:IL)?|MAY|"
-        r"JUN(?:E)?|JUL(?:Y)?|AUG(?:UST)?|SEP(?:T(?:EMBER)?)?|"
-        r"OCT(?:OBER)?|NOV(?:EMBER)?|DEC(?:EMBER)?)[\s./-]+(\d{4})"
-    )
-    candidates = []
-    for match in re.finditer(label + month_date, str(text), re.IGNORECASE):
-        candidates.append(f"{match.group(1)[:3].upper()}.{match.group(2)}")
-
-    patterns = [
-        label + r"(\d{1,2}[\/\-]\d{4})",
-        label + r"(\d{4}[\/\-]\d{1,2})",
-        label + r"(\d{2}[\/\-]\d{2})"
-    ]
-
-    for pattern in patterns:
-        candidates.extend(
-            match.group(1).strip()
-            for match in re.finditer(pattern, str(text), re.IGNORECASE)
-        )
-
-    return Counter(candidates).most_common(1)[0][0] if candidates else ""
-
-
 def normalize(value):
     return re.sub(r"[^A-Z0-9]", "", str(value).upper())
 
@@ -61,7 +26,12 @@ def normalize(value):
 def normalize_expiry(value):
     # Ground-truth labels sometimes include the printed field name (for example,
     # "EXP JUL.2024"), while extracted predictions contain only the date.
-    value = re.sub(r"^\s*EXP(?:IRY)?\.?\s*", "", str(value), flags=re.IGNORECASE)
+    value = re.sub(
+        r"^\s*EXP(?:IRY)?\.?\s*(?:(?:DATE|DT)\.?\s*)?",
+        "",
+        str(value),
+        flags=re.IGNORECASE,
+    )
     return normalize(value)
 
 

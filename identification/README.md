@@ -15,3 +15,23 @@ The script reads the retained raw source at `knowledge_base/data/raw/A_Z_medicin
 - `identification/data/processed/india_dataset_audit.json` — row counts, duplicate note, coverage, and limitations.
 
 The project audit names `indian_medicine_data.csv` as a duplicate, but that file is absent from this checkout and was not ingested. The raw source remains unchanged. Source composition has at most two slots, so completeness is marked unknown. API name normalization handles whitespace and case; it does not map chemical synonyms or PubChem/ATC IDs. Strength values remain in source units, without unit conversion. Dosage form is inferred from pack-size label and product name by keyword rules.
+
+## Identify a medicine from an image
+
+From the repository root, run:
+
+```powershell
+python -m identification.pipeline.identification_pipeline identification\data\raw\medicine_images\public_dataset\train\tab_1000_jpg.rf.1850a1c82eaa61a0337913fb524a89b6.jpg --output identification\pipeline\output\identification.json
+```
+
+Replace the image argument with the actual path to the medicine image you want to identify. The text `path\to\medicine_image.jpg` is a placeholder, not an existing file.
+
+The pipeline runs PaddleOCR, extracts the medicine name, batch number, and expiry date, then uses RapidFuzz to return up to three catalog matches. Each match includes dosage form and the catalog's API names and strengths. `composition_complete` is included because the source catalog does not guarantee complete ingredient lists. The command prints the JSON record and optionally writes the same record to the path passed to `--output`.
+
+The same workflow is available as a Python function:
+
+```python
+from identification.pipeline import identify_medicine
+
+record = identify_medicine("path/to/medicine_image.jpg")
+```
