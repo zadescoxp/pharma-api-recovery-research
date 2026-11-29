@@ -1,0 +1,79 @@
+{
+  "image": "C:\\Users\\DELL\\pharma-api-recovery-research\\identification\\data\\raw\\medicine_images\\public_dataset\\train\\tab_1000_jpg.rf.1850a1c82eaa61a0337913fb524a89b6.jpg",
+  "medicine_name": "coated tablet contains",
+  "batch_number": "LPL",
+  "expiry_date": "OCT.2024",
+  "raw_ocr_text": "Tablets IP 5\nfrom light & moisture\nStorage: Store below 25°C Portected\nDosage( As directed by the Physiciao.\nKeap all medicines out of reach of\nColour: Titanium Dioxide IP\nchildren.\nExcipients\nEq, to Cefuroxime\nComposition:\nCeluroxime Axetil IP\nCefaprime-500\nNit to be mond hy fetall wiijeuil afe pe\nSCHEOULE HPAFUCPIPTION DRUD-\nEach flm-coated tablet contains\nComposition:\nTablets IP 500 mg\nCefaprime-500\nCefuroxime Axetil\ncoated tablet contains\nP-200\n500 mg\nP9-900\n-200\nq.s.\n500\nLeeford\nMfg. Lic. No.: L/20/2426/MB\nLeeford Healthcare Ltd.\nMig.Lic No. L/20/2426/MB\nCefaprone-500\nGealord in\n0207\nBATCHNO.LPL\n22262\nM.R.P.Rs.240.00\nMFG.DATENOV.2022\nPER 4 TABS.\nTAXES\nINCLOFALLT\nEXPIRYDATEOCT.2024",
+  "top_matches": [
+    {
+      "rank": 1,
+      "product_id": "5",
+      "product_name": "Avil 25 Tablet",
+      "matched_name": "avil 25 tablet",
+      "match_confidence": 0.855,
+      "dosage_form": "tablet",
+      "composition_complete": "unknown",
+      "api_composition": [
+        {
+          "api_name": "Pheniramine",
+          "strength": {
+            "raw": "25mg",
+            "value": "25",
+            "unit": "mg",
+            "denominator_value": "",
+            "denominator_unit": "",
+            "basis": "amount",
+            "parse_status": "parsed"
+          }
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "product_id": "16",
+      "product_name": "Arkamin Tablet",
+      "matched_name": "arkamin tablet",
+      "match_confidence": 0.855,
+      "dosage_form": "tablet",
+      "composition_complete": "unknown",
+      "api_composition": [
+        {
+          "api_name": "Clonidine",
+          "strength": {
+            "raw": "100mcg",
+            "value": "100",
+            "unit": "mcg",
+            "denominator_value": "",
+            "denominator_unit": "",
+            "basis": "amount",
+            "parse_status": "parsed"
+          }
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "product_id": "17",
+      "product_name": "Avomine Tablet",
+      "matched_name": "avomine tablet",
+      "match_confidence": 0.855,
+      "dosage_form": "tablet",
+      "composition_complete": "unknown",
+      "api_composition": [
+        {
+          "api_name": "Promethazine",
+          "strength": {
+            "raw": "25mg",
+            "value": "25",
+            "unit": "mg",
+            "denominator_value": "",
+            "denominator_unit": "",
+            "basis": "amount",
+            "parse_status": "parsed"
+          }
+        }
+      ]
+    }
+  ],
+  "warnings": []
+}

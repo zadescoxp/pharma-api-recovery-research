@@ -1,0 +1,115 @@
+{
+  "image": "C:\\Users\\DELL\\pharma-api-recovery-research\\identification\\data\\raw\\medicine_images\\public_dataset\\train\\tab_1018_jpg.rf.468b086c3dba55f4e211bdf9021acc4f.jpg",
+  "medicine_name": "Vildader Met 50 mg/500 mg",
+  "batch_number": "AB23022",
+  "expiry_date": "04/2025",
+  "raw_ocr_text": "Vda d Metormin HCTableP50mg/500mg\nVildagliptin IP\nEach film coated tablet contains:\n-0/\nVildader Met 50 mg/500 mg\nKeep out of reach of children.\nDosage : As directed by the Physician\nat a temperature not exceeding 30C.\nStore protected from moisture,\nFerric Oxide (Yellow) USP NF\nColours: Titanium Dioxide IP\nExcipients\nMetformin Hydrochloride IP\nVildagliptin IP\nEach film coated tablet contains\nVldaglin ad Metormin HCI Tablet P50 mg/500mg\nprescription of a Registered Medical Practitioner\nCAUTION: Not to be sold by retail without the\n/\nVildader Met 50 mg/500 mg\nmedical supervision.\nIt is dangerous to take this preparation except under\nSCHEDULE G PRESCRIPTION DRUG-CAUTION\nprescription of a Registered Medical Practitioner\nCAUTION\nto be sold by retalr without the\n50mg\nq.s.\n500 mg\n50mg\nManufactured in India by\nMfg. Lic. No.: G/25/2011\nGoregaon West, Mumbai-400 104\nNear Ayappa Temple, Bangur Nagar,\nKunthu Commerce Centre,\n302, 3rd Floor, Plot No.174\nMarketed by:\nDist. Valsad\nSelvas Road, Vapi - 396 195,\nPlot No.: 133/1 & 133/2, G.I.D.C,\nExemed Pharmaceuticals\nManufactured in India by:\nMfg. Lic. No. : G/25/2011\nGoregaon West, Mumbai – 400 104\nneai nyappaiempic, wanyui maya\nB.No.AB23022,MFG.Dt.05/2023,EXP.Dt.04/2025\nM.R.P.RS.209.00 PER15 TABS.INCL.OFALL TAXES",
+  "top_matches": [
+    {
+      "rank": 1,
+      "product_id": "233714",
+      "product_name": "Vildader Met 500mg/50mg Tablet",
+      "matched_name": "vildader met 500mg/50mg tablet",
+      "match_confidence": 1.0,
+      "dosage_form": "tablet",
+      "composition_complete": "unknown",
+      "api_composition": [
+        {
+          "api_name": "Metformin",
+          "strength": {
+            "raw": "500mg",
+            "value": "500",
+            "unit": "mg",
+            "denominator_value": "",
+            "denominator_unit": "",
+            "basis": "amount",
+            "parse_status": "parsed"
+          }
+        },
+        {
+          "api_name": "Vildagliptin",
+          "strength": {
+            "raw": "50mg",
+            "value": "50",
+            "unit": "mg",
+            "denominator_value": "",
+            "denominator_unit": "",
+            "basis": "amount",
+            "parse_status": "parsed"
+          }
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "product_id": "234820",
+      "product_name": "Vildader Met 1000mg/50mg Tablet",
+      "matched_name": "vildader met 1000mg/50mg tablet",
+      "match_confidence": 1.0,
+      "dosage_form": "tablet",
+      "composition_complete": "unknown",
+      "api_composition": [
+        {
+          "api_name": "Metformin",
+          "strength": {
+            "raw": "1000mg",
+            "value": "1000",
+            "unit": "mg",
+            "denominator_value": "",
+            "denominator_unit": "",
+            "basis": "amount",
+            "parse_status": "parsed"
+          }
+        },
+        {
+          "api_name": "Vildagliptin",
+          "strength": {
+            "raw": "50mg",
+            "value": "50",
+            "unit": "mg",
+            "denominator_value": "",
+            "denominator_unit": "",
+            "basis": "amount",
+            "parse_status": "parsed"
+          }
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "product_id": "236144",
+      "product_name": "Vildamor Met 500mg/50mg Tablet",
+      "matched_name": "vildamor met 500mg/50mg tablet",
+      "match_confidence": 0.833,
+      "dosage_form": "tablet",
+      "composition_complete": "unknown",
+      "api_composition": [
+        {
+          "api_name": "Metformin",
+          "strength": {
+            "raw": "500mg",
+            "value": "500",
+            "unit": "mg",
+            "denominator_value": "",
+            "denominator_unit": "",
+            "basis": "amount",
+            "parse_status": "parsed"
+          }
+        },
+        {
+          "api_name": "Vildagliptin",
+          "strength": {
+            "raw": "50mg",
+            "value": "50",
+            "unit": "mg",
+            "denominator_value": "",
+            "denominator_unit": "",
+            "basis": "amount",
+            "parse_status": "parsed"
+          }
+        }
+      ]
+    }
+  ],
+  "warnings": []
+}
