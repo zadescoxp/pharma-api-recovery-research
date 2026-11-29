@@ -1,0 +1,17 @@
+{
+  "total_images": 13,
+  "prediction_errors": 0,
+  "top1_product_correct": 3,
+  "top1_product_accuracy": 0.2308,
+  "top3_product_contains_actual": 3,
+  "top3_product_accuracy": 0.2308,
+  "top1_api_exact_matches": 6,
+  "top1_api_exact_accuracy": 0.4615,
+  "api_true_positives": 14,
+  "api_false_positives": 5,
+  "api_false_negatives": 13,
+  "api_micro_precision": 0.7368,
+  "api_micro_recall": 0.5185,
+  "api_micro_f1": 0.6087,
+  "api_normalization": "Salt forms and wording are normalized to active ingredient names; strengths are not included in API identity scores."
+}

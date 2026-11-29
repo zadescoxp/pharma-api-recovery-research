@@ -65,6 +65,12 @@ match_choices = [_match_key(name) for name in choices]
 
 
 def match_medicine(query, top_n=3):
+    """Return nearest products with normalized name-similarity scores.
+
+    ``match_confidence`` is the RapidFuzz ratio (0-100) divided by 100 after
+    removing dosage-form and strength boilerplate. It is a similarity measure,
+    not a calibrated probability that the product is correct.
+    """
 
     query = _match_key(query)
 

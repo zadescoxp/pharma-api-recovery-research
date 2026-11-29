@@ -35,3 +35,13 @@ from identification.pipeline import identify_medicine
 
 record = identify_medicine("path/to/medicine_image.jpg")
 ```
+
+## Match confidence and ambiguity
+
+`match_confidence` is a RapidFuzz name-similarity score normalized to `0.0`–`1.0`; it is not a probability. The initial bands in `identification/confidence.py` are high (at least `0.85`), medium (`0.65`–`0.849`), low (`0.50`–`0.649`), and unmatched (below `0.50`). High matches are accepted only when strength, dosage form, API composition, and catalog-completeness checks support the result. Medium matches and ambiguous or incomplete records go to manual review; low and unmatched results are rejected. These thresholds are starting values and should be tuned against labeled validation data.
+
+Run the confidence decision tests with:
+
+```powershell
+python -m unittest discover -s identification/tests -v
+```

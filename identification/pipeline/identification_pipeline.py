@@ -9,13 +9,13 @@ from __future__ import annotations
 import argparse
 import json
 import re
-import tempfile
 from pathlib import Path
 from typing import Any
 
 import cv2
 from paddleocr import PaddleOCR
 
+from ..confidence import decide_match
 from ..medicine_matcher import match_medicine
 from ..ocr.field_extraction import extract_batch_number, extract_expiry_date
 
@@ -60,32 +60,25 @@ def _read_text(image_path: Path) -> tuple[str, list[tuple[str, float | None]]]:
     if image is None:
         raise ValueError(f"Could not read image: {image_path}")
 
-    # OpenCV re-encoding to PNG avoids PaddleX decoder failures on some source
-    # JPEGs and mirrors the stable input path used by the OCR comparison run.
-    with tempfile.TemporaryDirectory(prefix="medicine_ocr_") as temp_dir:
-        png_path = Path(temp_dir) / "input.png"
-        if not cv2.imwrite(str(png_path), image):
-            raise OSError(f"Could not prepare OCR input image: {image_path}")
-
-        results = _get_ocr().predict(str(png_path))
-        # PaddleOCR may return a lazy iterator; consume it before the temp file
-        # is removed.
-        lines: list[tuple[str, float | None]] = []
-        for result in results:
-            texts = _result_value(result, "rec_texts", [])
-            scores = _result_value(result, "rec_scores", [])
-            texts = [] if texts is None else list(texts)
-            scores = [] if scores is None else list(scores)
-            for index, text in enumerate(texts):
-                score = None
-                if index < len(scores):
-                    try:
-                        score = float(scores[index])
-                    except (TypeError, ValueError):
-                        pass
-                cleaned = re.sub(r"\s+", " ", str(text)).strip()
-                if cleaned:
-                    lines.append((cleaned, score))
+    # PaddleOCR accepts an in-memory ndarray. Avoid temporary image files,
+    # which can fail in restricted Windows workspaces and are unnecessary.
+    results = _get_ocr().predict(image)
+    lines: list[tuple[str, float | None]] = []
+    for result in results:
+        texts = _result_value(result, "rec_texts", [])
+        scores = _result_value(result, "rec_scores", [])
+        texts = [] if texts is None else list(texts)
+        scores = [] if scores is None else list(scores)
+        for index, text in enumerate(texts):
+            score = None
+            if index < len(scores):
+                try:
+                    score = float(scores[index])
+                except (TypeError, ValueError):
+                    pass
+            cleaned = re.sub(r"\s+", " ", str(text)).strip()
+            if cleaned:
+                lines.append((cleaned, score))
 
     return "\n".join(text for text, _ in lines), lines
 
@@ -194,6 +187,16 @@ def identify_medicine(image_path: str | Path, top_n: int = 3) -> dict[str, Any]:
             medicine_name = candidate
             matches = candidate_matches
 
+    match_decision = decide_match(matches, ocr_text)
+    selected_index = match_decision["selected_index"]
+    if selected_index is not None:
+        match_decision["similarity_rank_index"] = selected_index
+        match_decision["selected_index"] = 0
+        if selected_index:
+            matches = [matches[selected_index]] + [
+                match for index, match in enumerate(matches) if index != selected_index
+            ]
+
     warnings = []
     if not ocr_text:
         warnings.append("PaddleOCR did not recognize any text.")
@@ -212,6 +215,7 @@ def identify_medicine(image_path: str | Path, top_n: int = 3) -> dict[str, Any]:
             _format_match(match, rank)
             for rank, match in enumerate(matches, start=1)
         ],
+        "match_decision": match_decision,
         "warnings": warnings,
     }
 
