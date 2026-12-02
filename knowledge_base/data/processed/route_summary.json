@@ -1,0 +1,74 @@
+{
+  "products": 253973,
+  "threshold": 0.5,
+  "ahp_weights": {
+    "S": 0.2683,
+    "M": 0.0988,
+    "Y": 0.1651,
+    "P": 0.0988,
+    "V": 0.0605,
+    "E": 0.0402,
+    "D": 0.2683
+  },
+  "ahp_consistency": {
+    "lambda_max": 7.0905,
+    "CI": 0.0151,
+    "CR": 0.0114
+  },
+  "gate_passed": 135698,
+  "gate_passed_pct": 53.43,
+  "route_x_status": [
+    {
+      "route": "compost",
+      "route_status": "candidate",
+      "products": 318,
+      "pct": 0.13
+    },
+    {
+      "route": "crude_extract_industrial",
+      "route_status": "candidate",
+      "products": 2524,
+      "pct": 0.99
+    },
+    {
+      "route": "crude_extract_industrial",
+      "route_status": "supported",
+      "products": 56411,
+      "pct": 22.21
+    },
+    {
+      "route": "mineral_agriculture",
+      "route_status": "candidate",
+      "products": 116,
+      "pct": 0.05
+    },
+    {
+      "route": "recover_and_purify",
+      "route_status": "supported",
+      "products": 3126,
+      "pct": 1.23
+    },
+    {
+      "route": "safe_disposal",
+      "route_status": "below_threshold",
+      "products": 3956,
+      "pct": 1.56
+    },
+    {
+      "route": "safe_disposal",
+      "route_status": "gate",
+      "products": 118275,
+      "pct": 46.57
+    },
+    {
+      "route": "safe_disposal",
+      "route_status": "no_evidence",
+      "products": 69247,
+      "pct": 27.27
+    }
+  ],
+  "reuse_route_supported": 59537,
+  "reuse_route_supported_pct": 23.44,
+  "reuse_route_candidate": 2958,
+  "reuse_route_candidate_pct": 1.16
+}

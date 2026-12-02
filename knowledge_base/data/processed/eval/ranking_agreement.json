@@ -1,0 +1,18 @@
+{
+  "n_apis": 5,
+  "apis": {
+    "gabapentin": 95.0,
+    "ibuprofen": 67.6,
+    "losartan": 88.0,
+    "metformin": 37.0,
+    "paracetamol": 58.7
+  },
+  "spearman_score_vs_yield": 0.1,
+  "spearman_score_without_Y_vs_yield": -0.6,
+  "spearman_single_criterion_D_vs_yield": -0.354,
+  "spearman_single_criterion_V_vs_yield": -0.5,
+  "spearman_single_criterion_S_vs_yield": null,
+  "random_baseline_mean_spearman": 0.003,
+  "random_baseline_p_ge_observed_without_Y": 0.8821,
+  "caveat": "n is small; Y enters the full score, so only the without-Y correlation is an out-of-sample check of the other criteria."
+}

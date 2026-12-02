@@ -1,0 +1,11 @@
+api,route,status,n_grade_A,S,M,Y,P,V,E,D,score,chosen,routed_to
+paracetamol,recover_and_purify,supported,2,0.88,1.0,0.614,1.0,1.0,0.593,0.667,0.7982,False,crude_extract_industrial
+paracetamol,crude_extract_industrial,supported,3,0.88,1.0,1.0,1.0,1.0,0.593,1.0,0.9514,True,crude_extract_industrial
+metformin,recover_and_purify,supported,1,0.88,1.0,0.37,1.0,0.918,0.599,0.333,0.6638,False,crude_extract_industrial
+metformin,crude_extract_industrial,supported,2,0.88,1.0,1.0,1.0,0.918,0.599,0.667,0.8573,True,crude_extract_industrial
+pregabalin,recover_and_purify,supported,1,0.88,1.0,0.0,0.5,0.805,0.886,0.333,0.5581,True,recover_and_purify
+pregabalin,crude_extract_industrial,none,0,0.88,1.0,1.0,1.0,0.805,0.886,0.0,0.6831,False,recover_and_purify
+losartan,recover_and_purify,supported,1,0.88,1.0,0.88,1.0,0.687,0.694,0.333,0.7379,True,recover_and_purify
+losartan,crude_extract_industrial,none,0,0.88,1.0,1.0,1.0,0.687,0.694,0.0,0.6683,False,recover_and_purify
+gabapentin,recover_and_purify,supported,1,0.88,1.0,0.95,0.5,0.74,0.878,0.333,0.7107,False,crude_extract_industrial
+gabapentin,crude_extract_industrial,supported,1,0.88,1.0,1.0,1.0,0.74,0.878,0.333,0.7683,True,crude_extract_industrial

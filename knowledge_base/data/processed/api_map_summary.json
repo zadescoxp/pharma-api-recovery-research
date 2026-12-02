@@ -1,0 +1,29 @@
+{
+  "source": "identification/data/processed/india_product_apis.csv",
+  "distinct_api_names": 1716,
+  "lookup_status_counts": {
+    "resolved": 1249,
+    "needs_review": 166,
+    "atc_only": 105,
+    "unresolved": 196
+  },
+  "names_with_cid": 1415,
+  "names_with_who_atc": 1354,
+  "ingredient_rows_total": 366144,
+  "ingredient_rows_with_cid_pct": 96.34,
+  "ingredient_rows_with_atc_pct": 93.97,
+  "lookup_method_counts": {
+    "direct": 1397,
+    "variant": 18
+  },
+  "names_with_atc_from_who_index": 1299,
+  "names_with_atc_only_from_pubchem_who_deposit": 55,
+  "names_with_only_who_combination_codes": 11,
+  "ingredient_rows_with_atc_or_combination_pct": 94.09,
+  "names_with_spelling_fix": 39,
+  "pubchem_cache_date": "2026-12-01",
+  "cid_choice_counts": {
+    "first_pass_cache": 1415
+  },
+  "offline_run": true
+}

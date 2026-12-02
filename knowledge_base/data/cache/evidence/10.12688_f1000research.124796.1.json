@@ -1,0 +1,18 @@
+{
+ "doi": "10.12688/f1000research.124796.1",
+ "title": "Recent advancements in machine vision methods for product code recognition: A systematic review",
+ "journal": "F1000Research",
+ "year": 2022,
+ "authors": [
+  "Koponen, Jarmo",
+  "Haataja, Keijo",
+  "Toivanen, Pekka"
+ ],
+ "type": "journal-article",
+ "abstract": "Background: \n                    Manufacturing markings printed on products play an important role in the handling and use of pharmaceuticals and perishable foods. Currently, optical character recognition, neural networks, deep learning-based methods, and combinations of these methods are used to recognize these codes.\n                   \n                   \n                     Methods: \n                    This systematic review was performed to find papers that can answer the following research questions: How have machine vision methods that can recognize product texts evolved over the past eight years? What are the most common difficulties in recognizing product texts? Articles published between 2012 and 2020 were systematically searched from Science Direct/SCOPUS, and Google Scholar in November-December 2020. Ten studies were eligible, with inclusion criteria: details about the recognition method used, performance analysis result, imaging method, product and the text printed on it.\n                   \n                   \n                     Results: \n                    Product text recognition methods have evolved significantly over the last two years to tolerate the most common difficulties in the field. This is due to the ability of the deep learning neural network (DNN) architectures such as convolutional neural networks (CNN) to extract and learn salient character features straight from packaging surface images. Four of the most recent methods use two consecutive deep learning networks, one detecting the text area based on an image captured from the product package's surface and the other recognizing the characters within. Furthermore, this paper presents solutions to the most common product text recognition difficulties.\n                   \n                   \n                     Conclusions: \n                    There were a limited number of studies that met the eligibility criteria for this systematic review. The study's aim was to evaluate the development of machine vision methods for recognizing manufacturing marking texts printed on the surface of products. The study results demonstrated how methods have evolved over time, beginning with optical character recognition, and advancing to methods which can recognize texts despite the field's most common problems.",
+ "abstract_source": "crossref",
+ "pmid": "37767074",
+ "is_oa": true,
+ "crossref_status": 200,
+ "oa_url": "https://doi.org/10.12688/f1000research.124796.1"
+}

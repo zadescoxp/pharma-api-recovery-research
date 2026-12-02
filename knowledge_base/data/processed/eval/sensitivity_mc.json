@@ -1,0 +1,19 @@
+{
+  "draws": 2000,
+  "pilot_route_kept_share": {
+    "around_ahp_k50": {
+      "paracetamol": 1.0,
+      "metformin": 1.0,
+      "pregabalin": 0.887,
+      "losartan": 1.0,
+      "gabapentin": 1.0
+    },
+    "uniform_dirichlet": {
+      "paracetamol": 1.0,
+      "metformin": 1.0,
+      "pregabalin": 0.844,
+      "losartan": 0.996,
+      "gabapentin": 0.998
+    }
+  }
+}

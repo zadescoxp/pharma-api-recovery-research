@@ -1,0 +1,13914 @@
+{
+"(+)-etodolac": [],
+"(+-)-dimethindene": [],
+"(+-)-methionine": [],
+"(+-)-tetrahydrozoline": [],
+"(-)-oxyfedrine": [],
+"(2s,4r)-pentane-1,2,3,4,5-pentol": [],
+"(s)-metoprolol": [],
+"1,4-dichlorobenzene": [],
+"1-butanol": [],
+"4-aminopyridine": [],
+"4-chloro-3-methylphenol": [],
+"5,7-diiodo-8-hydroxyquinoline": [],
+"50000 daltons": [],
+"6-aminohexanoic acid": [],
+"abacavir": [
+[
+"J05AF06",
+"abacavir"
+]
+],
+"abatacept": [
+[
+"L04AA24",
+"abatacept"
+]
+],
+"abciximab": [
+[
+"B01AC13",
+"abciximab"
+]
+],
+"abemaciclib": [
+[
+"L01EF03",
+"abemaciclib"
+]
+],
+"abiraterone": [
+[
+"L02BX03",
+"abiraterone"
+],
+[
+"L02BX53",
+"abiraterone and corticosteroids"
+]
+],
+"abiraterone acetate": [],
+"acalabrutinib": [
+[
+"L01EL02",
+"acalabrutinib"
+]
+],
+"acamprosate": [
+[
+"N07BB03",
+"acamprosate"
+]
+],
+"acarbose": [
+[
+"A10BF01",
+"acarbose"
+]
+],
+"acebrophylline": [],
+"aceclofenac": [
+[
+"M01AB16",
+"aceclofenac"
+],
+[
+"M02AA25",
+"aceclofenac"
+]
+],
+"acenocoumarol": [
+[
+"B01AA07",
+"acenocoumarol"
+]
+],
+"acetaminophen": [],
+"acetazolamide": [
+[
+"S01EC01",
+"acetazolamide"
+]
+],
+"acetic acid": [
+[
+"G01AD02",
+"acetic acid"
+],
+[
+"S02AA10",
+"acetic acid"
+]
+],
+"acetylcysteine": [
+[
+"R05CB01",
+"acetylcysteine"
+],
+[
+"S01XA08",
+"acetylcysteine"
+],
+[
+"V03AB23",
+"acetylcysteine"
+]
+],
+"acitretin": [
+[
+"D05BB02",
+"acitretin"
+]
+],
+"acotiamide": [
+[
+"A03FA10",
+"acotiamide"
+]
+],
+"acrivastine": [
+[
+"R06AX18",
+"acrivastine"
+]
+],
+"actarit": [],
+"acyclovir": [],
+"adalimumab": [
+[
+"L04AB04",
+"adalimumab"
+]
+],
+"adapalene": [
+[
+"D10AD03",
+"adapalene"
+],
+[
+"D10AD53",
+"adapalene, combinations"
+]
+],
+"adapting electrolyte solutions": [],
+"adefovir": [
+[
+"J05AF08",
+"adefovir dipivoxil"
+]
+],
+"ademetionine": [
+[
+"A16AA02",
+"ademetionine"
+]
+],
+"adenosine": [
+[
+"C01EB10",
+"adenosine"
+]
+],
+"ado-trastuzumab emtansine": [],
+"adrenaline": [],
+"adrenochrome monosemicarbazone": [],
+"afatinib": [
+[
+"L01EB03",
+"afatinib"
+]
+],
+"afatinib dimaleate": [],
+"aflapin": [],
+"aflibercept": [
+[
+"L01XX44",
+"aflibercept"
+],
+[
+"S01LA05",
+"aflibercept"
+]
+],
+"agomelatine": [
+[
+"N06AX22",
+"agomelatine"
+]
+],
+"albendazole": [
+[
+"P02CA03",
+"albendazole"
+],
+[
+"P02CA53",
+"albendazole and ivermectin"
+]
+],
+"albumin": [
+[
+"A07XA01",
+"albumin tannate"
+],
+[
+"A07XA51",
+"albumin tannate, combinations"
+],
+[
+"B05AA01",
+"albumin"
+]
+],
+"alcaftadine": [
+[
+"S01GX11",
+"alcaftadine"
+]
+],
+"alcohol": [],
+"alendronic acid": [
+[
+"M05BA04",
+"alendronic acid"
+],
+[
+"M05BB03",
+"alendronic acid and colecalciferol"
+],
+[
+"M05BB05",
+"alendronic acid, calcium and colecalciferol, sequential"
+],
+[
+"M05BB06",
+"alendronic acid and alfacalcidol, sequential"
+]
+],
+"alfacalcidol": [
+[
+"A11CC03",
+"alfacalcidol"
+]
+],
+"alfuzosin": [
+[
+"G04CA01",
+"alfuzosin"
+],
+[
+"G04CA51",
+"alfuzosin and finasteride"
+]
+],
+"alginic acid": [
+[
+"A02BX13",
+"alginic acid"
+]
+],
+"aliskiren": [
+[
+"C09XA02",
+"aliskiren"
+],
+[
+"C09XA52",
+"aliskiren and hydrochlorothiazide"
+],
+[
+"C09XA53",
+"aliskiren and amlodipine"
+],
+[
+"C09XA54",
+"aliskiren, amlodipine and hydrochlorothiazide"
+]
+],
+"allantoin": [],
+"allium cepa": [],
+"allopurinol": [
+[
+"M04AA01",
+"allopurinol"
+],
+[
+"M04AA51",
+"allopurinol, combinations"
+]
+],
+"allylestrenol": [
+[
+"G03DC01",
+"allylestrenol"
+]
+],
+"almagate": [
+[
+"A02AD03",
+"almagate"
+]
+],
+"almotriptan": [
+[
+"N02CC05",
+"almotriptan"
+]
+],
+"aloe vera": [],
+"alogliptin": [
+[
+"A10BH04",
+"alogliptin"
+]
+],
+"alpelisib": [
+[
+"L01EM03",
+"alpelisib"
+]
+],
+"alpha glycerylphosphorylcholine": [],
+"alpha ketoanalogue": [],
+"alpha lipoic acid": [],
+"alpha-amylase": [],
+"alpha-beta arteether": [],
+"alpha-galactosidase": [],
+"alprazolam": [
+[
+"N05BA12",
+"alprazolam"
+]
+],
+"alprostadil": [
+[
+"C01EA01",
+"alprostadil"
+],
+[
+"G04BE01",
+"alprostadil"
+]
+],
+"alteplase": [
+[
+"B01AD02",
+"alteplase"
+],
+[
+"S01XA13",
+"alteplase"
+]
+],
+"altretamine": [
+[
+"L01XX03",
+"altretamine"
+]
+],
+"aluminium": [
+[
+"A02AB01",
+"aluminium hydroxide"
+],
+[
+"A02AB03",
+"aluminium phosphate"
+],
+[
+"A02AB05",
+"aluminium acetoacetate"
+],
+[
+"A02AB07",
+"aluminium glycinate"
+],
+[
+"C05AX01",
+"aluminium preparations"
+],
+[
+"C10AB03",
+"aluminium clofibrate"
+],
+[
+"C10AD04",
+"aluminium nicotinate"
+],
+[
+"D09AA08",
+"aluminium chlorohydrate"
+],
+[
+"D10AX01",
+"aluminium chloride"
+],
+[
+"D10AX04",
+"aluminium oxide"
+],
+[
+"M05BX02",
+"aluminium chlorohydrate"
+],
+[
+"S02AA04",
+"aluminium acetotartrate"
+]
+],
+"aluminium hydroxide": [
+[
+"A02AB01",
+"aluminium hydroxide"
+]
+],
+"amantadine": [
+[
+"N04BB01",
+"amantadine"
+]
+],
+"ambrisentan": [
+[
+"C02KX02",
+"ambrisentan"
+],
+[
+"C02KX52",
+"ambrisentan and tadalafil"
+]
+],
+"ambroxol": [
+[
+"R02AD05",
+"ambroxol"
+],
+[
+"R05CB06",
+"ambroxol"
+]
+],
+"amifostine": [
+[
+"V03AF05",
+"amifostine"
+]
+],
+"amikacin": [
+[
+"D06AX12",
+"amikacin"
+],
+[
+"J01GB06",
+"amikacin"
+],
+[
+"S01AA21",
+"amikacin"
+]
+],
+"amiloride": [
+[
+"C03DB01",
+"amiloride"
+]
+],
+"amineptine": [
+[
+"N06AA19",
+"amineptine"
+]
+],
+"aminexil": [],
+"amino acids": [
+[
+"B05BA01",
+"amino acids"
+]
+],
+"aminobenzoic acid": [
+[
+"D02BA01",
+"aminobenzoic acid"
+]
+],
+"aminophylline": [
+[
+"R03DA05",
+"aminophylline"
+],
+[
+"R03DA55",
+"aminophylline, combinations"
+],
+[
+"R03DB05",
+"aminophylline and adrenergics"
+]
+],
+"amiodarone": [
+[
+"C01BD01",
+"amiodarone"
+]
+],
+"amisulpride": [
+[
+"N05AL05",
+"amisulpride"
+]
+],
+"amitriptyline": [
+[
+"N06AA09",
+"amitriptyline"
+],
+[
+"N06CA01",
+"amitriptyline and psycholeptics"
+]
+],
+"amlexanox": [
+[
+"A01AD07",
+"amlexanox"
+],
+[
+"R03DX01",
+"amlexanox"
+]
+],
+"amlodipine": [
+[
+"C08CA01",
+"amlodipine"
+],
+[
+"C08CA51",
+"amlodipine and celecoxib"
+],
+[
+"C08GA02",
+"amlodipine and diuretics"
+]
+],
+"ammonium": [
+[
+"B05XA04",
+"ammonium chloride"
+],
+[
+"G04BA01",
+"ammonium chloride"
+]
+],
+"ammonium chloride": [
+[
+"B05XA04",
+"ammonium chloride"
+],
+[
+"G04BA01",
+"ammonium chloride"
+]
+],
+"ammonium lactate": [],
+"amodiaquine": [
+[
+"P01BA06",
+"amodiaquine"
+]
+],
+"amorolfine": [
+[
+"D01AE16",
+"amorolfine"
+]
+],
+"amoxapine": [
+[
+"N06AA17",
+"amoxapine"
+]
+],
+"amoxicillin": [
+[
+"J01CA04",
+"amoxicillin"
+],
+[
+"J01CR02",
+"amoxicillin and beta-lactamase inhibitor"
+]
+],
+"amoxycillin": [],
+"amphotericin b": [
+[
+"A01AB04",
+"amphotericin b"
+],
+[
+"A07AA07",
+"amphotericin b"
+],
+[
+"G01AA03",
+"amphotericin b"
+],
+[
+"J02AA01",
+"amphotericin b"
+]
+],
+"ampicillin": [
+[
+"J01CA01",
+"ampicillin"
+],
+[
+"J01CA51",
+"ampicillin, combinations"
+],
+[
+"J01CR01",
+"ampicillin and beta-lactamase inhibitor"
+],
+[
+"S01AA19",
+"ampicillin"
+]
+],
+"amrinone": [
+[
+"C01CE01",
+"amrinone"
+]
+],
+"amtolmetin guacil": [],
+"amylmetacresol": [],
+"an inositol": [],
+"anastrozole": [
+[
+"L02BG03",
+"anastrozole"
+]
+],
+"anidulafungin": [
+[
+"J02AX06",
+"anidulafungin"
+]
+],
+"antacids with anti spasmodics": [],
+"anti rh d immunoglobulin": [],
+"antithymocyte immunoglobulins": [],
+"apixaban": [
+[
+"B01AF02",
+"apixaban"
+]
+],
+"apomorphine": [
+[
+"G04BE07",
+"apomorphine"
+],
+[
+"N04BC07",
+"apomorphine"
+]
+],
+"apraclonidine": [
+[
+"S01EA03",
+"apraclonidine"
+]
+],
+"apremilast": [
+[
+"L04AA32",
+"apremilast"
+]
+],
+"aprepitant": [
+[
+"A04AD12",
+"aprepitant"
+]
+],
+"aprotinin": [
+[
+"B02AB01",
+"aprotinin"
+]
+],
+"ardeparin": [],
+"arformoterol": [],
+"arginine": [
+[
+"A05BA01",
+"arginine glutamate"
+],
+[
+"B05XB01",
+"arginine hydrochloride"
+],
+[
+"V03AF11",
+"arginine and lysine"
+]
+],
+"aripiprazole": [
+[
+"N05AX12",
+"aripiprazole"
+]
+],
+"armodafinil": [
+[
+"N06BA13",
+"armodafinil"
+]
+],
+"arsenic trioxide": [
+[
+"L01XX27",
+"arsenic trioxide"
+]
+],
+"arteether": [],
+"artemether": [
+[
+"P01BE02",
+"artemether"
+],
+[
+"P01BF01",
+"artemether and lumefantrine"
+]
+],
+"arterolane": [
+[
+"P01BX02",
+"arterolane and piperaquine"
+]
+],
+"artesunate": [
+[
+"P01BE03",
+"artesunate"
+],
+[
+"P01BF02",
+"artesunate and mefloquine"
+],
+[
+"P01BF03",
+"artesunate and amodiaquine"
+],
+[
+"P01BF04",
+"artesunate, sulfalene and pyrimethamine"
+],
+[
+"P01BF06",
+"artesunate and pyronaridine"
+],
+[
+"P01BF09",
+"artesunate, sulfadoxine and pyrimethamine"
+]
+],
+"ascorbic acid": [
+[
+"A11GA01",
+"ascorbic acid (vit c)"
+],
+[
+"A11GB01",
+"ascorbic acid (vit c) and calcium"
+],
+[
+"G01AD03",
+"ascorbic acid"
+],
+[
+"S01XA15",
+"ascorbic acid"
+]
+],
+"asenapine": [
+[
+"N05AH05",
+"asenapine"
+]
+],
+"asparaginase": [
+[
+"L01XX02",
+"asparaginase"
+]
+],
+"aspirin": [],
+"astaxanthin": [],
+"astemizole": [
+[
+"R06AX11",
+"astemizole"
+]
+],
+"atazanavir": [
+[
+"J05AE08",
+"atazanavir"
+],
+[
+"J05AR15",
+"atazanavir and cobicistat"
+],
+[
+"J05AR23",
+"atazanavir and ritonavir"
+]
+],
+"atenolol": [
+[
+"C07AB03",
+"atenolol"
+],
+[
+"C07BB03",
+"atenolol and thiazides"
+],
+[
+"C07CB03",
+"atenolol and other diuretics"
+],
+[
+"C07CB53",
+"atenolol and other diuretics, combinations"
+],
+[
+"C07DB01",
+"atenolol, thiazides and other diuretics"
+],
+[
+"C07FB03",
+"atenolol and nifedipine"
+]
+],
+"atezolizumab": [
+[
+"L01FF05",
+"atezolizumab"
+]
+],
+"atomoxetine": [
+[
+"N06BA09",
+"atomoxetine"
+]
+],
+"atorvastatin": [
+[
+"C10AA05",
+"atorvastatin"
+],
+[
+"C10BA05",
+"atorvastatin and ezetimibe"
+],
+[
+"C10BA08",
+"atorvastatin and omega-3 fatty acids"
+],
+[
+"C10BA16",
+"atorvastatin and fenofibrate"
+],
+[
+"C10BX03",
+"atorvastatin and amlodipine"
+],
+[
+"C10BX06",
+"atorvastatin, acetylsalicylic acid and ramipril"
+],
+[
+"C10BX08",
+"atorvastatin and acetylsalicylic acid"
+],
+[
+"C10BX11",
+"atorvastatin, amlodipine and perindopril"
+],
+[
+"C10BX12",
+"atorvastatin, acetylsalicylic acid and perindopril"
+],
+[
+"C10BX15",
+"atorvastatin and perindopril"
+],
+[
+"C10BX18",
+"atorvastatin, amlodipine and ramipril"
+],
+[
+"C10BX19",
+"atorvastatin, amlodipine and candesartan"
+]
+],
+"atosiban": [
+[
+"G02CX01",
+"atosiban"
+]
+],
+"atracurium": [
+[
+"M03AC04",
+"atracurium"
+]
+],
+"atropine": [
+[
+"A03BA01",
+"atropine"
+],
+[
+"A03CB03",
+"atropine and psycholeptics"
+],
+[
+"S01FA01",
+"atropine"
+]
+],
+"avanafil": [
+[
+"G04BE10",
+"avanafil"
+]
+],
+"avibactam": [],
+"axitinib": [
+[
+"L01EK01",
+"axitinib"
+]
+],
+"azacitidine": [
+[
+"L01BC07",
+"azacitidine"
+]
+],
+"azathioprine": [
+[
+"L04AX01",
+"azathioprine"
+]
+],
+"azelaic acid": [
+[
+"D10AX03",
+"azelaic acid"
+]
+],
+"azelastine": [
+[
+"R01AC03",
+"azelastine"
+],
+[
+"R06AX19",
+"azelastine"
+],
+[
+"S01GX07",
+"azelastine"
+]
+],
+"azelnidipine": [],
+"azilsartan": [
+[
+"C09CA09",
+"azilsartan medoxomil"
+],
+[
+"C09DA09",
+"azilsartan medoxomil and diuretics"
+]
+],
+"azilsartan medoxomil": [
+[
+"C09CA09",
+"azilsartan medoxomil"
+],
+[
+"C09DA09",
+"azilsartan medoxomil and diuretics"
+]
+],
+"azithromycin": [
+[
+"J01FA10",
+"azithromycin"
+],
+[
+"J01RA07",
+"azithromycin, fluconazole and secnidazole"
+],
+[
+"S01AA26",
+"azithromycin"
+]
+],
+"aztreonam": [
+[
+"J01DF01",
+"aztreonam"
+],
+[
+"J01DF51",
+"aztreonam and beta-lactamase inhibitor"
+]
+],
+"bacampicillin": [
+[
+"J01CA06",
+"bacampicillin"
+]
+],
+"bacillus calmette-guerin": [],
+"bacillus calmette-guerin strain": [],
+"bacillus clausii": [],
+"bacitracin": [
+[
+"D06AX05",
+"bacitracin"
+],
+[
+"J01XX10",
+"bacitracin"
+],
+[
+"R02AB04",
+"bacitracin"
+],
+[
+"S01AA32",
+"bacitracin"
+]
+],
+"baclofen": [
+[
+"M03BX01",
+"baclofen"
+]
+],
+"bacterial lysate": [],
+"balofloxacin": [],
+"balsalazide": [
+[
+"A07EC04",
+"balsalazide"
+]
+],
+"bambuterol": [
+[
+"R03CC12",
+"bambuterol"
+]
+],
+"bangarus caeruleus": [],
+"baricitinib": [
+[
+"L04AF02",
+"baricitinib"
+]
+],
+"basiliximab": [
+[
+"L04AC02",
+"basiliximab"
+]
+],
+"becaplermin": [
+[
+"A01AD08",
+"becaplermin"
+],
+[
+"D03AX06",
+"becaplermin"
+]
+],
+"beclometasone": [
+[
+"A07EA07",
+"beclometasone"
+],
+[
+"D07AC15",
+"beclometasone"
+],
+[
+"D07CC04",
+"beclometasone and antibiotics"
+],
+[
+"R01AD01",
+"beclometasone"
+],
+[
+"R03BA01",
+"beclometasone"
+]
+],
+"belladonna dry extract": [],
+"bemiparin": [
+[
+"B01AB12",
+"bemiparin"
+]
+],
+"bempedoic acid": [
+[
+"C10AX15",
+"bempedoic acid"
+],
+[
+"C10BA10",
+"bempedoic acid and ezetimibe"
+]
+],
+"benazepril": [
+[
+"C09AA07",
+"benazepril"
+],
+[
+"C09BA07",
+"benazepril and diuretics"
+],
+[
+"C09BB13",
+"benazepril and amlodipine"
+]
+],
+"bendamustine": [
+[
+"L01AA09",
+"bendamustine"
+]
+],
+"benfotiamine": [
+[
+"A11DA03",
+"benfotiamine"
+]
+],
+"benidipine": [
+[
+"C08CA15",
+"benidipine"
+]
+],
+"benserazide": [],
+"benzathine penicillin g": [],
+"benzocaine": [
+[
+"C05AD03",
+"benzocaine"
+],
+[
+"D04AB04",
+"benzocaine"
+],
+[
+"N01BA05",
+"benzocaine"
+],
+[
+"R02AD01",
+"benzocaine"
+]
+],
+"benzoic acid": [],
+"benzoin": [],
+"benzonatate": [
+[
+"R05DB01",
+"benzonatate"
+]
+],
+"benzoxonium": [
+[
+"A01AB14",
+"benzoxonium chloride"
+],
+[
+"D08AJ05",
+"benzoxonium chloride"
+]
+],
+"benzoxonium chloride": [
+[
+"A01AB14",
+"benzoxonium chloride"
+],
+[
+"D08AJ05",
+"benzoxonium chloride"
+]
+],
+"benzoyl peroxide": [
+[
+"D10AE01",
+"benzoyl peroxide"
+],
+[
+"D10AE51",
+"benzoyl peroxide, combinations"
+]
+],
+"benzthiazide": [],
+"benzydamine": [
+[
+"A01AD02",
+"benzydamine"
+],
+[
+"G02CC03",
+"benzydamine"
+],
+[
+"M01AX07",
+"benzydamine"
+],
+[
+"M02AA05",
+"benzydamine"
+],
+[
+"R02AX03",
+"benzydamine"
+]
+],
+"benzyl alcohol": [
+[
+"P03AX06",
+"benzyl alcohol"
+]
+],
+"benzyl nicotinate": [],
+"bepotastine": [],
+"besifloxacin": [
+[
+"S01AE08",
+"besifloxacin"
+]
+],
+"beta carotene": [],
+"beta-carotene": [],
+"beta-cyclodextrin": [],
+"beta-lactose": [],
+"betahistine": [
+[
+"N07CA01",
+"betahistine"
+]
+],
+"betamethasone": [
+[
+"A07EA04",
+"betamethasone"
+],
+[
+"C05AA05",
+"betamethasone"
+],
+[
+"D07AC01",
+"betamethasone"
+],
+[
+"D07BC01",
+"betamethasone and antiseptics"
+],
+[
+"D07CC01",
+"betamethasone and antibiotics"
+],
+[
+"D07XC01",
+"betamethasone"
+],
+[
+"H02AB01",
+"betamethasone"
+],
+[
+"R01AD06",
+"betamethasone"
+],
+[
+"R03BA04",
+"betamethasone"
+],
+[
+"S01BA06",
+"betamethasone"
+],
+[
+"S01BB04",
+"betamethasone and mydriatics"
+],
+[
+"S01CA05",
+"betamethasone and antiinfectives"
+],
+[
+"S01CB04",
+"betamethasone"
+],
+[
+"S02BA07",
+"betamethasone"
+],
+[
+"S03BA03",
+"betamethasone"
+],
+[
+"S03CA06",
+"betamethasone and antiinfectives"
+]
+],
+"betaxolol": [
+[
+"C07AB05",
+"betaxolol"
+],
+[
+"S01ED02",
+"betaxolol"
+],
+[
+"S01ED52",
+"betaxolol, combinations"
+]
+],
+"bethanechol": [
+[
+"N07AB02",
+"bethanechol"
+]
+],
+"bevacizumab": [
+[
+"L01FG01",
+"bevacizumab"
+],
+[
+"S01LA08",
+"bevacizumab"
+]
+],
+"bezafibrate": [
+[
+"C10AB02",
+"bezafibrate"
+]
+],
+"bicalutamide": [
+[
+"L02BB03",
+"bicalutamide"
+]
+],
+"bifonazole": [
+[
+"D01AC10",
+"bifonazole"
+],
+[
+"D01AC60",
+"bifonazole, combinations"
+]
+],
+"bilastine": [
+[
+"R06AX29",
+"bilastine"
+],
+[
+"S01GX13",
+"bilastine"
+]
+],
+"bile constituents": [],
+"bimatoprost": [
+[
+"S01EE03",
+"bimatoprost"
+]
+],
+"biotin": [
+[
+"A11HA05",
+"biotin"
+]
+],
+"bisacodyl": [
+[
+"A06AB02",
+"bisacodyl"
+],
+[
+"A06AB52",
+"bisacodyl, combinations"
+],
+[
+"A06AG02",
+"bisacodyl"
+]
+],
+"bismuth subcitrate": [
+[
+"A02BD08",
+"bismuth subcitrate, tetracycline and metronidazole"
+],
+[
+"A02BX05",
+"bismuth subcitrate"
+]
+],
+"bisoprolol": [
+[
+"C07AB07",
+"bisoprolol"
+],
+[
+"C07BB07",
+"bisoprolol and thiazides"
+],
+[
+"C07FB07",
+"bisoprolol and amlodipine"
+],
+[
+"C07FX04",
+"bisoprolol and acetylsalicylic acid"
+]
+],
+"bivalirudin": [
+[
+"B01AE06",
+"bivalirudin"
+]
+],
+"bleomycin": [
+[
+"L01DC01",
+"bleomycin"
+]
+],
+"blonanserin": [],
+"borax": [],
+"borax (b4na2o7.10h2o)": [],
+"boric acid": [
+[
+"S02AA03",
+"boric acid"
+]
+],
+"bortezomib": [
+[
+"L01XG01",
+"bortezomib"
+]
+],
+"bosentan": [
+[
+"C02KX01",
+"bosentan"
+]
+],
+"bosutinib": [
+[
+"L01EA04",
+"bosutinib"
+]
+],
+"boswellia serrata": [],
+"brimonidine": [
+[
+"D11AX21",
+"brimonidine"
+],
+[
+"S01EA05",
+"brimonidine"
+],
+[
+"S01EA55",
+"brimonidine and ripasudil"
+],
+[
+"S01GA07",
+"brimonidine"
+]
+],
+"brinzolamide": [
+[
+"S01EC04",
+"brinzolamide"
+],
+[
+"S01EC54",
+"brinzolamide, combinations"
+]
+],
+"brivaracetam": [
+[
+"N03AX23",
+"brivaracetam"
+]
+],
+"bromelain": [
+[
+"D03BA03",
+"bromelains"
+],
+[
+"M09AB03",
+"bromelains"
+]
+],
+"bromfenac": [
+[
+"S01BC11",
+"bromfenac"
+]
+],
+"bromhexine": [
+[
+"R05CB02",
+"bromhexine"
+]
+],
+"bromocriptine": [
+[
+"G02CB01",
+"bromocriptine"
+],
+[
+"N04BC01",
+"bromocriptine"
+]
+],
+"buclizine": [
+[
+"R06AE01",
+"buclizine"
+],
+[
+"R06AE51",
+"buclizine, combinations"
+]
+],
+"budesonide": [
+[
+"A07EA06",
+"budesonide"
+],
+[
+"D07AC09",
+"budesonide"
+],
+[
+"R01AD05",
+"budesonide"
+],
+[
+"R03BA02",
+"budesonide"
+]
+],
+"buphenine": [
+[
+"C04AA02",
+"buphenine"
+],
+[
+"G02CA02",
+"buphenine"
+]
+],
+"bupivacaine": [
+[
+"N01BB01",
+"bupivacaine"
+],
+[
+"N01BB51",
+"bupivacaine, combinations"
+],
+[
+"N01BB59",
+"bupivacaine and meloxicam"
+]
+],
+"buprenorphine": [
+[
+"N02AE01",
+"buprenorphine"
+],
+[
+"N07BC01",
+"buprenorphine"
+],
+[
+"N07BC51",
+"buprenorphine, combinations"
+]
+],
+"bupropion": [
+[
+"A08AA62",
+"bupropion and naltrexone"
+],
+[
+"N06AX12",
+"bupropion"
+],
+[
+"N06AX62",
+"bupropion and dextromethorphan"
+]
+],
+"buserelin": [
+[
+"L02AE01",
+"buserelin"
+]
+],
+"buspirone": [
+[
+"N05BE01",
+"buspirone"
+]
+],
+"busulfan": [
+[
+"L01AB01",
+"busulfan"
+]
+],
+"butenafine": [
+[
+"D01AE23",
+"butenafine"
+]
+],
+"butorphanol": [
+[
+"N02AF01",
+"butorphanol"
+]
+],
+"butyl alcohol": [],
+"butyl cyanoacrylate": [],
+"butylscopolamine": [
+[
+"A03BB01",
+"butylscopolamine"
+],
+[
+"A03DB04",
+"butylscopolamine and analgesics"
+]
+],
+"butylscopolamine bromide": [],
+"cabazitaxel": [
+[
+"L01CD04",
+"cabazitaxel"
+]
+],
+"cabergoline": [
+[
+"G02CB03",
+"cabergoline"
+],
+[
+"N04BC06",
+"cabergoline"
+]
+],
+"cabozantinib": [
+[
+"L01EX07",
+"cabozantinib"
+]
+],
+"cadexomer iodine": [
+[
+"D03AX01",
+"cadexomer iodine"
+]
+],
+"caffeine": [
+[
+"D11AX26",
+"caffeine"
+],
+[
+"N06BC01",
+"caffeine"
+],
+[
+"V04CG30",
+"caffeine and sodium benzoate"
+]
+],
+"calamine": [],
+"calcipotriol": [
+[
+"D05AX02",
+"calcipotriol"
+],
+[
+"D05AX52",
+"calcipotriol, combinations"
+]
+],
+"calcitonin": [
+[
+"H05BA01",
+"calcitonin (salmon synthetic)"
+],
+[
+"H05BA02",
+"calcitonin (pork natural)"
+],
+[
+"H05BA03",
+"calcitonin (human synthetic)"
+]
+],
+"calcitonin (salmon)": [],
+"calcitriol": [
+[
+"A11CC04",
+"calcitriol"
+],
+[
+"D05AX03",
+"calcitriol"
+]
+],
+"calcium": [
+[
+"A02AC01",
+"calcium carbonate"
+],
+[
+"A02AC02",
+"calcium silicate"
+],
+[
+"A07XA03",
+"calcium compounds"
+],
+[
+"A11HA31",
+"calcium pantothenate"
+],
+[
+"A12AA01",
+"calcium phosphate"
+],
+[
+"A12AA02",
+"calcium glubionate"
+],
+[
+"A12AA03",
+"calcium gluconate"
+],
+[
+"A12AA04",
+"calcium carbonate"
+],
+[
+"A12AA05",
+"calcium lactate"
+],
+[
+"A12AA06",
+"calcium lactate gluconate"
+],
+[
+"A12AA07",
+"calcium chloride"
+],
+[
+"A12AA08",
+"calcium glycerylphosphate"
+],
+[
+"A12AA09",
+"calcium citrate lysine complex"
+],
+[
+"A12AA10",
+"calcium glucoheptonate"
+],
+[
+"A12AA11",
+"calcium pangamate"
+],
+[
+"A12AA13",
+"calcium citrate"
+],
+[
+"A12AA20",
+"calcium (different salts in combination)"
+],
+[
+"A12AA30",
+"calcium laevulate"
+],
+[
+"B02BC08",
+"calcium alginate"
+],
+[
+"B05XA07",
+"calcium chloride"
+],
+[
+"B05XA19",
+"calcium gluconate"
+],
+[
+"C05BX01",
+"calcium dobesilate"
+],
+[
+"C05BX51",
+"calcium dobesilate, combinations"
+],
+[
+"D03AX04",
+"calcium pantothenate"
+],
+[
+"D11AX03",
+"calcium gluconate"
+],
+[
+"G04BA03",
+"calcium chloride"
+],
+[
+"J04AA03",
+"calcium aminosalicylate"
+],
+[
+"N07BB02",
+"calcium carbimide"
+],
+[
+"R01AX01",
+"calcium hexamine thiocyanate"
+],
+[
+"V03AE04",
+"calcium acetate and magnesium carbonate"
+],
+[
+"V03AE07",
+"calcium acetate"
+],
+[
+"V03AF03",
+"calcium folinate"
+],
+[
+"V03AF04",
+"calcium levofolinate"
+],
+[
+"V08AC10",
+"calcium iopodate"
+]
+],
+"calcium acetate": [
+[
+"V03AE04",
+"calcium acetate and magnesium carbonate"
+],
+[
+"V03AE07",
+"calcium acetate"
+]
+],
+"calcium ascorbate": [],
+"calcium carbonate": [
+[
+"A02AC01",
+"calcium carbonate"
+],
+[
+"A12AA04",
+"calcium carbonate"
+]
+],
+"calcium chloride": [
+[
+"A12AA07",
+"calcium chloride"
+],
+[
+"B05XA07",
+"calcium chloride"
+],
+[
+"G04BA03",
+"calcium chloride"
+]
+],
+"calcium citrate": [
+[
+"A12AA09",
+"calcium citrate lysine complex"
+],
+[
+"A12AA13",
+"calcium citrate"
+]
+],
+"calcium citrate malate": [],
+"calcium dobesilate": [
+[
+"C05BX01",
+"calcium dobesilate"
+],
+[
+"C05BX51",
+"calcium dobesilate, combinations"
+]
+],
+"calcium gluconate": [
+[
+"A12AA03",
+"calcium gluconate"
+],
+[
+"B05XA19",
+"calcium gluconate"
+],
+[
+"D11AX03",
+"calcium gluconate"
+]
+],
+"calcium lactate": [
+[
+"A12AA05",
+"calcium lactate"
+],
+[
+"A12AA06",
+"calcium lactate gluconate"
+]
+],
+"calcium lactobionate": [],
+"calcium leucovorin": [],
+"calcium pantothenate": [
+[
+"A11HA31",
+"calcium pantothenate"
+],
+[
+"D03AX04",
+"calcium pantothenate"
+]
+],
+"calcium phosphate": [
+[
+"A12AA01",
+"calcium phosphate"
+]
+],
+"calcium polystyrene": [],
+"calcium polystyrene sulfonate": [],
+"calcium polystyrene sulphonate": [],
+"camostat": [
+[
+"B02AB04",
+"camostat"
+]
+],
+"camphor": [
+[
+"C01EB02",
+"camphora"
+]
+],
+"camylofin": [
+[
+"A03AA03",
+"camylofin"
+],
+[
+"A03DA05",
+"camylofin and analgesics"
+]
+],
+"canagliflozin": [
+[
+"A10BK02",
+"canagliflozin"
+]
+],
+"candesartan": [
+[
+"C09CA06",
+"candesartan"
+],
+[
+"C09DA06",
+"candesartan and diuretics"
+],
+[
+"C09DB07",
+"candesartan and amlodipine"
+],
+[
+"C09DX06",
+"candesartan, amlodipine and hydrochlorothiazide"
+],
+[
+"C09DX09",
+"candesartan, amlodipine and indapamide"
+]
+],
+"capecitabine": [
+[
+"L01BC06",
+"capecitabine"
+]
+],
+"capmatinib": [
+[
+"L01EP01",
+"capmatinib"
+]
+],
+"capreomycin": [
+[
+"J04AB30",
+"capreomycin"
+]
+],
+"capsaicin based rubefacients": [],
+"captopril": [
+[
+"C09AA01",
+"captopril"
+],
+[
+"C09BA01",
+"captopril and diuretics"
+]
+],
+"carbachol": [
+[
+"N07AB01",
+"carbachol"
+],
+[
+"S01EB02",
+"carbachol"
+]
+],
+"carbamazepine": [
+[
+"N03AF01",
+"carbamazepine"
+]
+],
+"carbazochrome": [
+[
+"B02BX02",
+"carbazochrome"
+]
+],
+"carbenicillin": [
+[
+"J01CA03",
+"carbenicillin"
+]
+],
+"carbetocin": [
+[
+"H01BB03",
+"carbetocin"
+]
+],
+"carbidopa": [],
+"carbimazole": [
+[
+"H03BB01",
+"carbimazole"
+]
+],
+"carbocisteine": [
+[
+"R05CB03",
+"carbocisteine"
+]
+],
+"carbon": [
+[
+"A06AX02",
+"carbon dioxide producing drugs"
+],
+[
+"V03AN02",
+"carbon dioxide"
+],
+[
+"V04CX08",
+"carbon monoxide"
+]
+],
+"carbonic acid": [],
+"carboplatin": [
+[
+"L01XA02",
+"carboplatin"
+]
+],
+"carboprost": [
+[
+"G02AD04",
+"carboprost"
+]
+],
+"carboxymethylcellulose": [],
+"cardioplegia": [
+[
+"B05XA16",
+"cardioplegia solutions"
+]
+],
+"carfilzomib": [
+[
+"L01XG02",
+"carfilzomib"
+]
+],
+"cariprazine": [
+[
+"N05AX15",
+"cariprazine"
+]
+],
+"carisoprodol": [
+[
+"M03BA02",
+"carisoprodol"
+],
+[
+"M03BA52",
+"carisoprodol, combinations excl. psycholeptics"
+],
+[
+"M03BA72",
+"carisoprodol, combinations with psycholeptics"
+]
+],
+"carmustine": [
+[
+"L01AD01",
+"carmustine"
+]
+],
+"carnosine": [],
+"caroverine": [
+[
+"A03AX11",
+"caroverine"
+]
+],
+"carvedilol": [
+[
+"C07AG02",
+"carvedilol"
+],
+[
+"C07FX06",
+"carvedilol and ivabradine"
+]
+],
+"casirivimab": [
+[
+"J06BD07",
+"casirivimab and imdevimab"
+]
+],
+"caspofungin": [
+[
+"J02AX04",
+"caspofungin"
+]
+],
+"cefaclor": [
+[
+"J01DC04",
+"cefaclor"
+]
+],
+"cefadroxil": [
+[
+"J01DB05",
+"cefadroxil"
+]
+],
+"cefalexin": [
+[
+"J01DB01",
+"cefalexin"
+]
+],
+"cefazolin": [
+[
+"J01DB04",
+"cefazolin"
+]
+],
+"cefdinir": [
+[
+"J01DD15",
+"cefdinir"
+]
+],
+"cefditoren": [
+[
+"J01DD16",
+"cefditoren"
+]
+],
+"cefepime": [
+[
+"J01DE01",
+"cefepime"
+],
+[
+"J01DE51",
+"cefepime and beta-lactamase inhibitor"
+],
+[
+"J01RA06",
+"cefepime and amikacin"
+]
+],
+"cefetamet": [
+[
+"J01DD10",
+"cefetamet"
+]
+],
+"cefixime": [
+[
+"J01DD08",
+"cefixime"
+],
+[
+"J01DD58",
+"cefixime and beta-lactamase inhibitor"
+],
+[
+"J01RA15",
+"cefixime and ornidazole"
+],
+[
+"J01RA16",
+"cefixime and azithromycin"
+]
+],
+"cefoperazone": [
+[
+"J01DD12",
+"cefoperazone"
+],
+[
+"J01DD62",
+"cefoperazone and beta-lactamase inhibitor"
+]
+],
+"cefotaxime": [
+[
+"J01DD01",
+"cefotaxime"
+],
+[
+"J01DD51",
+"cefotaxime and beta-lactamase inhibitor"
+]
+],
+"cefpirome": [
+[
+"J01DE02",
+"cefpirome"
+]
+],
+"cefpodoxime": [
+[
+"J01DD13",
+"cefpodoxime"
+],
+[
+"J01DD64",
+"cefpodoxime and beta-lactamase inhibitor"
+]
+],
+"cefpodoxime proxetil": [],
+"cefprozil": [
+[
+"J01DC10",
+"cefprozil"
+]
+],
+"ceftazidime": [
+[
+"J01DD02",
+"ceftazidime"
+],
+[
+"J01DD52",
+"ceftazidime and beta-lactamase inhibitor"
+]
+],
+"ceftibuten": [
+[
+"J01DD14",
+"ceftibuten"
+]
+],
+"ceftizoxime": [
+[
+"J01DD07",
+"ceftizoxime"
+]
+],
+"ceftriaxone": [
+[
+"J01DD04",
+"ceftriaxone"
+],
+[
+"J01DD54",
+"ceftriaxone, combinations"
+],
+[
+"J01DD63",
+"ceftriaxone and beta-lactamase inhibitor"
+]
+],
+"cefuroxime": [
+[
+"J01DC02",
+"cefuroxime"
+],
+[
+"J01DC52",
+"cefuroxime and beta-lactamase inhibitor"
+],
+[
+"J01RA03",
+"cefuroxime and metronidazole"
+],
+[
+"S01AA27",
+"cefuroxime"
+]
+],
+"cefuroxime axetil": [],
+"celecoxib": [
+[
+"L01XX33",
+"celecoxib"
+],
+[
+"M01AH01",
+"celecoxib"
+]
+],
+"celiprolol": [
+[
+"C07AB08",
+"celiprolol"
+]
+],
+"centbucridine": [],
+"centchroman": [],
+"cerebroprotein hydrolysate": [],
+"ceritinib": [
+[
+"L01ED02",
+"ceritinib"
+]
+],
+"certoparin": [],
+"cetalkonium": [],
+"cetalkonium chloride": [],
+"cetilistat": [],
+"cetirizine": [
+[
+"R06AE07",
+"cetirizine"
+],
+[
+"S01GX12",
+"cetirizine"
+]
+],
+"cetrimide": [
+[
+"D08AJ04",
+"cetrimide"
+],
+[
+"D11AC01",
+"cetrimide"
+]
+],
+"cetrorelix": [
+[
+"H01CC02",
+"cetrorelix"
+]
+],
+"cetuximab": [
+[
+"L01FE01",
+"cetuximab"
+]
+],
+"cetyl alcohol": [],
+"chadox1 ncov-19 corona virus vaccine": [],
+"chadox1 ncov-19 corona virus vaccine (recombinant)": [],
+"charcoal": [],
+"chlorambucil": [
+[
+"L01AA02",
+"chlorambucil"
+]
+],
+"chloramphenicol": [
+[
+"D06AX02",
+"chloramphenicol"
+],
+[
+"D10AF03",
+"chloramphenicol"
+],
+[
+"G01AA05",
+"chloramphenicol"
+],
+[
+"J01BA01",
+"chloramphenicol"
+],
+[
+"S01AA01",
+"chloramphenicol"
+],
+[
+"S02AA01",
+"chloramphenicol"
+],
+[
+"S03AA08",
+"chloramphenicol"
+]
+],
+"chlorbutol": [],
+"chlordiazepoxide": [
+[
+"N05BA02",
+"chlordiazepoxide"
+]
+],
+"chlorhexidine": [
+[
+"A01AB03",
+"chlorhexidine"
+],
+[
+"A01AB53",
+"chlorhexidine and cetylpyridinium"
+],
+[
+"B05CA02",
+"chlorhexidine"
+],
+[
+"D08AC02",
+"chlorhexidine"
+],
+[
+"D08AC52",
+"chlorhexidine, combinations"
+],
+[
+"D09AA12",
+"chlorhexidine"
+],
+[
+"R02AA05",
+"chlorhexidine"
+],
+[
+"S01AX09",
+"chlorhexidine"
+],
+[
+"S02AA09",
+"chlorhexidine"
+],
+[
+"S03AA04",
+"chlorhexidine"
+]
+],
+"chlorhexidine gluconate": [],
+"chlormezanone": [
+[
+"M03BB02",
+"chlormezanone"
+],
+[
+"M03BB52",
+"chlormezanone, combinations excl. psycholeptics"
+],
+[
+"M03BB72",
+"chlormezanone, combinations with psycholeptics"
+]
+],
+"chlorobutanol": [
+[
+"A04AD04",
+"chlorobutanol"
+],
+[
+"A04AD54",
+"chlorobutanol, combinations"
+]
+],
+"chlorocresol": [],
+"chloroform": [
+[
+"N01AB02",
+"chloroform"
+]
+],
+"chloroprocaine": [
+[
+"N01BA04",
+"chloroprocaine"
+],
+[
+"S01HA08",
+"chloroprocaine"
+]
+],
+"chloroquine": [
+[
+"P01BA01",
+"chloroquine"
+],
+[
+"P01BB52",
+"chloroquine and proguanil"
+]
+],
+"chlorphenamine": [
+[
+"R06AB04",
+"chlorphenamine"
+],
+[
+"R06AB54",
+"chlorphenamine, combinations"
+]
+],
+"chlorphenamine maleate": [],
+"chlorpheniramine maleate": [],
+"chlorpromazine": [
+[
+"N05AA01",
+"chlorpromazine"
+]
+],
+"chlorpropamide": [
+[
+"A10BB02",
+"chlorpropamide"
+]
+],
+"chlorthalidone": [],
+"chlorzoxazone": [
+[
+"M03BB03",
+"chlorzoxazone"
+],
+[
+"M03BB53",
+"chlorzoxazone, combinations excl. psycholeptics"
+],
+[
+"M03BB73",
+"chlorzoxazone, combinations with psycholeptics"
+]
+],
+"cholecalciferol": [],
+"cholera vaccine": [],
+"cholera vaccine (inactivated)": [],
+"cholestyramine": [],
+"choline": [
+[
+"C10AB11",
+"choline fenofibrate"
+],
+[
+"N02BA03",
+"choline salicylate"
+],
+[
+"N07AX02",
+"choline alfoscerate"
+],
+[
+"R03DA02",
+"choline theophyllinate"
+],
+[
+"R03DB02",
+"choline theophyllinate and adrenergics"
+],
+[
+"V03AB29",
+"cholinesterase"
+]
+],
+"choline fenofibrate": [
+[
+"C10AB11",
+"choline fenofibrate"
+]
+],
+"choline salicylate": [
+[
+"N02BA03",
+"choline salicylate"
+]
+],
+"choline theophyllinate": [
+[
+"R03DA02",
+"choline theophyllinate"
+],
+[
+"R03DB02",
+"choline theophyllinate and adrenergics"
+]
+],
+"chondroitin": [
+[
+"B03AB07",
+"chondroitin sulfate-iron complex"
+],
+[
+"M01AX25",
+"chondroitin sulfate"
+]
+],
+"chromium": [
+[
+"V09CX04",
+"chromium ("
+],
+[
+"V09GX03",
+"chromium ("
+]
+],
+"chromium chloride": [],
+"chromium picolinate": [],
+"chromium(iii) picolinate": [],
+"ciclesonide": [
+[
+"R01AD13",
+"ciclesonide"
+],
+[
+"R03BA08",
+"ciclesonide"
+]
+],
+"ciclopirox": [
+[
+"D01AE14",
+"ciclopirox"
+],
+[
+"G01AX12",
+"ciclopirox"
+]
+],
+"ciclosporin": [
+[
+"L04AD01",
+"ciclosporin"
+],
+[
+"S01XA18",
+"ciclosporin"
+]
+],
+"cid 24839623": [],
+"cilastatin": [],
+"cilnidipine": [
+[
+"C08CA14",
+"cilnidipine"
+]
+],
+"cilostazol": [
+[
+"B01AC23",
+"cilostazol"
+]
+],
+"cimetidine": [
+[
+"A02BA01",
+"cimetidine"
+],
+[
+"A02BA51",
+"cimetidine, combinations"
+]
+],
+"cimetropium": [
+[
+"A03BB05",
+"cimetropium bromide"
+]
+],
+"cimetropium bromide": [
+[
+"A03BB05",
+"cimetropium bromide"
+]
+],
+"cinacalcet": [
+[
+"H05BX01",
+"cinacalcet"
+]
+],
+"cinitapride": [
+[
+"A03FA08",
+"cinitapride"
+]
+],
+"cinnarizine": [
+[
+"N07CA02",
+"cinnarizine"
+],
+[
+"N07CA52",
+"cinnarizine, combinations"
+]
+],
+"ciprofloxacin": [
+[
+"J01MA02",
+"ciprofloxacin"
+],
+[
+"J01RA10",
+"ciprofloxacin and metronidazole"
+],
+[
+"J01RA11",
+"ciprofloxacin and tinidazole"
+],
+[
+"J01RA12",
+"ciprofloxacin and ornidazole"
+],
+[
+"S01AE03",
+"ciprofloxacin"
+],
+[
+"S02AA15",
+"ciprofloxacin"
+],
+[
+"S03AA07",
+"ciprofloxacin"
+]
+],
+"cisapride": [
+[
+"A03FA02",
+"cisapride"
+]
+],
+"cisatracurium": [
+[
+"M03AC11",
+"cisatracurium"
+]
+],
+"cisplatin": [
+[
+"L01XA01",
+"cisplatin"
+]
+],
+"citalopram": [
+[
+"N06AB04",
+"citalopram"
+]
+],
+"citicoline": [
+[
+"N06BX06",
+"citicoline"
+]
+],
+"citric acid": [
+[
+"A09AB04",
+"citric acid"
+]
+],
+"cladribine": [
+[
+"L01BB04",
+"cladribine"
+],
+[
+"L04AA40",
+"cladribine"
+]
+],
+"clarithromycin": [
+[
+"J01FA09",
+"clarithromycin"
+]
+],
+"clavulanic acid": [],
+"clebopride": [
+[
+"A03FA06",
+"clebopride"
+]
+],
+"clemastine": [
+[
+"D04AA14",
+"clemastine"
+],
+[
+"R06AA04",
+"clemastine"
+],
+[
+"R06AA54",
+"clemastine, combinations"
+]
+],
+"clidinium": [
+[
+"A03CA02",
+"clidinium and psycholeptics"
+]
+],
+"climbazole": [],
+"clindamycin": [
+[
+"D10AF01",
+"clindamycin"
+],
+[
+"D10AF51",
+"clindamycin, combinations"
+],
+[
+"G01AA10",
+"clindamycin"
+],
+[
+"J01FF01",
+"clindamycin"
+]
+],
+"clinidipine": [],
+"clioquinol": [
+[
+"D08AH30",
+"clioquinol"
+],
+[
+"D09AA10",
+"clioquinol"
+],
+[
+"G01AC02",
+"clioquinol"
+],
+[
+"P01AA02",
+"clioquinol"
+],
+[
+"P01AA52",
+"clioquinol, combinations"
+],
+[
+"S02AA05",
+"clioquinol"
+]
+],
+"clioquinol (iodochlorhydroxyquin)": [],
+"clobazam": [
+[
+"N05BA09",
+"clobazam"
+]
+],
+"clobetasol": [
+[
+"D07AD01",
+"clobetasol"
+],
+[
+"D07CD01",
+"clobetasol and antibiotics"
+],
+[
+"S01BA17",
+"clobetasol"
+]
+],
+"clobetasone": [
+[
+"D07AB01",
+"clobetasone"
+],
+[
+"S01BA09",
+"clobetasone"
+],
+[
+"S01CA11",
+"clobetasone and antiinfectives"
+]
+],
+"clofarabine": [
+[
+"L01BB06",
+"clofarabine"
+]
+],
+"clofazimine": [
+[
+"J04BA01",
+"clofazimine"
+]
+],
+"clomifene": [
+[
+"G03GB02",
+"clomifene"
+]
+],
+"clomiphene": [],
+"clomipramine": [
+[
+"N06AA04",
+"clomipramine"
+]
+],
+"clonazepam": [
+[
+"N03AE01",
+"clonazepam"
+]
+],
+"clonidine": [
+[
+"C02AC01",
+"clonidine"
+],
+[
+"C02LC01",
+"clonidine and diuretics"
+],
+[
+"C02LC51",
+"clonidine and diuretics, combinations with other drugs"
+],
+[
+"N02CX02",
+"clonidine"
+],
+[
+"S01EA04",
+"clonidine"
+]
+],
+"clopidogrel": [
+[
+"B01AC04",
+"clopidogrel"
+]
+],
+"clostridium botulinum type a toxin-haemagglutinin complex": [],
+"clotrimazole": [
+[
+"A01AB18",
+"clotrimazole"
+],
+[
+"D01AC01",
+"clotrimazole"
+],
+[
+"G01AF02",
+"clotrimazole"
+]
+],
+"cloxacillin": [
+[
+"J01CF02",
+"cloxacillin"
+]
+],
+"clozapine": [
+[
+"N05AH02",
+"clozapine"
+]
+],
+"co-trimoxazole": [],
+"coal tar": [],
+"cod liver oil": [],
+"codeine": [
+[
+"N02AA59",
+"codeine, combinations excl. psycholeptics"
+],
+[
+"N02AA79",
+"codeine, combinations with psycholeptics"
+],
+[
+"N02AJ06",
+"codeine and paracetamol"
+],
+[
+"N02AJ07",
+"codeine and acetylsalicylic acid"
+],
+[
+"N02AJ08",
+"codeine and ibuprofen"
+],
+[
+"N02AJ09",
+"codeine and other non-opioid analgesics"
+],
+[
+"R05DA04",
+"codeine"
+]
+],
+"codergocrine": [],
+"codergocrine mesylate": [],
+"coenzyme q10": [],
+"colchicine": [
+[
+"M04AC01",
+"colchicine"
+],
+[
+"M04AC51",
+"colchicine and probenecid"
+]
+],
+"colesevelam": [
+[
+"C10AC04",
+"colesevelam"
+]
+],
+"colfosceril": [
+[
+"R07AA01",
+"colfosceril palmitate"
+]
+],
+"colfosceril palmitate": [
+[
+"R07AA01",
+"colfosceril palmitate"
+]
+],
+"colistimethate": [],
+"colistimethate sodium": [],
+"colistin": [
+[
+"A07AA10",
+"colistin"
+],
+[
+"J01XB01",
+"colistin"
+]
+],
+"colistin sulfate": [],
+"colistin sulphate": [],
+"collagen peptide": [],
+"colloidal bismuth subcitrate": [],
+"colostrum": [],
+"conivaptan": [
+[
+"C03XA02",
+"conivaptan"
+]
+],
+"conjugated estrogens": [
+[
+"G03CA57",
+"conjugated estrogens"
+],
+[
+"G03CC07",
+"conjugated estrogens and bazedoxifene"
+]
+],
+"copper": [
+[
+"G01AX15",
+"copper usnate"
+],
+[
+"P03AX02",
+"copper oleinate"
+],
+[
+"V03AB20",
+"copper sulfate"
+],
+[
+"V09IX15",
+"copper ("
+]
+],
+"copper sulfate": [
+[
+"V03AB20",
+"copper sulfate"
+]
+],
+"copper sulphate": [],
+"coral": [],
+"coral calcium": [],
+"corticotropin": [
+[
+"H01AA01",
+"corticotropin"
+]
+],
+"cranberry extract": [],
+"crizotinib": [
+[
+"L01ED01",
+"crizotinib"
+]
+],
+"cromolyn": [],
+"cromolyn sodium": [],
+"crotamiton": [],
+"curcuma longa": [],
+"cyanocobalamin": [
+[
+"B03BA01",
+"cyanocobalamin"
+],
+[
+"B03BA02",
+"cyanocobalamin tannin complex"
+],
+[
+"B03BA51",
+"cyanocobalamin, combinations"
+]
+],
+"cyclandelate": [
+[
+"C04AX01",
+"cyclandelate"
+]
+],
+"cyclobenzaprine": [
+[
+"M03BX08",
+"cyclobenzaprine"
+]
+],
+"cyclopentolate": [
+[
+"S01FA04",
+"cyclopentolate"
+],
+[
+"S01FA54",
+"cyclopentolate, combinations"
+]
+],
+"cyclophosphamide": [
+[
+"L01AA01",
+"cyclophosphamide"
+]
+],
+"cycloserine": [
+[
+"J04AB01",
+"cycloserine"
+]
+],
+"cyproheptadine": [
+[
+"R06AX02",
+"cyproheptadine"
+]
+],
+"cyproterone": [
+[
+"G03HA01",
+"cyproterone"
+],
+[
+"G03HB01",
+"cyproterone and estrogen"
+]
+],
+"cytarabine": [
+[
+"L01BC01",
+"cytarabine"
+],
+[
+"L01XY01",
+"cytarabine and daunorubicin"
+]
+],
+"d-chiro inositol": [],
+"d-glucose": [],
+"d-panthenol": [],
+"dabigatran etexilate": [
+[
+"B01AE07",
+"dabigatran etexilate"
+]
+],
+"dacarbazine": [
+[
+"L01AX04",
+"dacarbazine"
+]
+],
+"daclatasvir": [
+[
+"J05AP07",
+"daclatasvir"
+],
+[
+"J05AP58",
+"daclatasvir, asunaprevir and beclabuvir"
+]
+],
+"daclizumab": [
+[
+"L04AC01",
+"daclizumab"
+]
+],
+"dacomitinib": [
+[
+"L01EB07",
+"dacomitinib"
+]
+],
+"dactinomycin": [
+[
+"L01DA01",
+"dactinomycin"
+]
+],
+"dalfampridine": [],
+"dalteparin": [
+[
+"B01AB04",
+"dalteparin"
+]
+],
+"danazol": [
+[
+"G03XA01",
+"danazol"
+]
+],
+"dapagliflozin": [
+[
+"A10BK01",
+"dapagliflozin"
+]
+],
+"dapoxetine": [
+[
+"G04BX14",
+"dapoxetine"
+]
+],
+"dapsone": [
+[
+"D10AX05",
+"dapsone"
+],
+[
+"J04BA02",
+"dapsone"
+],
+[
+"J04BA50",
+"dapsone and rifampicin"
+],
+[
+"J04BA51",
+"dapsone, rifampicin and clofazimine"
+]
+],
+"daptomycin": [
+[
+"J01XX09",
+"daptomycin"
+]
+],
+"daratumumab": [
+[
+"L01FC01",
+"daratumumab"
+]
+],
+"darbepoetin alfa": [
+[
+"B03XA02",
+"darbepoetin alfa"
+]
+],
+"darifenacin": [
+[
+"G04BD10",
+"darifenacin"
+]
+],
+"darunavir": [
+[
+"J05AE10",
+"darunavir"
+],
+[
+"J05AR14",
+"darunavir and cobicistat"
+],
+[
+"J05AR26",
+"darunavir and ritonavir"
+]
+],
+"dasatinib": [
+[
+"L01EA02",
+"dasatinib"
+]
+],
+"daunorubicin": [
+[
+"L01DB02",
+"daunorubicin"
+]
+],
+"deca peptide": [],
+"decitabine": [
+[
+"L01BC08",
+"decitabine"
+],
+[
+"L01BC58",
+"decitabine, combinations"
+]
+],
+"deferasirox": [
+[
+"V03AC03",
+"deferasirox"
+]
+],
+"deferiprone": [
+[
+"V03AC02",
+"deferiprone"
+]
+],
+"deferoxamine": [
+[
+"V03AC01",
+"deferoxamine"
+]
+],
+"deflazacort": [
+[
+"H02AB13",
+"deflazacort"
+]
+],
+"degarelix": [
+[
+"L02BX02",
+"degarelix"
+]
+],
+"dehydroemetine": [
+[
+"P01AX09",
+"dehydroemetine"
+]
+],
+"dehydroepiandrosterone": [],
+"dehydroepiandrosterone (micronized)": [],
+"demeclocycline": [
+[
+"D06AA01",
+"demeclocycline"
+],
+[
+"J01AA01",
+"demeclocycline"
+]
+],
+"denosumab": [
+[
+"M05BX04",
+"denosumab"
+]
+],
+"desidustat": [],
+"desloratadine": [
+[
+"R06AX27",
+"desloratadine"
+]
+],
+"desmopressin": [
+[
+"H01BA02",
+"desmopressin"
+]
+],
+"desogestrel": [
+[
+"G03AA09",
+"desogestrel and ethinylestradiol"
+],
+[
+"G03AB05",
+"desogestrel and ethinylestradiol"
+],
+[
+"G03AC09",
+"desogestrel"
+],
+[
+"G03FB10",
+"desogestrel and estrogen"
+]
+],
+"desonide": [
+[
+"D07AB08",
+"desonide"
+],
+[
+"D07BB02",
+"desonide and antiseptics"
+],
+[
+"S01BA11",
+"desonide"
+]
+],
+"desoximetasone": [
+[
+"D07AC03",
+"desoximetasone"
+],
+[
+"D07XC02",
+"desoximetasone"
+]
+],
+"desvenlafaxine": [
+[
+"N06AX23",
+"desvenlafaxine"
+]
+],
+"dexamethasone": [
+[
+"A01AC02",
+"dexamethasone"
+],
+[
+"C05AA09",
+"dexamethasone"
+],
+[
+"D07AB19",
+"dexamethasone"
+],
+[
+"D07CB04",
+"dexamethasone and antibiotics"
+],
+[
+"D07XB05",
+"dexamethasone"
+],
+[
+"D10AA03",
+"dexamethasone"
+],
+[
+"H02AB02",
+"dexamethasone"
+],
+[
+"R01AD03",
+"dexamethasone"
+],
+[
+"R01AD53",
+"dexamethasone, combinations"
+],
+[
+"S01BA01",
+"dexamethasone"
+],
+[
+"S01CA01",
+"dexamethasone and antiinfectives"
+],
+[
+"S01CB01",
+"dexamethasone"
+],
+[
+"S02BA06",
+"dexamethasone"
+],
+[
+"S02CA06",
+"dexamethasone and antiinfectives"
+],
+[
+"S03BA01",
+"dexamethasone"
+],
+[
+"S03CA01",
+"dexamethasone and antiinfectives"
+]
+],
+"dexamethasone intravitreal implant": [],
+"dexchlorpheniramine": [
+[
+"R06AB02",
+"dexchlorpheniramine"
+],
+[
+"R06AB52",
+"dexchlorpheniramine, combinations"
+]
+],
+"dexibuprofen": [
+[
+"M01AE14",
+"dexibuprofen"
+]
+],
+"dexketoprofen": [
+[
+"M01AE17",
+"dexketoprofen"
+],
+[
+"M02AA27",
+"dexketoprofen"
+]
+],
+"dexlansoprazole": [
+[
+"A02BC06",
+"dexlansoprazole"
+]
+],
+"dexmedetomidine": [
+[
+"N05CM18",
+"dexmedetomidine"
+]
+],
+"dexpanthenol": [
+[
+"A11HA30",
+"dexpanthenol"
+],
+[
+"D03AX03",
+"dexpanthenol"
+],
+[
+"S01XA12",
+"dexpanthenol"
+]
+],
+"dexrabeprazole": [
+[
+"A02BC07",
+"dexrabeprazole"
+]
+],
+"dextran 40": [],
+"dextran 70": [],
+"dextromethorphan": [
+[
+"N07XX59",
+"dextromethorphan, combinations"
+],
+[
+"R05DA09",
+"dextromethorphan"
+]
+],
+"dextromethorphan hydrobromide": [],
+"dextropropoxyphene": [
+[
+"N02AC04",
+"dextropropoxyphene"
+],
+[
+"N02AC54",
+"dextropropoxyphene, combinations excl. psycholeptics"
+],
+[
+"N02AC74",
+"dextropropoxyphene, combinations with psycholeptics"
+]
+],
+"dextrose": [],
+"dextrothyroxine": [
+[
+"C10AX01",
+"dextrothyroxine"
+]
+],
+"dha": [],
+"di-iodohydroxyquinoline": [],
+"diacerein": [
+[
+"M01AX21",
+"diacerein"
+]
+],
+"diastase": [
+[
+"A09AA01",
+"diastase"
+]
+],
+"diatrizoate": [],
+"diatrizoic acid": [
+[
+"V08AA01",
+"diatrizoic acid"
+]
+],
+"diazepam": [
+[
+"N05BA01",
+"diazepam"
+]
+],
+"diazoxide": [
+[
+"C02DA01",
+"diazoxide"
+],
+[
+"V03AH01",
+"diazoxide"
+]
+],
+"dibasic": [],
+"dibasic sodium phosphate": [],
+"dibucaine": [],
+"dichlorobenzyl alcohol": [
+[
+"R02AA03",
+"dichlorobenzyl alcohol"
+]
+],
+"diclofenac": [
+[
+"D11AX18",
+"diclofenac"
+],
+[
+"M01AB05",
+"diclofenac"
+],
+[
+"M01AB55",
+"diclofenac, combinations"
+],
+[
+"M02AA15",
+"diclofenac"
+],
+[
+"S01BC03",
+"diclofenac"
+],
+[
+"S01CC01",
+"diclofenac and antiinfectives"
+]
+],
+"diclofenac diethylamine": [],
+"dicloxacillin": [
+[
+"J01CF01",
+"dicloxacillin"
+]
+],
+"dicyclomine": [],
+"dicycloverine": [
+[
+"A03AA07",
+"dicycloverine"
+]
+],
+"didanosine": [
+[
+"J05AF02",
+"didanosine"
+]
+],
+"dienogest": [
+[
+"G03AA16",
+"dienogest and ethinylestradiol"
+],
+[
+"G03AB08",
+"dienogest and estradiol"
+],
+[
+"G03DB08",
+"dienogest"
+],
+[
+"G03FA15",
+"dienogest and estrogen"
+]
+],
+"diethylcarbamazine": [
+[
+"P02CB02",
+"diethylcarbamazine"
+]
+],
+"diflorasone diacetate": [],
+"difluprednate": [
+[
+"D07AC19",
+"difluprednate"
+],
+[
+"S01BA16",
+"difluprednate"
+]
+],
+"digoxin": [
+[
+"C01AA05",
+"digoxin"
+]
+],
+"dihydralazine": [
+[
+"C02DB01",
+"dihydralazine"
+],
+[
+"C02LG01",
+"dihydralazine and diuretics"
+],
+[
+"C02LG51",
+"dihydralazine and diuretics, combinations with other drugs"
+]
+],
+"dihydroergotoxine mesylate": [],
+"dill oil": [],
+"diloxanide": [
+[
+"P01AC01",
+"diloxanide"
+]
+],
+"diltiazem": [
+[
+"C05AE03",
+"diltiazem"
+],
+[
+"C08DB01",
+"diltiazem"
+]
+],
+"dimenhydrinate": [
+[
+"R06AA11",
+"dimenhydrinate"
+],
+[
+"R06AA61",
+"dimenhydrinate, combinations"
+]
+],
+"dimercaprol": [
+[
+"V03AB09",
+"dimercaprol"
+]
+],
+"dimethicone": [],
+"dimethindene": [],
+"dimethyl": [
+[
+"A03AC02",
+"dimethylaminopropionylphenothiazine"
+],
+[
+"G04BX13",
+"dimethyl sulfoxide"
+],
+[
+"L04AX07",
+"dimethyl fumarate"
+],
+[
+"M02AX03",
+"dimethyl sulfoxide"
+],
+[
+"M03AA04",
+"dimethyltubocurarine"
+],
+[
+"P03BX02",
+"dimethylphthalate"
+],
+[
+"P03BX05",
+"dimethylcarbate"
+]
+],
+"dimethyl fumarate": [
+[
+"L04AX07",
+"dimethyl fumarate"
+]
+],
+"dimethyl sulfone": [],
+"dimeticone": [
+[
+"P03AX05",
+"dimeticone"
+]
+],
+"dinoprostone": [
+[
+"G02AD02",
+"dinoprostone"
+]
+],
+"dioctyl sodium sulfosuccinate": [],
+"diosmin": [
+[
+"C05CA03",
+"diosmin"
+],
+[
+"C05CA53",
+"diosmin, combinations"
+]
+],
+"diphenhydramine": [
+[
+"D04AA32",
+"diphenhydramine"
+],
+[
+"D04AA33",
+"diphenhydramine methylbromide"
+],
+[
+"R06AA02",
+"diphenhydramine"
+],
+[
+"R06AA52",
+"diphenhydramine, combinations"
+]
+],
+"diphenoxylate": [
+[
+"A07DA01",
+"diphenoxylate"
+]
+],
+"diphtheria immune globulin": [],
+"diphtheria toxoid": [
+[
+"J07AF01",
+"diphtheria toxoid"
+]
+],
+"dipyridamole": [
+[
+"B01AC07",
+"dipyridamole"
+]
+],
+"disodium cromoglycate": [],
+"disodium edetate": [],
+"disodium hydrogen": [],
+"disodium hydrogen citrate": [],
+"disopyramide": [
+[
+"C01BA03",
+"disopyramide"
+]
+],
+"disulfiram": [
+[
+"N07BB01",
+"disulfiram"
+],
+[
+"P03AA04",
+"disulfiram"
+],
+[
+"P03AA54",
+"disulfiram, combinations"
+]
+],
+"dithranol": [
+[
+"D05AC01",
+"dithranol"
+],
+[
+"D05AC51",
+"dithranol, combinations"
+]
+],
+"divalproex": [],
+"divalproex sodium": [],
+"dobutamine": [
+[
+"C01CA07",
+"dobutamine"
+]
+],
+"docetaxel": [
+[
+"L01CD02",
+"docetaxel"
+]
+],
+"doconexent": [],
+"docosahexanoic acid": [],
+"docosahexanoic acid(dha)": [],
+"docusate": [
+[
+"A06AA02",
+"docusate sodium"
+],
+[
+"A06AG10",
+"docusate sodium, incl. combinations"
+]
+],
+"dolutegravir": [
+[
+"J05AJ03",
+"dolutegravir"
+],
+[
+"J05AR21",
+"dolutegravir and rilpivirine"
+]
+],
+"domperidone": [
+[
+"A03FA03",
+"domperidone"
+]
+],
+"donepezil": [
+[
+"N06DA02",
+"donepezil"
+],
+[
+"N06DA52",
+"donepezil and memantine"
+],
+[
+"N06DA53",
+"donepezil, memantine and ginkgo folium"
+]
+],
+"dopamine": [
+[
+"C01CA04",
+"dopamine"
+]
+],
+"doripenem": [
+[
+"J01DH04",
+"doripenem"
+]
+],
+"dorzolamide": [
+[
+"S01EC03",
+"dorzolamide"
+]
+],
+"dosulepin": [
+[
+"N06AA16",
+"dosulepin"
+]
+],
+"doxapram": [
+[
+"R07AB01",
+"doxapram"
+]
+],
+"doxazosin": [
+[
+"C02CA04",
+"doxazosin"
+],
+[
+"G04CA55",
+"doxazosin and finasteride"
+]
+],
+"doxepin": [
+[
+"D04AX01",
+"doxepin"
+],
+[
+"N06AA12",
+"doxepin"
+]
+],
+"doxifluridine": [],
+"doxofylline": [
+[
+"R03DA11",
+"doxofylline"
+]
+],
+"doxorubicin": [
+[
+"L01DB01",
+"doxorubicin"
+]
+],
+"doxorubicin (liposomal)": [],
+"doxorubicin (plain)": [],
+"doxycycline": [
+[
+"A01AB22",
+"doxycycline"
+],
+[
+"J01AA02",
+"doxycycline"
+]
+],
+"doxylamine": [
+[
+"R06AA09",
+"doxylamine"
+],
+[
+"R06AA59",
+"doxylamine, combinations"
+]
+],
+"dronedarone": [
+[
+"C01BD07",
+"dronedarone"
+]
+],
+"drospirenone": [
+[
+"G03AA12",
+"drospirenone and ethinylestradiol"
+],
+[
+"G03AA18",
+"drospirenone and estetrol"
+],
+[
+"G03AC10",
+"drospirenone"
+],
+[
+"G03FA17",
+"drospirenone and estrogen"
+]
+],
+"drotaverine": [
+[
+"A03AD02",
+"drotaverine"
+]
+],
+"dulaglutide": [
+[
+"A10BJ05",
+"dulaglutide"
+]
+],
+"duloxetine": [
+[
+"N06AX21",
+"duloxetine"
+]
+],
+"durvalumab": [
+[
+"L01FF03",
+"durvalumab"
+]
+],
+"dutasteride": [
+[
+"G04CB02",
+"dutasteride"
+]
+],
+"dydrogesterone": [
+[
+"G03DB01",
+"dydrogesterone"
+],
+[
+"G03FA14",
+"dydrogesterone and estrogen"
+],
+[
+"G03FB08",
+"dydrogesterone and estrogen"
+]
+],
+"ebastine": [
+[
+"R06AX22",
+"ebastine"
+]
+],
+"eberconazole": [
+[
+"D01AC17",
+"eberconazole"
+]
+],
+"econazole": [
+[
+"D01AC03",
+"econazole"
+],
+[
+"G01AF05",
+"econazole"
+],
+[
+"G01AF55",
+"econazole, combinations"
+]
+],
+"edaravone": [
+[
+"N07XX14",
+"edaravone"
+]
+],
+"edetate disodium": [],
+"efavirenz": [
+[
+"J05AG03",
+"efavirenz"
+]
+],
+"eflornithine": [
+[
+"D11AX16",
+"eflornithine"
+],
+[
+"L01XX79",
+"eflornithine"
+],
+[
+"P01CX03",
+"eflornithine"
+]
+],
+"efonidipine": [],
+"egb 761": [],
+"eicosapentaenoic acid": [],
+"electrolytes": [
+[
+"B05BB01",
+"electrolytes"
+],
+[
+"B05BB02",
+"electrolytes with carbohydrates"
+],
+[
+"B05BB04",
+"electrolytes in combination with other drugs"
+],
+[
+"B05XA31",
+"electrolytes in combination with other drugs"
+]
+],
+"elemental iron": [],
+"eletriptan": [
+[
+"N02CC06",
+"eletriptan"
+]
+],
+"eltrombopag": [
+[
+"B02BX05",
+"eltrombopag"
+]
+],
+"embramine": [],
+"empagliflozin": [
+[
+"A10BK03",
+"empagliflozin"
+]
+],
+"emtricitabine": [
+[
+"J05AF09",
+"emtricitabine"
+],
+[
+"J05AR06",
+"emtricitabine, tenofovir disoproxil and efavirenz"
+],
+[
+"J05AR08",
+"emtricitabine, tenofovir disoproxil and rilpivirine"
+],
+[
+"J05AR09",
+"emtricitabine, tenofovir disoproxil, elvitegravir and cobicistat"
+],
+[
+"J05AR17",
+"emtricitabine and tenofovir alafenamide"
+],
+[
+"J05AR18",
+"emtricitabine, tenofovir alafenamide, elvitegravir and cobicistat"
+],
+[
+"J05AR19",
+"emtricitabine, tenofovir alafenamide and rilpivirine"
+],
+[
+"J05AR20",
+"emtricitabine, tenofovir alafenamide and bictegravir"
+],
+[
+"J05AR22",
+"emtricitabine, tenofovir alafenamide, darunavir and cobicistat"
+],
+[
+"J05AR29",
+"emtricitabine, tenofovir alafenamide and dolutegravir"
+]
+],
+"enalapril": [
+[
+"C09AA02",
+"enalapril"
+],
+[
+"C09BA02",
+"enalapril and diuretics"
+],
+[
+"C09BB02",
+"enalapril and lercanidipine"
+],
+[
+"C09BB06",
+"enalapril and nitrendipine"
+]
+],
+"enalaprilat": [],
+"enclomiphene": [],
+"endoxifen": [],
+"enoxaparin": [
+[
+"B01AB05",
+"enoxaparin"
+]
+],
+"enrofloxacin": [],
+"entacapone": [
+[
+"N04BX02",
+"entacapone"
+]
+],
+"entecavir": [
+[
+"J05AF10",
+"entecavir"
+]
+],
+"enzalutamide": [
+[
+"L02BB04",
+"enzalutamide"
+]
+],
+"epalrestat": [],
+"eperisone": [
+[
+"M03BX09",
+"eperisone"
+]
+],
+"ephedrine": [
+[
+"A08AA56",
+"ephedrine, combinations"
+],
+[
+"C01CA26",
+"ephedrine"
+],
+[
+"R01AA03",
+"ephedrine"
+],
+[
+"R01AB05",
+"ephedrine"
+],
+[
+"R03CA02",
+"ephedrine"
+],
+[
+"S01FB02",
+"ephedrine"
+]
+],
+"epinastine": [
+[
+"R06AX24",
+"epinastine"
+],
+[
+"S01GX10",
+"epinastine"
+]
+],
+"epinephrine": [
+[
+"A01AD01",
+"epinephrine"
+],
+[
+"B02BC09",
+"epinephrine"
+],
+[
+"C01CA24",
+"epinephrine"
+],
+[
+"R01AA14",
+"epinephrine"
+],
+[
+"R03AA01",
+"epinephrine"
+],
+[
+"R03AK01",
+"epinephrine and other drugs for obstructive airway diseases"
+],
+[
+"S01EA01",
+"epinephrine"
+],
+[
+"S01EA51",
+"epinephrine, combinations"
+]
+],
+"epirubicin": [
+[
+"L01DB03",
+"epirubicin"
+]
+],
+"eplerenone": [
+[
+"C03DA04",
+"eplerenone"
+],
+[
+"C03DA54",
+"eplerenone and dapagliflozin"
+]
+],
+"eprosartan": [
+[
+"C09CA02",
+"eprosartan"
+],
+[
+"C09DA02",
+"eprosartan and diuretics"
+]
+],
+"epsilon aminocaproic acid": [],
+"eptacog alfa": [],
+"eptifibatide": [
+[
+"B01AC16",
+"eptifibatide"
+]
+],
+"equine rabies immunoglobulin": [],
+"erdosteine": [
+[
+"R05CB15",
+"erdosteine"
+]
+],
+"erenumab": [
+[
+"N02CD01",
+"erenumab"
+]
+],
+"ergoloid mesylates": [
+[
+"C04AE01",
+"ergoloid mesylates"
+],
+[
+"C04AE51",
+"ergoloid mesylates, combinations"
+]
+],
+"ergotamine": [
+[
+"N02CA02",
+"ergotamine"
+],
+[
+"N02CA52",
+"ergotamine, combinations excl. psycholeptics"
+],
+[
+"N02CA72",
+"ergotamine, combinations with psycholeptics"
+]
+],
+"eribulin": [
+[
+"L01XX41",
+"eribulin"
+]
+],
+"eribulin mesylate": [],
+"erlotinib": [
+[
+"L01EB02",
+"erlotinib"
+]
+],
+"ertapenem": [
+[
+"J01DH03",
+"ertapenem"
+]
+],
+"erythromycin": [
+[
+"D10AF02",
+"erythromycin"
+],
+[
+"D10AF52",
+"erythromycin, combinations"
+],
+[
+"J01FA01",
+"erythromycin"
+],
+[
+"S01AA17",
+"erythromycin"
+]
+],
+"escitalopram": [
+[
+"N06AB10",
+"escitalopram"
+]
+],
+"escitalopram oxalate": [],
+"eslicarbazepine": [
+[
+"N03AF04",
+"eslicarbazepine"
+]
+],
+"esmolol": [
+[
+"C07AB09",
+"esmolol"
+]
+],
+"esomeprazole": [
+[
+"A02BC05",
+"esomeprazole"
+],
+[
+"A02BD06",
+"esomeprazole, amoxicillin and clarithromycin"
+]
+],
+"estradiol": [
+[
+"G03CA03",
+"estradiol"
+],
+[
+"G03CA53",
+"estradiol, combinations"
+]
+],
+"estramustine": [
+[
+"L01XX11",
+"estramustine"
+]
+],
+"estriol": [
+[
+"G03CA04",
+"estriol"
+],
+[
+"G03CC06",
+"estriol"
+]
+],
+"eszopiclone": [
+[
+"N05CF04",
+"eszopiclone"
+]
+],
+"etamsylate": [
+[
+"B02BX01",
+"etamsylate"
+]
+],
+"etanercept": [
+[
+"L04AB01",
+"etanercept"
+]
+],
+"ethacridine": [
+[
+"B05CA08",
+"ethacridine lactate"
+],
+[
+"D08AA01",
+"ethacridine lactate"
+]
+],
+"ethambutol": [
+[
+"J04AK02",
+"ethambutol"
+],
+[
+"J04AM03",
+"ethambutol and isoniazid"
+]
+],
+"ethamsylate": [],
+"ethanol": [
+[
+"D08AX08",
+"ethanol"
+],
+[
+"V03AB16",
+"ethanol"
+],
+[
+"V03AZ01",
+"ethanol"
+]
+],
+"ethinyl estradiol": [],
+"ethinylestradiol": [
+[
+"G03CA01",
+"ethinylestradiol"
+],
+[
+"L02AA03",
+"ethinylestradiol"
+]
+],
+"ethionamide": [
+[
+"J04AD03",
+"ethionamide"
+]
+],
+"ethylenediaminetetraacetic acid": [],
+"ethylmorphine": [
+[
+"R05DA01",
+"ethylmorphine"
+],
+[
+"S01XA06",
+"ethylmorphine"
+]
+],
+"etidronate": [],
+"etidronic acid": [
+[
+"M05BA01",
+"etidronic acid"
+],
+[
+"M05BB01",
+"etidronic acid and calcium, sequential"
+]
+],
+"etizolam": [
+[
+"N05BA19",
+"etizolam"
+]
+],
+"etodolac": [
+[
+"M01AB08",
+"etodolac"
+]
+],
+"etofylline": [
+[
+"C04AD04",
+"etofylline nicotinate"
+]
+],
+"etomidate": [
+[
+"N01AX07",
+"etomidate"
+]
+],
+"etonogestrel": [
+[
+"G03AC08",
+"etonogestrel"
+]
+],
+"etoposide": [
+[
+"L01CB01",
+"etoposide"
+]
+],
+"etoricoxib": [
+[
+"M01AH05",
+"etoricoxib"
+]
+],
+"euphorbia prostrata extract": [],
+"evening primrose oil": [],
+"everolimus": [
+[
+"L01EG02",
+"everolimus"
+],
+[
+"L04AH02",
+"everolimus"
+]
+],
+"evogliptin": [
+[
+"A10BH07",
+"evogliptin"
+]
+],
+"exemestane": [
+[
+"L02BG06",
+"exemestane"
+]
+],
+"exenatide": [
+[
+"A10BJ01",
+"exenatide"
+]
+],
+"extractum cepae-cepalin": [],
+"ezetimibe": [
+[
+"C10AX09",
+"ezetimibe"
+]
+],
+"famciclovir": [
+[
+"J05AB09",
+"famciclovir"
+],
+[
+"S01AD07",
+"famciclovir"
+]
+],
+"famotidine": [
+[
+"A02BA03",
+"famotidine"
+],
+[
+"A02BA53",
+"famotidine, combinations"
+]
+],
+"faropenem": [
+[
+"J01DI03",
+"faropenem"
+]
+],
+"favipiravir": [
+[
+"J05AX27",
+"favipiravir"
+]
+],
+"febuxostat": [
+[
+"M04AA03",
+"febuxostat"
+]
+],
+"felbinac": [
+[
+"M02AA08",
+"felbinac"
+]
+],
+"felodipine": [
+[
+"C08CA02",
+"felodipine"
+]
+],
+"fenbendazole": [
+[
+"P02CA06",
+"fenbendazole"
+]
+],
+"fenfluramine": [
+[
+"A08AA02",
+"fenfluramine"
+],
+[
+"N03AX26",
+"fenfluramine"
+]
+],
+"fennel oil": [],
+"fenofibrate": [
+[
+"C10AB05",
+"fenofibrate"
+]
+],
+"fenoverine": [
+[
+"A03AX05",
+"fenoverine"
+]
+],
+"fenpiverinium": [
+[
+"A03AB21",
+"fenpiverinium"
+]
+],
+"fentanyl": [
+[
+"N01AH01",
+"fentanyl"
+],
+[
+"N01AH51",
+"fentanyl, combinations"
+],
+[
+"N02AB03",
+"fentanyl"
+]
+],
+"fenticonazole": [
+[
+"D01AC12",
+"fenticonazole"
+],
+[
+"G01AF12",
+"fenticonazole"
+]
+],
+"fenyramidol": [
+[
+"M03BX30",
+"fenyramidol"
+]
+],
+"feracrylum": [],
+"ferric": [
+[
+"B03AB01",
+"ferric sodium citrate"
+],
+[
+"B03AB04",
+"ferric hydroxide"
+],
+[
+"B03AB05",
+"ferric oxide polymaltose complexes"
+],
+[
+"B03AB08",
+"ferric acetyl transferrin"
+],
+[
+"B03AB09",
+"ferric proteinsuccinylate"
+],
+[
+"B03AB10",
+"ferric maltol"
+],
+[
+"B03AD04",
+"ferric oxide polymaltose complexes and folic acid"
+],
+[
+"V03AE08",
+"ferric citrate"
+],
+[
+"V08CA07",
+"ferric ammonium citrate"
+],
+[
+"V09XX04",
+"ferric ("
+]
+],
+"ferric carboxymaltose": [],
+"ferric citrate": [
+[
+"V03AE08",
+"ferric citrate"
+]
+],
+"ferron": [],
+"ferrous": [
+[
+"B03AA01",
+"ferrous glycine sulfate"
+],
+[
+"B03AA02",
+"ferrous fumarate"
+],
+[
+"B03AA03",
+"ferrous gluconate"
+],
+[
+"B03AA04",
+"ferrous carbonate"
+],
+[
+"B03AA05",
+"ferrous chloride"
+],
+[
+"B03AA06",
+"ferrous succinate"
+],
+[
+"B03AA07",
+"ferrous sulfate"
+],
+[
+"B03AA08",
+"ferrous tartrate"
+],
+[
+"B03AA09",
+"ferrous aspartate"
+],
+[
+"B03AA10",
+"ferrous ascorbate"
+],
+[
+"B03AA11",
+"ferrous iodine"
+],
+[
+"B03AA12",
+"ferrous sodium citrate"
+],
+[
+"B03AD01",
+"ferrous amino acid complex and folic acid"
+],
+[
+"B03AD02",
+"ferrous fumarate and folic acid"
+],
+[
+"B03AD03",
+"ferrous sulfate and folic acid"
+],
+[
+"B03AD05",
+"ferrous gluconate and folic acid"
+]
+],
+"ferrous ascorbate": [
+[
+"B03AA10",
+"ferrous ascorbate"
+]
+],
+"ferrous bisglycinate": [],
+"ferrous fumarate": [
+[
+"B03AA02",
+"ferrous fumarate"
+],
+[
+"B03AD02",
+"ferrous fumarate and folic acid"
+]
+],
+"ferrous glycinate": [],
+"fexofenadine": [
+[
+"R06AX26",
+"fexofenadine"
+]
+],
+"fibrinogen": [
+[
+"B02BB01",
+"fibrinogen, human"
+],
+[
+"V09GB01",
+"fibrinogen ("
+]
+],
+"filgrastim": [
+[
+"L03AA02",
+"filgrastim"
+]
+],
+"fimasartan": [
+[
+"C09CA10",
+"fimasartan"
+],
+[
+"C09DA10",
+"fimasartan and diuretics"
+],
+[
+"C09DB09",
+"fimasartan and amlodipine"
+]
+],
+"finasteride": [
+[
+"D11AX10",
+"finasteride"
+],
+[
+"G04CB01",
+"finasteride"
+],
+[
+"G04CB51",
+"finasteride and tadalafil"
+]
+],
+"finerenone": [
+[
+"C03DA05",
+"finerenone"
+]
+],
+"fingolimod": [
+[
+"L04AE01",
+"fingolimod"
+]
+],
+"flavoxate": [
+[
+"G04BD02",
+"flavoxate"
+]
+],
+"flecainide": [
+[
+"C01BC04",
+"flecainide"
+]
+],
+"flucloxacillin": [
+[
+"J01CF05",
+"flucloxacillin"
+]
+],
+"flucloxacillin sodium": [],
+"fluconazole": [
+[
+"D01AC15",
+"fluconazole"
+],
+[
+"J02AC01",
+"fluconazole"
+]
+],
+"flucytosine": [
+[
+"D01AE21",
+"flucytosine"
+],
+[
+"J02AX01",
+"flucytosine"
+]
+],
+"fludarabine": [
+[
+"L01BB05",
+"fludarabine"
+]
+],
+"fludrocortisone": [
+[
+"H02AA02",
+"fludrocortisone"
+],
+[
+"S01CA06",
+"fludrocortisone and antiinfectives"
+],
+[
+"S02CA07",
+"fludrocortisone and antiinfectives"
+],
+[
+"S03CA05",
+"fludrocortisone and antiinfectives"
+]
+],
+"flumazenil": [
+[
+"V03AB25",
+"flumazenil"
+]
+],
+"flunarizine": [
+[
+"N07CA03",
+"flunarizine"
+]
+],
+"fluocinolone": [
+[
+"C05AA10",
+"fluocinolone acetonide"
+],
+[
+"D07AC04",
+"fluocinolone acetonide"
+],
+[
+"D07BC02",
+"fluocinolone acetonide and antiseptics"
+],
+[
+"D07CC02",
+"fluocinolone acetonide and antibiotics"
+],
+[
+"S01BA15",
+"fluocinolone acetonide"
+],
+[
+"S01CA10",
+"fluocinolone acetonide and antiinfectives"
+],
+[
+"S02BA08",
+"fluocinolone acetonide"
+],
+[
+"S02CA05",
+"fluocinolone acetonide and antiinfectives"
+]
+],
+"fluocinolone acetonide": [
+[
+"C05AA10",
+"fluocinolone acetonide"
+],
+[
+"D07AC04",
+"fluocinolone acetonide"
+],
+[
+"D07BC02",
+"fluocinolone acetonide and antiseptics"
+],
+[
+"D07CC02",
+"fluocinolone acetonide and antibiotics"
+],
+[
+"S01BA15",
+"fluocinolone acetonide"
+],
+[
+"S01CA10",
+"fluocinolone acetonide and antiinfectives"
+],
+[
+"S02BA08",
+"fluocinolone acetonide"
+],
+[
+"S02CA05",
+"fluocinolone acetonide and antiinfectives"
+]
+],
+"fluorescein": [
+[
+"S01JA01",
+"fluorescein"
+],
+[
+"S01JA51",
+"fluorescein, combinations"
+]
+],
+"fluorometholone": [
+[
+"C05AA06",
+"fluorometholone"
+],
+[
+"D07AB06",
+"fluorometholone"
+],
+[
+"D07CB03",
+"fluorometholone and antibiotics"
+],
+[
+"D07XB04",
+"fluorometholone"
+],
+[
+"D10AA01",
+"fluorometholone"
+],
+[
+"S01BA07",
+"fluorometholone"
+],
+[
+"S01BB03",
+"fluorometholone and mydriatics"
+],
+[
+"S01CA07",
+"fluorometholone and antiinfectives"
+],
+[
+"S01CB05",
+"fluorometholone"
+]
+],
+"fluorouracil": [
+[
+"L01BC02",
+"fluorouracil"
+],
+[
+"L01BC52",
+"fluorouracil, combinations"
+]
+],
+"fluoxetine": [
+[
+"N06AB03",
+"fluoxetine"
+],
+[
+"N06CA03",
+"fluoxetine and psycholeptics"
+]
+],
+"flupenthixol": [],
+"flupentixol": [
+[
+"N05AF01",
+"flupentixol"
+]
+],
+"fluphenazine": [
+[
+"N05AB02",
+"fluphenazine"
+]
+],
+"flupirtine": [
+[
+"N02BG07",
+"flupirtine"
+]
+],
+"flurazepam": [
+[
+"N05CD01",
+"flurazepam"
+]
+],
+"flurbiprofen": [
+[
+"M01AE09",
+"flurbiprofen"
+],
+[
+"M02AA19",
+"flurbiprofen"
+],
+[
+"R02AX01",
+"flurbiprofen"
+],
+[
+"S01BC04",
+"flurbiprofen"
+]
+],
+"flutamide": [
+[
+"L02BB01",
+"flutamide"
+]
+],
+"fluticasone": [
+[
+"D07AC17",
+"fluticasone"
+],
+[
+"R01AD08",
+"fluticasone"
+],
+[
+"R01AD12",
+"fluticasone furoate"
+],
+[
+"R01AD58",
+"fluticasone, combinations"
+],
+[
+"R03BA05",
+"fluticasone"
+],
+[
+"R03BA09",
+"fluticasone furoate"
+]
+],
+"fluticasone furoate": [
+[
+"R01AD12",
+"fluticasone furoate"
+],
+[
+"R03BA09",
+"fluticasone furoate"
+]
+],
+"fluticasone propionate": [],
+"fluvastatin": [
+[
+"C10AA04",
+"fluvastatin"
+]
+],
+"fluvoxamine": [
+[
+"N06AB08",
+"fluvoxamine"
+]
+],
+"folic acid": [
+[
+"B03BB01",
+"folic acid"
+],
+[
+"B03BB51",
+"folic acid, combinations"
+],
+[
+"V04CX02",
+"folic acid"
+]
+],
+"fondaparinux": [
+[
+"B01AX05",
+"fondaparinux"
+]
+],
+"formoterol": [
+[
+"R03AC13",
+"formoterol"
+],
+[
+"R03AK07",
+"formoterol and budesonide"
+],
+[
+"R03AK08",
+"formoterol and beclometasone"
+],
+[
+"R03AK09",
+"formoterol and mometasone"
+],
+[
+"R03AK11",
+"formoterol and fluticasone"
+],
+[
+"R03AL05",
+"formoterol and aclidinium bromide"
+],
+[
+"R03AL07",
+"formoterol and glycopyrronium bromide"
+],
+[
+"R03AL09",
+"formoterol, glycopyrronium bromide and beclometasone"
+],
+[
+"R03AL10",
+"formoterol and tiotropium bromide"
+],
+[
+"R03AL11",
+"formoterol, glycopyrronium bromide and budesonide"
+],
+[
+"R03CC15",
+"formoterol"
+]
+],
+"fosaprepitant": [],
+"fosfestrol": [
+[
+"L02AA04",
+"fosfestrol"
+]
+],
+"fosfomycin": [
+[
+"J01XX01",
+"fosfomycin"
+],
+[
+"S02AA17",
+"fosfomycin"
+]
+],
+"fosinopril": [
+[
+"C09AA09",
+"fosinopril"
+],
+[
+"C09BA09",
+"fosinopril and diuretics"
+]
+],
+"fosphenytoin": [
+[
+"N03AB05",
+"fosphenytoin"
+]
+],
+"framycetin": [
+[
+"D09AA01",
+"framycetin"
+],
+[
+"R01AX08",
+"framycetin"
+],
+[
+"S01AA07",
+"framycetin"
+]
+],
+"freeze-dried live attenuated hepatitis a vaccine": [],
+"fructo oligosaccharide": [],
+"fulvestrant": [
+[
+"L02BA03",
+"fulvestrant"
+]
+],
+"furazolidone": [
+[
+"G01AX06",
+"furazolidone"
+]
+],
+"furosemide": [
+[
+"C03CA01",
+"furosemide"
+],
+[
+"C03CB01",
+"furosemide and potassium"
+],
+[
+"C03EB01",
+"furosemide and potassium-sparing agents"
+]
+],
+"fusidic acid": [
+[
+"D06AX01",
+"fusidic acid"
+],
+[
+"D09AA02",
+"fusidic acid"
+],
+[
+"J01XC01",
+"fusidic acid"
+],
+[
+"S01AA13",
+"fusidic acid"
+]
+],
+"gabapentin": [
+[
+"N02BF01",
+"gabapentin"
+]
+],
+"galantamine": [
+[
+"N06DA04",
+"galantamine"
+]
+],
+"gamma benzene hexachloride": [],
+"gamma linolenic acid": [],
+"gamma-linolenic acid": [],
+"ganciclovir": [
+[
+"J05AB06",
+"ganciclovir"
+],
+[
+"S01AD09",
+"ganciclovir"
+]
+],
+"ganirelix": [
+[
+"H01CC01",
+"ganirelix"
+]
+],
+"garenoxacin": [
+[
+"J01MA19",
+"garenoxacin"
+]
+],
+"gastroprokinetics plain": [],
+"gatifloxacin": [
+[
+"J01MA16",
+"gatifloxacin"
+],
+[
+"S01AE06",
+"gatifloxacin"
+]
+],
+"gefitinib": [
+[
+"L01EB01",
+"gefitinib"
+]
+],
+"gelatin solutions": [],
+"gemcitabine": [
+[
+"L01BC05",
+"gemcitabine"
+]
+],
+"gemfibrozil": [
+[
+"C10AB04",
+"gemfibrozil"
+]
+],
+"gemifloxacin": [
+[
+"J01MA15",
+"gemifloxacin"
+]
+],
+"gemigliptin": [
+[
+"A10BD30",
+"gemigliptin and dapagliflozin"
+],
+[
+"A10BH06",
+"gemigliptin"
+],
+[
+"A10BH52",
+"gemigliptin and rosuvastatin"
+]
+],
+"gentamicin": [
+[
+"D06AX07",
+"gentamicin"
+],
+[
+"J01GB03",
+"gentamicin"
+],
+[
+"S01AA11",
+"gentamicin"
+],
+[
+"S02AA14",
+"gentamicin"
+],
+[
+"S03AA06",
+"gentamicin"
+]
+],
+"gestodene": [
+[
+"G03AA10",
+"gestodene and ethinylestradiol"
+],
+[
+"G03AB06",
+"gestodene and ethinylestradiol"
+]
+],
+"gimeracil": [],
+"ginkgo biloba": [],
+"ginkgo biloba extract": [],
+"ginkgo biloba extract (egb 761)": [],
+"glatiramer": [
+[
+"L03AX13",
+"glatiramer acetate"
+]
+],
+"glatiramer acetate": [
+[
+"L03AX13",
+"glatiramer acetate"
+]
+],
+"glibenclamide": [
+[
+"A10BB01",
+"glibenclamide"
+]
+],
+"gliclazide": [
+[
+"A10BB09",
+"gliclazide"
+]
+],
+"glimepiride": [
+[
+"A10BB12",
+"glimepiride"
+],
+[
+"A10BD04",
+"glimepiride and rosiglitazone"
+],
+[
+"A10BD06",
+"glimepiride and pioglitazone"
+],
+[
+"A10BD32",
+"glimepiride and dapagliflozin"
+]
+],
+"glipizide": [
+[
+"A10BB07",
+"glipizide"
+]
+],
+"glucagon": [
+[
+"H04AA01",
+"glucagon"
+]
+],
+"glucosamine": [
+[
+"M01AX05",
+"glucosamine"
+]
+],
+"glucosamine sulfate potassium chloride": [],
+"glutathione": [
+[
+"V03AB32",
+"glutathione"
+]
+],
+"glyburide": [],
+"glycerin": [],
+"glycerol": [
+[
+"A06AG04",
+"glycerol"
+],
+[
+"A06AX01",
+"glycerol"
+],
+[
+"A16AX09",
+"glycerol phenylbutyrate"
+]
+],
+"glyceryl 1-phosphate": [],
+"glycine": [
+[
+"B05CX03",
+"glycine"
+]
+],
+"glycolic acid": [],
+"glycopyrrolate": [],
+"glycopyrronium": [
+[
+"A03AB02",
+"glycopyrronium bromide"
+],
+[
+"A03CA05",
+"glycopyrronium bromide and psycholeptics"
+],
+[
+"D11AA01",
+"glycopyrronium"
+],
+[
+"R03BB06",
+"glycopyrronium bromide"
+]
+],
+"golimumab": [
+[
+"L04AB06",
+"golimumab"
+]
+],
+"gonadotrophins including other ovulation stimulants": [],
+"goserelin": [
+[
+"L02AE03",
+"goserelin"
+]
+],
+"goserelin acetate": [],
+"gramicidin": [
+[
+"R02AB30",
+"gramicidin"
+]
+],
+"granisetron": [
+[
+"A04AA02",
+"granisetron"
+]
+],
+"granulocyte colony stimulating factor": [],
+"griseofulvin": [
+[
+"D01AA08",
+"griseofulvin"
+],
+[
+"D01BA01",
+"griseofulvin"
+]
+],
+"group a & c": [],
+"group a, c, y & w-135": [],
+"guaifenesin": [
+[
+"R05CA03",
+"guaifenesin"
+]
+],
+"gynaecological products": [],
+"haemophilus influenzae type b capsular polysaccharide": [],
+"haemophilus type b conjugate vaccine": [],
+"halobetasol": [],
+"halometasone": [
+[
+"D07AC12",
+"halometasone"
+]
+],
+"haloperidol": [
+[
+"N05AD01",
+"haloperidol"
+]
+],
+"haloperidol decanoate": [],
+"halothane": [
+[
+"N01AB01",
+"halothane"
+]
+],
+"hcg": [],
+"hemocoagulase": [],
+"heparin": [
+[
+"B01AB01",
+"heparin"
+],
+[
+"B01AB51",
+"heparin, combinations"
+],
+[
+"C05BA03",
+"heparin"
+],
+[
+"C05BA51",
+"heparinoid, combinations"
+],
+[
+"C05BA53",
+"heparin, combinations"
+],
+[
+"S01XA14",
+"heparin"
+]
+],
+"hepatitis b vaccine": [],
+"hepatitis b vaccine (rdna)": [],
+"hes": [],
+"hesperidin": [],
+"hexachlorocyclohexane": [],
+"hexitol": [],
+"histamine": [
+[
+"L03AX14",
+"histamine dihydrochloride"
+],
+[
+"V04CG03",
+"histamine phosphate"
+]
+],
+"histamine dihydrochloride": [
+[
+"L03AX14",
+"histamine dihydrochloride"
+]
+],
+"homatropine": [
+[
+"A03BB06",
+"homatropine methylbromide"
+],
+[
+"A03CB04",
+"homatropine methylbromide and psycholeptics"
+],
+[
+"S01FA05",
+"homatropine"
+]
+],
+"homotaurine": [],
+"human adenovirus vector vaccine": [],
+"human chorionic gonadotropin": [],
+"human chorionic gonadotropin (hcg)": [],
+"human gamma globulin": [],
+"human hepatitis b immunoglobulin": [],
+"human insulin": [],
+"human insulin/soluble insulin": [],
+"human normal immunoglobulin": [],
+"human papillomavirus bivalent (types 16 and 18) vaccine, recombinant": [],
+"human papillomavirus bivalent vaccine, recombinant": [],
+"human papillomavirus quadrivalent (types 6, 11, 16, and 18) vaccine, recombinant": [],
+"human papillomavirus quadrivalent vaccine, recombinant": [],
+"human premix": [],
+"human rabies immunoglobulin": [],
+"hyaluronic acid": [
+[
+"D03AX05",
+"hyaluronic acid"
+],
+[
+"M09AX01",
+"hyaluronic acid"
+],
+[
+"R01AX09",
+"hyaluronic acid"
+],
+[
+"S01KA01",
+"hyaluronic acid"
+],
+[
+"S01KA51",
+"hyaluronic acid, combinations"
+]
+],
+"hyaluronidase": [
+[
+"B06AA03",
+"hyaluronidase"
+]
+],
+"hydralazine": [
+[
+"C02DB02",
+"hydralazine"
+],
+[
+"C02LG02",
+"hydralazine and diuretics"
+]
+],
+"hydrochloride": [],
+"hydrochlorothiazide": [
+[
+"C03AA03",
+"hydrochlorothiazide"
+],
+[
+"C03AB03",
+"hydrochlorothiazide and potassium"
+],
+[
+"C03AX01",
+"hydrochlorothiazide, combinations"
+],
+[
+"C03EA01",
+"hydrochlorothiazide and potassium-sparing agents"
+]
+],
+"hydrocortisone": [
+[
+"A01AC03",
+"hydrocortisone"
+],
+[
+"A07EA02",
+"hydrocortisone"
+],
+[
+"C05AA01",
+"hydrocortisone"
+],
+[
+"D07AA02",
+"hydrocortisone"
+],
+[
+"D07AB02",
+"hydrocortisone butyrate"
+],
+[
+"D07AB11",
+"hydrocortisone buteprate"
+],
+[
+"D07AC16",
+"hydrocortisone aceponate"
+],
+[
+"D07BA04",
+"hydrocortisone and antiseptics"
+],
+[
+"D07BB04",
+"hydrocortisone butyrate and antiseptics"
+],
+[
+"D07CA01",
+"hydrocortisone and antibiotics"
+],
+[
+"D07XA01",
+"hydrocortisone"
+],
+[
+"H02AB09",
+"hydrocortisone"
+],
+[
+"R01AD60",
+"hydrocortisone, combinations"
+],
+[
+"S01BA02",
+"hydrocortisone"
+],
+[
+"S01BB01",
+"hydrocortisone and mydriatics"
+],
+[
+"S01CA03",
+"hydrocortisone and antiinfectives"
+],
+[
+"S01CB03",
+"hydrocortisone"
+],
+[
+"S02BA01",
+"hydrocortisone"
+],
+[
+"S02CA03",
+"hydrocortisone and antiinfectives"
+],
+[
+"S03CA04",
+"hydrocortisone and antiinfectives"
+]
+],
+"hydroflumethiazide": [
+[
+"C03AA02",
+"hydroflumethiazide"
+],
+[
+"C03AB02",
+"hydroflumethiazide and potassium"
+],
+[
+"C03AH02",
+"hydroflumethiazide, combinations"
+]
+],
+"hydrogen peroxide": [
+[
+"A01AB02",
+"hydrogen peroxide"
+],
+[
+"D08AX01",
+"hydrogen peroxide"
+],
+[
+"D11AX25",
+"hydrogen peroxide"
+],
+[
+"S02AA06",
+"hydrogen peroxide"
+]
+],
+"hydroquinone": [
+[
+"D11AX11",
+"hydroquinone"
+]
+],
+"hydrotalcite": [
+[
+"A02AD04",
+"hydrotalcite"
+]
+],
+"hydroxocobalamin": [
+[
+"B03BA03",
+"hydroxocobalamin"
+],
+[
+"B03BA53",
+"hydroxocobalamin, combinations"
+],
+[
+"V03AB33",
+"hydroxocobalamin"
+]
+],
+"hydroxychloroquine": [
+[
+"P01BA02",
+"hydroxychloroquine"
+]
+],
+"hydroxyethyl starch": [],
+"hydroxyethyl starch(hes)": [],
+"hydroxyprogesterone": [
+[
+"G03DA03",
+"hydroxyprogesterone"
+],
+[
+"G03FA02",
+"hydroxyprogesterone and estrogen"
+]
+],
+"hydroxypropylmethylcellulose": [],
+"hydroxyquinolines": [],
+"hydroxyurea": [],
+"hydroxyzine": [
+[
+"N05BB01",
+"hydroxyzine"
+],
+[
+"N05BB51",
+"hydroxyzine, combinations"
+]
+],
+"hyoscine butylbromide": [],
+"hyoscyamine": [
+[
+"A03BA03",
+"hyoscyamine"
+],
+[
+"A03CB31",
+"hyoscyamine and psycholeptics"
+]
+],
+"ibandronic acid": [
+[
+"M05BA06",
+"ibandronic acid"
+],
+[
+"M05BB09",
+"ibandronic acid and colecalciferol"
+]
+],
+"ibrutinib": [
+[
+"L01EL01",
+"ibrutinib"
+]
+],
+"ibuprofen": [
+[
+"C01EB16",
+"ibuprofen"
+],
+[
+"G02CC01",
+"ibuprofen"
+],
+[
+"M01AE01",
+"ibuprofen"
+],
+[
+"M01AE51",
+"ibuprofen, combinations"
+],
+[
+"M02AA13",
+"ibuprofen"
+],
+[
+"R02AX02",
+"ibuprofen"
+]
+],
+"ibutilide": [
+[
+"C01BD05",
+"ibutilide"
+]
+],
+"ichthyol pale": [],
+"idarubicin": [
+[
+"L01DB06",
+"idarubicin"
+]
+],
+"idebenone": [
+[
+"N06BX13",
+"idebenone"
+]
+],
+"idoxuridine": [
+[
+"D06BB01",
+"idoxuridine"
+],
+[
+"J05AB02",
+"idoxuridine"
+],
+[
+"S01AD01",
+"idoxuridine"
+]
+],
+"ifosfamide": [
+[
+"L01AA06",
+"ifosfamide"
+]
+],
+"iguratimod": [],
+"ilaprazole": [
+[
+"A02BC11",
+"ilaprazole"
+]
+],
+"iloperidone": [
+[
+"N05AX14",
+"iloperidone"
+]
+],
+"imatinib": [
+[
+"L01EA01",
+"imatinib"
+]
+],
+"imatinib mesylate": [],
+"imdevimab": [],
+"imidapril": [
+[
+"C09AA16",
+"imidapril"
+]
+],
+"imipenem": [
+[
+"J01DH51",
+"imipenem and cilastatin"
+],
+[
+"J01DH56",
+"imipenem, cilastatin and relebactam"
+]
+],
+"imipramine": [
+[
+"N06AA02",
+"imipramine"
+],
+[
+"N06AA03",
+"imipramine oxide"
+]
+],
+"imiquimod": [
+[
+"D06BB10",
+"imiquimod"
+]
+],
+"inactivated": [],
+"inactivated hepatitis a vaccine": [],
+"inactivated influenza vaccine": [],
+"inactivated influenza vaccine (quadrivalent)": [],
+"inactivated japanese encephalitis virus protein": [],
+"including pvp": [],
+"indacaterol": [
+[
+"R03AC18",
+"indacaterol"
+],
+[
+"R03AK14",
+"indacaterol and mometasone"
+],
+[
+"R03AL04",
+"indacaterol and glycopyrronium bromide"
+],
+[
+"R03AL12",
+"indacaterol, glycopyrronium bromide and mometasone"
+]
+],
+"indapamide": [
+[
+"C03BA11",
+"indapamide"
+]
+],
+"indinavir": [
+[
+"J05AE02",
+"indinavir"
+]
+],
+"indomethacin": [],
+"infliximab": [
+[
+"L04AB02",
+"infliximab"
+]
+],
+"inositol nicotinate": [
+[
+"C04AC03",
+"inositol nicotinate"
+]
+],
+"inotuzumab ozogamacin": [],
+"insulin aspart": [
+[
+"A10AB05",
+"insulin aspart"
+],
+[
+"A10AD05",
+"insulin aspart"
+]
+],
+"insulin aspart protamine": [],
+"insulin degludec": [
+[
+"A10AD06",
+"insulin degludec and insulin aspart"
+],
+[
+"A10AE06",
+"insulin degludec"
+],
+[
+"A10AE56",
+"insulin degludec and liraglutide"
+]
+],
+"insulin detemir": [
+[
+"A10AE05",
+"insulin detemir"
+]
+],
+"insulin glargine": [
+[
+"A10AE04",
+"insulin glargine"
+],
+[
+"A10AE54",
+"insulin glargine and lixisenatide"
+]
+],
+"insulin glulisine": [
+[
+"A10AB06",
+"insulin glulisine"
+]
+],
+"insulin human": [],
+"insulin human zinc [usp]": [],
+"insulin isophane": [],
+"insulin isophane/nph": [],
+"insulin lispro": [
+[
+"A10AB04",
+"insulin lispro"
+],
+[
+"A10AC04",
+"insulin lispro"
+],
+[
+"A10AD04",
+"insulin lispro"
+]
+],
+"insulin lispro protamine": [],
+"interferon alpha 2a": [],
+"interferon alpha 2b": [],
+"interferon beta-1a": [
+[
+"L03AB07",
+"interferon beta-1a"
+]
+],
+"intrauterine delivery system": [],
+"invert sugar": [
+[
+"C05BB03",
+"invert sugar"
+]
+],
+"iodochlorhydroxyquin": [],
+"iohexol": [
+[
+"V08AB02",
+"iohexol"
+]
+],
+"iopamidol": [
+[
+"V08AB04",
+"iopamidol"
+]
+],
+"iopromide": [
+[
+"V08AB05",
+"iopromide"
+]
+],
+"ipratropium": [
+[
+"R01AX03",
+"ipratropium bromide"
+],
+[
+"R03BB01",
+"ipratropium bromide"
+]
+],
+"irbesartan": [
+[
+"C09CA04",
+"irbesartan"
+],
+[
+"C09DA04",
+"irbesartan and diuretics"
+],
+[
+"C09DB05",
+"irbesartan and amlodipine"
+],
+[
+"C09DX07",
+"irbesartan, amlodipine and hydrochlorothiazide"
+]
+],
+"irinotecan": [
+[
+"L01CE02",
+"irinotecan"
+]
+],
+"iron": [
+[
+"B03AE01",
+"iron, vitamin b12 and folic acid"
+],
+[
+"B03AE02",
+"iron, multivitamins and folic acid"
+],
+[
+"B03AE03",
+"iron and multivitamins"
+],
+[
+"B03AE04",
+"iron, multivitamins and minerals"
+],
+[
+"V08CB03",
+"iron oxide, nanoparticles"
+]
+],
+"iron hydroxide polymaltose": [],
+"iron isomaltoside": [],
+"iron sucrose": [],
+"isavuconazole": [
+[
+"J02AC05",
+"isavuconazole"
+]
+],
+"iso amyl 2-cynoacrylate": [],
+"isoflurane": [
+[
+"N01AB06",
+"isoflurane"
+]
+],
+"isoniazid": [
+[
+"J04AC01",
+"isoniazid"
+],
+[
+"J04AC51",
+"isoniazid, combinations"
+],
+[
+"J04AM08",
+"isoniazid, sulfamethoxazole and trimethoprim"
+]
+],
+"isoprenaline": [
+[
+"C01CA02",
+"isoprenaline"
+],
+[
+"R03AB02",
+"isoprenaline"
+],
+[
+"R03AK02",
+"isoprenaline and other drugs for obstructive airway diseases"
+],
+[
+"R03CB01",
+"isoprenaline"
+],
+[
+"R03CB51",
+"isoprenaline, combinations"
+]
+],
+"isopropamide": [
+[
+"A03AB09",
+"isopropamide"
+],
+[
+"A03CA01",
+"isopropamide and psycholeptics"
+]
+],
+"isopropanol": [
+[
+"D08AX05",
+"isopropanol"
+]
+],
+"isopropyl alcohol": [],
+"isoproterenol": [],
+"isosorbide dinitrate": [
+[
+"C01DA08",
+"isosorbide dinitrate"
+],
+[
+"C01DA58",
+"isosorbide dinitrate, combinations"
+],
+[
+"C05AE02",
+"isosorbide dinitrate"
+]
+],
+"isosorbide mononitrate": [
+[
+"C01DA14",
+"isosorbide mononitrate"
+]
+],
+"isotretinoin": [
+[
+"D10AD04",
+"isotretinoin"
+],
+[
+"D10AD54",
+"isotretinoin, combinations"
+],
+[
+"D10BA01",
+"isotretinoin"
+]
+],
+"isoxsuprine": [
+[
+"C04AA01",
+"isoxsuprine"
+]
+],
+"ispaghula": [
+[
+"A06AC01",
+"ispaghula (psylla seeds)"
+],
+[
+"A06AC51",
+"ispaghula, combinations"
+]
+],
+"itolizumab": [],
+"itopride": [
+[
+"A03FA07",
+"itopride"
+]
+],
+"itraconazole": [
+[
+"J02AC02",
+"itraconazole"
+]
+],
+"ivabradine": [
+[
+"C01EB17",
+"ivabradine"
+]
+],
+"ivermectin": [
+[
+"D11AX22",
+"ivermectin"
+],
+[
+"P02CF01",
+"ivermectin"
+]
+],
+"ixabepilone": [
+[
+"L01DC04",
+"ixabepilone"
+]
+],
+"jlxnqwaxvykjeb-plngdyqasa-n": [],
+"kalmegh dry extract": [],
+"kanamycin": [
+[
+"A07AA08",
+"kanamycin"
+],
+[
+"J01GB04",
+"kanamycin"
+],
+[
+"S01AA24",
+"kanamycin"
+]
+],
+"ketamine": [
+[
+"N01AX03",
+"ketamine"
+]
+],
+"ketoconazole": [
+[
+"D01AC08",
+"ketoconazole"
+],
+[
+"G01AF11",
+"ketoconazole"
+],
+[
+"H02CA03",
+"ketoconazole"
+],
+[
+"J02AB02",
+"ketoconazole"
+]
+],
+"ketoprofen": [
+[
+"M01AE03",
+"ketoprofen"
+],
+[
+"M01AE53",
+"ketoprofen, combinations"
+],
+[
+"M02AA10",
+"ketoprofen"
+]
+],
+"ketorolac": [
+[
+"M01AB15",
+"ketorolac"
+],
+[
+"S01BC05",
+"ketorolac"
+]
+],
+"ketotifen": [
+[
+"R06AX17",
+"ketotifen"
+],
+[
+"S01GX08",
+"ketotifen"
+]
+],
+"kojic acid": [],
+"l glutathione reduced": [],
+"l-(-)-ornithine": [],
+"l-alanyl-l-glutamine": [],
+"l-arginine": [],
+"l-ascorbic acid": [],
+"l-carnitine l-tartrate": [],
+"l-glutamate": [],
+"l-glutamic acid": [],
+"l-glutamine": [],
+"l-isoleucine": [],
+"l-leucine": [],
+"l-methyl folate": [],
+"l-methyl folate calcium": [],
+"l-methylfolate": [],
+"l-ornithine l-aspartate": [],
+"l-phenylalanine": [],
+"labetalol": [
+[
+"C07AG01",
+"labetalol"
+],
+[
+"C07BG01",
+"labetalol and thiazides"
+],
+[
+"C07CG01",
+"labetalol and other diuretics"
+]
+],
+"lacidipine": [
+[
+"C08CA09",
+"lacidipine"
+]
+],
+"lacosamide": [
+[
+"N03AX18",
+"lacosamide"
+]
+],
+"lactase": [],
+"lactic acid": [
+[
+"A07FA01",
+"lactic acid producing organisms"
+],
+[
+"A07FA51",
+"lactic acid producing organisms, combinations"
+],
+[
+"G01AD01",
+"lactic acid"
+]
+],
+"lactic acid bacillus": [],
+"lactitol": [
+[
+"A06AD12",
+"lactitol"
+]
+],
+"lacto bacillus rhamnosus": [],
+"lactobacillus": [
+[
+"G01AX14",
+"lactobacillus"
+]
+],
+"lactobacillus acidophilus": [],
+"lactobacillus brevis": [],
+"lactobacillus salivarius": [],
+"lactobacillus sporogenes": [],
+"lactobionic acid": [],
+"lactose": [],
+"lactulose": [
+[
+"A06AD11",
+"lactulose"
+],
+[
+"A06AD61",
+"lactulose, combinations"
+]
+],
+"lafutidine": [
+[
+"A02BA08",
+"lafutidine"
+]
+],
+"lamivudine": [
+[
+"J05AF05",
+"lamivudine"
+],
+[
+"J05AR02",
+"lamivudine and abacavir"
+],
+[
+"J05AR11",
+"lamivudine, tenofovir disoproxil and efavirenz"
+],
+[
+"J05AR12",
+"lamivudine and tenofovir disoproxil"
+],
+[
+"J05AR13",
+"lamivudine, abacavir and dolutegravir"
+],
+[
+"J05AR16",
+"lamivudine and raltegravir"
+],
+[
+"J05AR24",
+"lamivudine, tenofovir disoproxil and doravirine"
+],
+[
+"J05AR25",
+"lamivudine and dolutegravir"
+],
+[
+"J05AR27",
+"lamivudine, tenofovir disoproxil and dolutegravir"
+]
+],
+"lamotrigine": [
+[
+"N03AX09",
+"lamotrigine"
+]
+],
+"lanolin": [],
+"lansoprazole": [
+[
+"A02BC03",
+"lansoprazole"
+],
+[
+"A02BC53",
+"lansoprazole, combinations"
+],
+[
+"A02BD02",
+"lansoprazole, tetracycline and metronidazole"
+],
+[
+"A02BD03",
+"lansoprazole, amoxicillin and metronidazole"
+],
+[
+"A02BD07",
+"lansoprazole, amoxicillin and clarithromycin"
+],
+[
+"A02BD09",
+"lansoprazole, clarithromycin and tinidazole"
+],
+[
+"A02BD10",
+"lansoprazole, amoxicillin and levofloxacin"
+]
+],
+"lanthanum": [
+[
+"V03AE03",
+"lanthanum carbonate"
+]
+],
+"lanthanum carbonate": [
+[
+"V03AE03",
+"lanthanum carbonate"
+]
+],
+"lapatinib": [
+[
+"L01EH01",
+"lapatinib"
+]
+],
+"laropiprant": [],
+"latanoprost": [
+[
+"S01EE01",
+"latanoprost"
+],
+[
+"S01EE06",
+"latanoprostene bunod"
+],
+[
+"S01EE51",
+"latanoprost and netarsudil"
+],
+[
+"S01EE52",
+"latanoprost and dorzolamide"
+]
+],
+"lecithin": [],
+"ledipasvir": [],
+"leflunomide": [
+[
+"L04AK01",
+"leflunomide"
+]
+],
+"lemborexant": [
+[
+"N05CJ02",
+"lemborexant"
+]
+],
+"lenalidomide": [
+[
+"L04AX04",
+"lenalidomide"
+]
+],
+"lenograstim": [
+[
+"L03AA10",
+"lenograstim"
+]
+],
+"lenvatinib": [
+[
+"L01EX08",
+"lenvatinib"
+]
+],
+"lercanidipine": [
+[
+"C08CA13",
+"lercanidipine"
+]
+],
+"letrozole": [
+[
+"L02BG04",
+"letrozole"
+]
+],
+"leucovorin": [],
+"leucovorin calcium": [],
+"leuprolide": [],
+"levamisole": [
+[
+"P02CE01",
+"levamisole"
+]
+],
+"levamlodipine": [
+[
+"C08CA17",
+"levamlodipine"
+]
+],
+"levetiracetam": [
+[
+"N03AX14",
+"levetiracetam"
+]
+],
+"levo-carnitine": [],
+"levobunolol": [
+[
+"S01ED03",
+"levobunolol"
+]
+],
+"levocarnitine": [
+[
+"A16AA01",
+"levocarnitine"
+]
+],
+"levocarnitine l-tartrate": [],
+"levocarnitine tartrate": [],
+"levocetirizine": [
+[
+"R06AE09",
+"levocetirizine"
+]
+],
+"levocloperastine": [],
+"levodopa": [
+[
+"N04BA01",
+"levodopa"
+],
+[
+"N04BA02",
+"levodopa and decarboxylase inhibitor"
+],
+[
+"N04BA03",
+"levodopa, decarboxylase inhibitor and comt inhibitor"
+]
+],
+"levodropropizine": [
+[
+"R05DB27",
+"levodropropizine"
+]
+],
+"levofloxacin": [
+[
+"J01MA12",
+"levofloxacin"
+],
+[
+"J01RA05",
+"levofloxacin and ornidazole"
+],
+[
+"S01AE05",
+"levofloxacin"
+]
+],
+"levomilnacipran": [
+[
+"N06AX28",
+"levomilnacipran"
+]
+],
+"levonadifloxacin": [
+[
+"J01MA24",
+"levonadifloxacin"
+]
+],
+"levonorgestrel": [
+[
+"G03AA07",
+"levonorgestrel and ethinylestradiol"
+],
+[
+"G03AB03",
+"levonorgestrel and ethinylestradiol"
+],
+[
+"G03AC03",
+"levonorgestrel"
+],
+[
+"G03AD01",
+"levonorgestrel"
+],
+[
+"G03FA11",
+"levonorgestrel and estrogen"
+],
+[
+"G03FB09",
+"levonorgestrel and estrogen"
+]
+],
+"levonorgestrel (intrauterine delivery system)": [],
+"levosalbutamol": [],
+"levosimendan": [
+[
+"C01CX08",
+"levosimendan"
+]
+],
+"levosulpiride": [
+[
+"N05AL07",
+"levosulpiride"
+]
+],
+"levothyroxine": [
+[
+"H03AA01",
+"levothyroxine sodium"
+],
+[
+"H03AA51",
+"levothyroxine sodium and iodine compounds"
+]
+],
+"levothyroxine sodium": [
+[
+"H03AA01",
+"levothyroxine sodium"
+],
+[
+"H03AA51",
+"levothyroxine sodium and iodine compounds"
+]
+],
+"lidocaine": [
+[
+"C01BB01",
+"lidocaine"
+],
+[
+"C05AD01",
+"lidocaine"
+],
+[
+"D04AB01",
+"lidocaine"
+],
+[
+"N01BB02",
+"lidocaine"
+],
+[
+"N01BB52",
+"lidocaine, combinations"
+],
+[
+"R02AD02",
+"lidocaine"
+],
+[
+"S01HA07",
+"lidocaine"
+],
+[
+"S02DA01",
+"lidocaine"
+]
+],
+"light mineral oil": [],
+"linagliptin": [
+[
+"A10BD19",
+"linagliptin and empagliflozin"
+],
+[
+"A10BH05",
+"linagliptin"
+]
+],
+"lincomycin": [
+[
+"J01FF02",
+"lincomycin"
+]
+],
+"lindane": [
+[
+"P03AB02",
+"lindane"
+]
+],
+"linezolid": [
+[
+"J01XX08",
+"linezolid"
+]
+],
+"linseed oil": [],
+"lipase": [],
+"liposomal": [],
+"liposomal amphotericin b": [],
+"liposomal dithranol": [],
+"liquid paraffin": [
+[
+"A06AA01",
+"liquid paraffin"
+],
+[
+"A06AA51",
+"liquid paraffin, combinations"
+]
+],
+"liraglutide": [
+[
+"A10BJ02",
+"liraglutide"
+]
+],
+"lisinopril": [
+[
+"C09AA03",
+"lisinopril"
+],
+[
+"C09BA03",
+"lisinopril and diuretics"
+],
+[
+"C09BB03",
+"lisinopril and amlodipine"
+]
+],
+"lithium": [
+[
+"D11AX04",
+"lithium succinate"
+],
+[
+"N05AN01",
+"lithium"
+],
+[
+"V04CX11",
+"lithium chloride"
+]
+],
+"lithium carbonate": [],
+"live": [],
+"live attenuated varicella-zoster virus": [],
+"live attenuated,oral": [],
+"live freeze dried lactic acid bacteria and bifidobacteria": [],
+"live, attenuated": [],
+"liver extract": [],
+"liver fraction 2 derived from fresh liver 01": [],
+"lixisenatide": [
+[
+"A10BJ03",
+"lixisenatide"
+]
+],
+"lobeglitazone": [
+[
+"A10BG04",
+"lobeglitazone"
+]
+],
+"lobeglitazone sulfate": [],
+"lomefloxacin": [
+[
+"J01MA07",
+"lomefloxacin"
+],
+[
+"S01AE04",
+"lomefloxacin"
+]
+],
+"lomustine": [
+[
+"L01AD02",
+"lomustine"
+]
+],
+"loperamide": [
+[
+"A07DA03",
+"loperamide"
+],
+[
+"A07DA05",
+"loperamide oxide"
+],
+[
+"A07DA53",
+"loperamide, combinations"
+]
+],
+"lopinavir": [
+[
+"J05AR10",
+"lopinavir and ritonavir"
+]
+],
+"loratadine": [
+[
+"R06AX13",
+"loratadine"
+]
+],
+"lorazepam": [
+[
+"N05BA06",
+"lorazepam"
+],
+[
+"N05BA56",
+"lorazepam, combinations"
+]
+],
+"lorcaserin": [
+[
+"A08AA11",
+"lorcaserin"
+]
+],
+"lorlatinib": [
+[
+"L01ED05",
+"lorlatinib"
+]
+],
+"lornoxicam": [
+[
+"M01AC05",
+"lornoxicam"
+]
+],
+"losartan": [
+[
+"C09CA01",
+"losartan"
+],
+[
+"C09DA01",
+"losartan and diuretics"
+],
+[
+"C09DB06",
+"losartan and amlodipine"
+]
+],
+"loteprednol": [
+[
+"S01BA14",
+"loteprednol"
+],
+[
+"S01CA12",
+"loteprednol and antiinfectives"
+]
+],
+"loteprednol etabonate": [],
+"lovastatin": [
+[
+"C10AA02",
+"lovastatin"
+],
+[
+"C10BA01",
+"lovastatin and nicotinic acid"
+]
+],
+"low dextrans": [],
+"low dextrans ( 50000 daltons)": [],
+"loxapine": [
+[
+"N05AH01",
+"loxapine"
+]
+],
+"lubiprostone": [
+[
+"A06AX03",
+"lubiprostone"
+]
+],
+"luliconazole": [
+[
+"D01AC18",
+"luliconazole"
+]
+],
+"lumefantrine": [],
+"lurasidone": [
+[
+"N05AE05",
+"lurasidone"
+]
+],
+"luvistin": [],
+"lycopene": [],
+"lymecycline": [
+[
+"J01AA04",
+"lymecycline"
+]
+],
+"lynestrenol": [
+[
+"G03AA03",
+"lynestrenol and ethinylestradiol"
+],
+[
+"G03AB02",
+"lynestrenol and ethinylestradiol"
+],
+[
+"G03AC02",
+"lynestrenol"
+],
+[
+"G03DC03",
+"lynestrenol"
+],
+[
+"G03FA07",
+"lynestrenol and estrogen"
+],
+[
+"G03FB02",
+"lynestrenol and estrogen"
+]
+],
+"lysine": [
+[
+"B05XB03",
+"lysine"
+]
+],
+"macitentan": [
+[
+"C02KX04",
+"macitentan"
+],
+[
+"C02KX54",
+"macitentan and tadalafil"
+]
+],
+"magaldrate": [
+[
+"A02AD02",
+"magaldrate"
+],
+[
+"A02AF01",
+"magaldrate and antiflatulents"
+]
+],
+"magnesium": [
+[
+"A02AA01",
+"magnesium carbonate"
+],
+[
+"A02AA02",
+"magnesium oxide"
+],
+[
+"A02AA03",
+"magnesium peroxide"
+],
+[
+"A02AA04",
+"magnesium hydroxide"
+],
+[
+"A02AA05",
+"magnesium silicate"
+],
+[
+"A06AD01",
+"magnesium carbonate"
+],
+[
+"A06AD02",
+"magnesium oxide"
+],
+[
+"A06AD03",
+"magnesium peroxide"
+],
+[
+"A06AD04",
+"magnesium sulfate"
+],
+[
+"A06AD19",
+"magnesium citrate"
+],
+[
+"A12CC01",
+"magnesium chloride"
+],
+[
+"A12CC02",
+"magnesium sulfate"
+],
+[
+"A12CC03",
+"magnesium gluconate"
+],
+[
+"A12CC04",
+"magnesium citrate"
+],
+[
+"A12CC05",
+"magnesium aspartate"
+],
+[
+"A12CC06",
+"magnesium lactate"
+],
+[
+"A12CC07",
+"magnesium levulinate"
+],
+[
+"A12CC08",
+"magnesium pidolate"
+],
+[
+"A12CC09",
+"magnesium orotate"
+],
+[
+"A12CC10",
+"magnesium oxide"
+],
+[
+"A12CC30",
+"magnesium (different salts in combination)"
+],
+[
+"B05CB03",
+"magnesium citrate"
+],
+[
+"B05XA05",
+"magnesium sulfate"
+],
+[
+"B05XA10",
+"magnesium phosphate"
+],
+[
+"B05XA11",
+"magnesium chloride"
+],
+[
+"C10AX07",
+"magnesium pyridoxal 5-phosphate glutamate"
+],
+[
+"D11AX05",
+"magnesium sulfate"
+],
+[
+"G04BX01",
+"magnesium hydroxide"
+],
+[
+"N02BA67",
+"magnesium salicylate, combinations excl. psycholeptics"
+],
+[
+"V04CC02",
+"magnesium sulfate"
+]
+],
+"magnesium bisglycinate": [],
+"magnesium carbonate": [
+[
+"A02AA01",
+"magnesium carbonate"
+],
+[
+"A06AD01",
+"magnesium carbonate"
+]
+],
+"magnesium citrate": [
+[
+"A06AD19",
+"magnesium citrate"
+],
+[
+"A12CC04",
+"magnesium citrate"
+],
+[
+"B05CB03",
+"magnesium citrate"
+]
+],
+"magnesium glycinate": [],
+"magnesium hydroxide": [
+[
+"A02AA04",
+"magnesium hydroxide"
+],
+[
+"G04BX01",
+"magnesium hydroxide"
+]
+],
+"magnesium oxide": [
+[
+"A02AA02",
+"magnesium oxide"
+],
+[
+"A06AD02",
+"magnesium oxide"
+],
+[
+"A12CC10",
+"magnesium oxide"
+]
+],
+"magnesium sulfate": [
+[
+"A06AD04",
+"magnesium sulfate"
+],
+[
+"A12CC02",
+"magnesium sulfate"
+],
+[
+"B05XA05",
+"magnesium sulfate"
+],
+[
+"D11AX05",
+"magnesium sulfate"
+],
+[
+"V04CC02",
+"magnesium sulfate"
+]
+],
+"magnesium sulphate": [],
+"magnesium trisilicate": [],
+"magnesium valproate": [],
+"mandelic acid": [
+[
+"B05CA06",
+"mandelic acid"
+],
+[
+"J01XX06",
+"mandelic acid"
+]
+],
+"mannitol": [
+[
+"A06AD16",
+"mannitol"
+],
+[
+"B05BC01",
+"mannitol"
+],
+[
+"B05CX04",
+"mannitol"
+],
+[
+"R05CB16",
+"mannitol"
+],
+[
+"V04CX04",
+"mannitol"
+]
+],
+"maraviroc": [
+[
+"J05AX09",
+"maraviroc"
+]
+],
+"measles vaccine": [],
+"measles vaccine (live)": [],
+"mebendazole": [
+[
+"P02CA01",
+"mebendazole"
+],
+[
+"P02CA51",
+"mebendazole, combinations"
+]
+],
+"mebeverine": [
+[
+"A03AA04",
+"mebeverine"
+]
+],
+"mecetronium": [],
+"meclizine": [],
+"mecobalamin": [
+[
+"B03BA05",
+"mecobalamin"
+]
+],
+"medroxyprogesterone": [
+[
+"G03AA08",
+"medroxyprogesterone and ethinylestradiol"
+],
+[
+"G03AA17",
+"medroxyprogesterone and estradiol"
+],
+[
+"G03AC06",
+"medroxyprogesterone"
+],
+[
+"G03DA02",
+"medroxyprogesterone"
+],
+[
+"G03FA12",
+"medroxyprogesterone and estrogen"
+],
+[
+"G03FB06",
+"medroxyprogesterone and estrogen"
+],
+[
+"L02AB02",
+"medroxyprogesterone"
+]
+],
+"medroxyprogesterone acetate": [],
+"mefenamic acid": [
+[
+"M01AG01",
+"mefenamic acid"
+]
+],
+"mefloquine": [
+[
+"P01BC02",
+"mefloquine"
+]
+],
+"megestrol": [
+[
+"G03AA04",
+"megestrol and ethinylestradiol"
+],
+[
+"G03AB01",
+"megestrol and ethinylestradiol"
+],
+[
+"G03AC05",
+"megestrol"
+],
+[
+"G03DB02",
+"megestrol"
+],
+[
+"G03FA08",
+"megestrol and estrogen"
+],
+[
+"G03FB04",
+"megestrol and estrogen"
+],
+[
+"L02AB01",
+"megestrol"
+]
+],
+"meglumine diatrizoate": [],
+"melatonin": [
+[
+"N05CH01",
+"melatonin"
+]
+],
+"melitracen": [
+[
+"N06AA14",
+"melitracen"
+],
+[
+"N06CA02",
+"melitracen and psycholeptics"
+]
+],
+"meloxicam": [
+[
+"M01AC06",
+"meloxicam"
+],
+[
+"M01AC56",
+"meloxicam, combinations"
+]
+],
+"melphalan": [
+[
+"L01AA03",
+"melphalan"
+],
+[
+"L01AA10",
+"melphalan flufenamide"
+]
+],
+"memantine": [
+[
+"N06DX01",
+"memantine"
+]
+],
+"menadione": [
+[
+"B02BA02",
+"menadione"
+]
+],
+"menadione sodium bisulfite": [],
+"meningococcal (group a & c) polysaccharide vaccine": [],
+"meningococcal polysaccharide vaccine": [],
+"meningococcal vaccine": [],
+"meningococcal vaccine (group a, c, y & w-135)": [],
+"menotrophin": [],
+"menthol": [],
+"mepacrine": [
+[
+"P01AX05",
+"mepacrine"
+]
+],
+"mephenesin": [
+[
+"M03BX06",
+"mephenesin"
+]
+],
+"mephentermine": [
+[
+"C01CA11",
+"mephentermine"
+]
+],
+"mepolizumab": [
+[
+"R03DX09",
+"mepolizumab"
+]
+],
+"mercaptopurine": [
+[
+"L01BB02",
+"mercaptopurine"
+]
+],
+"meropenem": [
+[
+"J01DH02",
+"meropenem"
+],
+[
+"J01DH52",
+"meropenem and vaborbactam"
+]
+],
+"mesalazine": [
+[
+"A07EC02",
+"mesalazine"
+]
+],
+"mesna": [
+[
+"R05CB05",
+"mesna"
+],
+[
+"V03AF01",
+"mesna"
+]
+],
+"messenger ribonucleic acid": [],
+"messenger ribonucleic acid (mrna) (nucleoside modified)": [],
+"mesterolone": [
+[
+"G03BB01",
+"mesterolone"
+]
+],
+"metadoxine": [
+[
+"A05BA09",
+"metadoxine"
+]
+],
+"metamizole": [
+[
+"N02BB02",
+"metamizole sodium"
+],
+[
+"N02BB52",
+"metamizole sodium, combinations excl. psycholeptics"
+],
+[
+"N02BB72",
+"metamizole sodium, combinations with psycholeptics"
+]
+],
+"metaxalone": [],
+"metformin": [
+[
+"A10BA02",
+"metformin"
+],
+[
+"A10BD02",
+"metformin and sulfonylureas"
+],
+[
+"A10BD03",
+"metformin and rosiglitazone"
+],
+[
+"A10BD05",
+"metformin and pioglitazone"
+],
+[
+"A10BD07",
+"metformin and sitagliptin"
+],
+[
+"A10BD08",
+"metformin and vildagliptin"
+],
+[
+"A10BD10",
+"metformin and saxagliptin"
+],
+[
+"A10BD11",
+"metformin and linagliptin"
+],
+[
+"A10BD13",
+"metformin and alogliptin"
+],
+[
+"A10BD14",
+"metformin and repaglinide"
+],
+[
+"A10BD15",
+"metformin and dapagliflozin"
+],
+[
+"A10BD16",
+"metformin and canagliflozin"
+],
+[
+"A10BD17",
+"metformin and acarbose"
+],
+[
+"A10BD18",
+"metformin and gemigliptin"
+],
+[
+"A10BD20",
+"metformin and empagliflozin"
+],
+[
+"A10BD22",
+"metformin and evogliptin"
+],
+[
+"A10BD23",
+"metformin and ertugliflozin"
+],
+[
+"A10BD25",
+"metformin, saxagliptin and dapagliflozin"
+],
+[
+"A10BD26",
+"metformin and lobeglitazone"
+],
+[
+"A10BD27",
+"metformin, linagliptin and empagliflozin"
+],
+[
+"A10BD28",
+"metformin and teneligliptin"
+],
+[
+"A10BD31",
+"metformin, sitagliptin and dapagliflozin"
+],
+[
+"A10BD34",
+"metformin and enavogliflozin"
+]
+],
+"metformin hydrochloride": [],
+"methdilazine": [
+[
+"R06AD04",
+"methdilazine"
+]
+],
+"methimazole": [],
+"methionine": [
+[
+"V03AB26",
+"methionine"
+],
+[
+"V09IX13",
+"methionine (11c)"
+]
+],
+"methocarbamol": [
+[
+"M03BA03",
+"methocarbamol"
+],
+[
+"M03BA53",
+"methocarbamol, combinations excl. psycholeptics"
+],
+[
+"M03BA73",
+"methocarbamol, combinations with psycholeptics"
+]
+],
+"methotrexate": [
+[
+"L01BA01",
+"methotrexate"
+],
+[
+"L04AX03",
+"methotrexate"
+]
+],
+"methoxsalen": [
+[
+"D05AD02",
+"methoxsalen"
+],
+[
+"D05BA02",
+"methoxsalen"
+]
+],
+"methoxy polyethylene glycol-epoetin beta": [
+[
+"B03XA03",
+"methoxy polyethylene glycol-epoetin beta"
+]
+],
+"methyl salicylate": [],
+"methyl sulfonyl methane": [],
+"methylcellulose": [
+[
+"A06AC06",
+"methylcellulose"
+]
+],
+"methylcobalamin": [],
+"methylcobalamin/mecobalamin": [],
+"methyldopa": [
+[
+"C02AB01",
+"methyldopa (levorotatory)"
+],
+[
+"C02AB02",
+"methyldopa (racemic)"
+],
+[
+"C02LB01",
+"methyldopa (levorotatory) and diuretics"
+]
+],
+"methylene blue": [],
+"methylene blue cation": [],
+"methylergometrine": [
+[
+"G02AB01",
+"methylergometrine"
+],
+[
+"G02AC01",
+"methylergometrine and oxytocin"
+]
+],
+"methylphenidate": [
+[
+"N06BA04",
+"methylphenidate"
+]
+],
+"methylpolysiloxane": [],
+"methylprednisolone": [
+[
+"D07AA01",
+"methylprednisolone"
+],
+[
+"D07AC14",
+"methylprednisolone aceponate"
+],
+[
+"D07CA02",
+"methylprednisolone and antibiotics"
+],
+[
+"D10AA02",
+"methylprednisolone"
+],
+[
+"H02AB04",
+"methylprednisolone"
+],
+[
+"H02BX01",
+"methylprednisolone, combinations"
+],
+[
+"S01CA08",
+"methylprednisolone and antiinfectives"
+],
+[
+"S03CA07",
+"methylprednisolone and antiinfectives"
+]
+],
+"metoclopramide": [
+[
+"A03FA01",
+"metoclopramide"
+]
+],
+"metolazone": [
+[
+"C03BA08",
+"metolazone"
+],
+[
+"C03EA12",
+"metolazone and potassium-sparing agents"
+]
+],
+"metoprolol": [
+[
+"C07AB02",
+"metoprolol"
+],
+[
+"C07BB02",
+"metoprolol and thiazides"
+],
+[
+"C07BB52",
+"metoprolol and thiazides, combinations"
+],
+[
+"C07CB02",
+"metoprolol and other diuretics"
+],
+[
+"C07FB02",
+"metoprolol and felodipine"
+],
+[
+"C07FB13",
+"metoprolol and amlodipine"
+],
+[
+"C07FX03",
+"metoprolol and acetylsalicylic acid"
+],
+[
+"C07FX05",
+"metoprolol and ivabradine"
+]
+],
+"metoprolol succinate": [],
+"metoprolol tartrate": [],
+"metronidazole": [
+[
+"A01AB17",
+"metronidazole"
+],
+[
+"D06BX01",
+"metronidazole"
+],
+[
+"G01AF01",
+"metronidazole"
+],
+[
+"J01XD01",
+"metronidazole"
+],
+[
+"P01AB01",
+"metronidazole"
+],
+[
+"P01AB51",
+"metronidazole and furazolidone"
+],
+[
+"P01AB52",
+"metronidazole and diloxanide"
+]
+],
+"mexiletine": [
+[
+"C01BB02",
+"mexiletine"
+]
+],
+"mianserin": [
+[
+"N06AX03",
+"mianserin"
+]
+],
+"micafungin": [
+[
+"J02AX05",
+"micafungin"
+]
+],
+"miconazole": [
+[
+"A01AB09",
+"miconazole"
+],
+[
+"A07AC01",
+"miconazole"
+],
+[
+"D01AC02",
+"miconazole"
+],
+[
+"D01AC52",
+"miconazole, combinations"
+],
+[
+"G01AF04",
+"miconazole"
+],
+[
+"J02AB01",
+"miconazole"
+],
+[
+"S02AA13",
+"miconazole"
+]
+],
+"micronized": [],
+"midazolam": [
+[
+"N05CD08",
+"midazolam"
+]
+],
+"midodrine": [
+[
+"C01CA17",
+"midodrine"
+]
+],
+"mifepristone": [
+[
+"G03XB01",
+"mifepristone"
+],
+[
+"G03XB51",
+"mifepristone, combinations"
+]
+],
+"miglitol": [
+[
+"A10BF02",
+"miglitol"
+]
+],
+"milk of magnesia": [],
+"milnacipran": [
+[
+"N06AX17",
+"milnacipran"
+]
+],
+"milrinone": [
+[
+"C01CE02",
+"milrinone"
+]
+],
+"miltefosine": [
+[
+"P01CX04",
+"miltefosine"
+]
+],
+"minocycline": [
+[
+"A01AB23",
+"minocycline"
+],
+[
+"D10AF07",
+"minocycline"
+],
+[
+"J01AA08",
+"minocycline"
+]
+],
+"minodronic acid": [],
+"minoxidil": [
+[
+"C02DC01",
+"minoxidil"
+],
+[
+"D11AX01",
+"minoxidil"
+]
+],
+"mirabegron": [
+[
+"G04BD12",
+"mirabegron"
+]
+],
+"mirtazapine": [
+[
+"N06AX11",
+"mirtazapine"
+]
+],
+"misoprostol": [
+[
+"A02BB01",
+"misoprostol"
+],
+[
+"G02AD06",
+"misoprostol"
+]
+],
+"mitomycin": [
+[
+"L01DC03",
+"mitomycin"
+]
+],
+"mitoxantrone": [
+[
+"L01DB07",
+"mitoxantrone"
+]
+],
+"mizolastine": [
+[
+"R06AX25",
+"mizolastine"
+]
+],
+"moclobemide": [
+[
+"N06AG02",
+"moclobemide"
+]
+],
+"modafinil": [
+[
+"N06BA07",
+"modafinil"
+]
+],
+"molgramostim": [
+[
+"L03AA03",
+"molgramostim"
+]
+],
+"molnupiravir": [
+[
+"J05AB18",
+"molnupiravir"
+]
+],
+"mometasone": [
+[
+"D07AC13",
+"mometasone"
+],
+[
+"D07XC03",
+"mometasone"
+],
+[
+"R01AD09",
+"mometasone"
+],
+[
+"R01AD59",
+"mometasone, combinations"
+],
+[
+"R03BA07",
+"mometasone"
+]
+],
+"mono ammonium glycyrrhizinate": [],
+"monobasic": [],
+"monobasic sodium phosphate": [],
+"monobenzone": [
+[
+"D11AX13",
+"monobenzone"
+]
+],
+"monosodium phosphate": [],
+"montelukast": [
+[
+"R03DC03",
+"montelukast"
+],
+[
+"R03DC53",
+"montelukast, combinations"
+]
+],
+"morphine": [
+[
+"A07DA52",
+"morphine, combinations"
+],
+[
+"N02AA01",
+"morphine"
+],
+[
+"N02AA51",
+"morphine, combinations"
+],
+[
+"N02AG01",
+"morphine and antispasmodics"
+]
+],
+"mosapride": [
+[
+"A03FA09",
+"mosapride"
+]
+],
+"moxifloxacin": [
+[
+"J01MA14",
+"moxifloxacin"
+],
+[
+"S01AE07",
+"moxifloxacin"
+]
+],
+"moxonidine": [
+[
+"C02AC05",
+"moxonidine"
+],
+[
+"C02LC05",
+"moxonidine and diuretics"
+]
+],
+"mrna": [],
+"mucopolysaccharide polysulfate": [],
+"mumps virus vaccine": [],
+"mupirocin": [
+[
+"D06AX09",
+"mupirocin"
+],
+[
+"R01AX06",
+"mupirocin"
+]
+],
+"mycophenolate": [],
+"mycophenolate mofetil": [],
+"mycophenolate sodium": [],
+"mycophenolic acid": [
+[
+"L04AA06",
+"mycophenolic acid"
+]
+],
+"myo-inositol": [],
+"n-acetyl-l-carnosine": [],
+"n-acetylcarnosine": [],
+"n-butyl-2-cyanoacrylate": [],
+"n-vinyl-2-pyrrolidone": [],
+"nabumetone": [
+[
+"M01AX01",
+"nabumetone"
+]
+],
+"nadifloxacin": [
+[
+"D10AF05",
+"nadifloxacin"
+]
+],
+"nadroparin": [
+[
+"B01AB06",
+"nadroparin"
+]
+],
+"naftopidil": [],
+"naja naja": [],
+"nalbuphine": [
+[
+"N02AF02",
+"nalbuphine"
+]
+],
+"nalidixic acid": [
+[
+"J01MB02",
+"nalidixic acid"
+]
+],
+"naloxone": [
+[
+"A06AH04",
+"naloxone"
+],
+[
+"V03AB15",
+"naloxone"
+]
+],
+"naltrexone": [
+[
+"N07BB04",
+"naltrexone"
+]
+],
+"nandrolone": [
+[
+"A14AB01",
+"nandrolone"
+],
+[
+"S01XA11",
+"nandrolone"
+]
+],
+"nandrolone decanoate": [],
+"naphazoline": [
+[
+"R01AA08",
+"naphazoline"
+],
+[
+"R01AB02",
+"naphazoline"
+],
+[
+"S01GA01",
+"naphazoline"
+],
+[
+"S01GA51",
+"naphazoline, combinations"
+]
+],
+"naproxen": [
+[
+"G02CC02",
+"naproxen"
+],
+[
+"M01AE02",
+"naproxen"
+],
+[
+"M01AE52",
+"naproxen and esomeprazole"
+],
+[
+"M01AE56",
+"naproxen and misoprostol"
+],
+[
+"M01AE57",
+"naproxen and diphenhydramine"
+],
+[
+"M02AA12",
+"naproxen"
+]
+],
+"naratriptan": [
+[
+"N02CC02",
+"naratriptan"
+]
+],
+"nartograstim": [],
+"natalizumab": [
+[
+"L04AG03",
+"natalizumab"
+]
+],
+"natamycin": [
+[
+"A01AB10",
+"natamycin"
+],
+[
+"A07AA03",
+"natamycin"
+],
+[
+"D01AA02",
+"natamycin"
+],
+[
+"G01AA02",
+"natamycin"
+],
+[
+"S01AA10",
+"natamycin"
+]
+],
+"nateglinide": [
+[
+"A10BX03",
+"nateglinide"
+]
+],
+"nattokinase": [],
+"natural micronized": [],
+"nebivolol": [
+[
+"C07AB12",
+"nebivolol"
+],
+[
+"C07BB12",
+"nebivolol and thiazides"
+],
+[
+"C07FB12",
+"nebivolol and amlodipine"
+]
+],
+"nefopam": [
+[
+"N02BG06",
+"nefopam"
+]
+],
+"neisseria meningitidis group a": [],
+"neisseria meningitidis group c": [],
+"nelfinavir": [
+[
+"J05AE04",
+"nelfinavir"
+]
+],
+"neomycin": [
+[
+"A01AB08",
+"neomycin"
+],
+[
+"A07AA01",
+"neomycin"
+],
+[
+"A07AA51",
+"neomycin, combinations"
+],
+[
+"B05CA09",
+"neomycin"
+],
+[
+"D06AX04",
+"neomycin"
+],
+[
+"J01GB05",
+"neomycin"
+],
+[
+"R02AB01",
+"neomycin"
+],
+[
+"S01AA03",
+"neomycin"
+],
+[
+"S02AA07",
+"neomycin"
+],
+[
+"S03AA01",
+"neomycin"
+]
+],
+"neostigmine": [
+[
+"N07AA01",
+"neostigmine"
+],
+[
+"N07AA51",
+"neostigmine, combinations"
+],
+[
+"S01EB06",
+"neostigmine"
+]
+],
+"nepafenac": [
+[
+"S01BC10",
+"nepafenac"
+]
+],
+"netarsudil": [
+[
+"S01EX05",
+"netarsudil"
+]
+],
+"netilmicin": [
+[
+"J01GB07",
+"netilmicin"
+],
+[
+"S01AA23",
+"netilmicin"
+]
+],
+"netupitant": [],
+"nevirapine": [
+[
+"J05AG01",
+"nevirapine"
+]
+],
+"niacinamide": [],
+"nicergoline": [
+[
+"C04AE02",
+"nicergoline"
+]
+],
+"niclosamide": [
+[
+"P02DA01",
+"niclosamide"
+]
+],
+"nicorandil": [
+[
+"C01DX16",
+"nicorandil"
+]
+],
+"nicotinamide": [
+[
+"A11HA01",
+"nicotinamide"
+]
+],
+"nicotine": [
+[
+"N07BA01",
+"nicotine"
+]
+],
+"nicotinic acid": [
+[
+"C04AC01",
+"nicotinic acid"
+],
+[
+"C10AD02",
+"nicotinic acid"
+],
+[
+"C10AD52",
+"nicotinic acid, combinations"
+]
+],
+"nifedipine": [
+[
+"C08CA05",
+"nifedipine"
+],
+[
+"C08CA55",
+"nifedipine, combinations"
+],
+[
+"C08GA01",
+"nifedipine and diuretics"
+]
+],
+"nilotinib": [
+[
+"L01EA03",
+"nilotinib"
+]
+],
+"nimesulide": [
+[
+"M01AX17",
+"nimesulide"
+],
+[
+"M02AA26",
+"nimesulide"
+]
+],
+"nimodipine": [
+[
+"C08CA06",
+"nimodipine"
+]
+],
+"nimorazole": [
+[
+"P01AB06",
+"nimorazole"
+]
+],
+"nimotuzumab": [],
+"nintedanib": [
+[
+"L01EX09",
+"nintedanib"
+]
+],
+"nirmatrelvir": [
+[
+"J05AE30",
+"nirmatrelvir and ritonavir"
+]
+],
+"nitazoxanide": [
+[
+"P01AX11",
+"nitazoxanide"
+]
+],
+"nitrazepam": [
+[
+"N05CD02",
+"nitrazepam"
+]
+],
+"nitrendipine": [
+[
+"C08CA08",
+"nitrendipine"
+]
+],
+"nitric": [
+[
+"R07AX01",
+"nitric oxide"
+]
+],
+"nitric oxide": [
+[
+"R07AX01",
+"nitric oxide"
+]
+],
+"nitrofurantoin": [
+[
+"J01XE01",
+"nitrofurantoin"
+],
+[
+"J01XE51",
+"nitrofurantoin, combinations"
+]
+],
+"nitrofurazone": [],
+"nitroglycerin": [],
+"nitroprusside": [
+[
+"C02DD01",
+"nitroprusside"
+]
+],
+"nivolumab": [
+[
+"L01FF01",
+"nivolumab"
+],
+[
+"L01FY02",
+"nivolumab and relatlimab"
+]
+],
+"nizatidine": [
+[
+"A02BA04",
+"nizatidine"
+]
+],
+"norepinephrine": [
+[
+"C01CA03",
+"norepinephrine"
+]
+],
+"norethisterone": [
+[
+"G03AA05",
+"norethisterone and ethinylestradiol"
+],
+[
+"G03AB04",
+"norethisterone and ethinylestradiol"
+],
+[
+"G03AC01",
+"norethisterone"
+],
+[
+"G03DC02",
+"norethisterone"
+],
+[
+"G03FA01",
+"norethisterone and estrogen"
+],
+[
+"G03FB05",
+"norethisterone and estrogen"
+]
+],
+"norethisterone enanthate": [],
+"norfloxacin": [
+[
+"J01MA06",
+"norfloxacin"
+],
+[
+"J01RA13",
+"norfloxacin and tinidazole"
+],
+[
+"J01RA14",
+"norfloxacin and metronidazole"
+],
+[
+"S01AE02",
+"norfloxacin"
+]
+],
+"norgestrel": [
+[
+"G03AA06",
+"norgestrel and ethinylestradiol"
+],
+[
+"G03FA10",
+"norgestrel and estrogen"
+],
+[
+"G03FB01",
+"norgestrel and estrogen"
+]
+],
+"nortriptyline": [
+[
+"N06AA10",
+"nortriptyline"
+]
+],
+"noscapine": [
+[
+"R05DA07",
+"noscapine"
+]
+],
+"nph": [],
+"nucleoside modified": [],
+"nystatin": [
+[
+"A07AA02",
+"nystatin"
+],
+[
+"D01AA01",
+"nystatin"
+],
+[
+"G01AA01",
+"nystatin"
+],
+[
+"G01AA51",
+"nystatin, combinations"
+]
+],
+"obeticholic acid": [
+[
+"A05AA04",
+"obeticholic acid"
+]
+],
+"octenidine": [
+[
+"A01AB24",
+"octenidine"
+],
+[
+"D08AJ57",
+"octenidine, combinations"
+],
+[
+"G01AX66",
+"octenidine, combinations"
+],
+[
+"R02AA21",
+"octenidine"
+]
+],
+"octinoxate": [
+[
+"D02BA02",
+"octinoxate"
+]
+],
+"octreotide": [
+[
+"H01CB02",
+"octreotide"
+]
+],
+"octreotide acetate": [],
+"ofatumumab": [
+[
+"L01FA02",
+"ofatumumab"
+],
+[
+"L04AG12",
+"ofatumumab"
+]
+],
+"ofloxacin": [
+[
+"J01MA01",
+"ofloxacin"
+],
+[
+"J01RA09",
+"ofloxacin and ornidazole"
+],
+[
+"J01RA17",
+"ofloxacin and nitazoxanide"
+],
+[
+"J01RA18",
+"ofloxacin and tinidazole"
+],
+[
+"S01AE01",
+"ofloxacin"
+],
+[
+"S02AA16",
+"ofloxacin"
+]
+],
+"olanzapine": [
+[
+"N05AH03",
+"olanzapine"
+],
+[
+"N05AH53",
+"olanzapine and samidorphan"
+]
+],
+"olaparib": [
+[
+"L01XK01",
+"olaparib"
+]
+],
+"olive oil": [],
+"olmesartan": [
+[
+"C09CA08",
+"olmesartan medoxomil"
+],
+[
+"C09DA08",
+"olmesartan medoxomil and diuretics"
+],
+[
+"C09DB02",
+"olmesartan medoxomil and amlodipine"
+],
+[
+"C09DX03",
+"olmesartan medoxomil, amlodipine and hydrochlorothiazide"
+]
+],
+"olmesartan medoxomil": [
+[
+"C09CA08",
+"olmesartan medoxomil"
+],
+[
+"C09DA08",
+"olmesartan medoxomil and diuretics"
+],
+[
+"C09DB02",
+"olmesartan medoxomil and amlodipine"
+],
+[
+"C09DX03",
+"olmesartan medoxomil, amlodipine and hydrochlorothiazide"
+]
+],
+"olopatadine": [
+[
+"R01AC08",
+"olopatadine"
+],
+[
+"S01GX09",
+"olopatadine"
+]
+],
+"omalizumab": [
+[
+"R03DX05",
+"omalizumab"
+]
+],
+"omega-3 fatty acid": [],
+"omeprazole": [
+[
+"A02BC01",
+"omeprazole"
+],
+[
+"A02BC51",
+"omeprazole, combinations"
+],
+[
+"A02BD01",
+"omeprazole, amoxicillin and metronidazole"
+],
+[
+"A02BD05",
+"omeprazole, amoxicillin and clarithromycin"
+],
+[
+"A02BD16",
+"omeprazole, amoxicillin and rifabutin"
+]
+],
+"onabotulinumtoxina": [],
+"ondansetron": [
+[
+"A04AA01",
+"ondansetron"
+]
+],
+"opipramol": [
+[
+"N06AA05",
+"opipramol"
+]
+],
+"oral corticosteroids, plain": [],
+"orciprenaline": [
+[
+"R03AB03",
+"orciprenaline"
+],
+[
+"R03CB03",
+"orciprenaline"
+],
+[
+"R03CB53",
+"orciprenaline, combinations"
+]
+],
+"orlistat": [
+[
+"A08AB01",
+"orlistat"
+]
+],
+"ormeloxifene": [
+[
+"G03XC04",
+"ormeloxifene"
+]
+],
+"ornidazole": [
+[
+"G01AF06",
+"ornidazole"
+],
+[
+"J01XD03",
+"ornidazole"
+],
+[
+"P01AB03",
+"ornidazole"
+]
+],
+"ornithine": [
+[
+"A05BA06",
+"ornithine oxoglurate"
+]
+],
+"ornithine aspartate": [],
+"oseltamivir": [
+[
+"J05AH02",
+"oseltamivir"
+]
+],
+"oseltamivir phosphate": [],
+"osimertinib": [
+[
+"L01EB04",
+"osimertinib"
+]
+],
+"oteracil": [],
+"otilonium": [
+[
+"A03AB06",
+"otilonium bromide"
+],
+[
+"A03CA04",
+"otilonium bromide and psycholeptics"
+]
+],
+"otilonium bromide": [
+[
+"A03AB06",
+"otilonium bromide"
+],
+[
+"A03CA04",
+"otilonium bromide and psycholeptics"
+]
+],
+"oxaceprol": [
+[
+"D11AX09",
+"oxaceprol"
+],
+[
+"M01AX24",
+"oxaceprol"
+]
+],
+"oxaliplatin": [
+[
+"L01XA03",
+"oxaliplatin"
+]
+],
+"oxaprozin": [
+[
+"M01AE12",
+"oxaprozin"
+]
+],
+"oxazepam": [
+[
+"N05BA04",
+"oxazepam"
+]
+],
+"oxcarbazepine": [
+[
+"N03AF02",
+"oxcarbazepine"
+]
+],
+"oxetacaine": [
+[
+"C05AD06",
+"oxetacaine"
+]
+],
+"oxiconazole": [
+[
+"D01AC11",
+"oxiconazole"
+],
+[
+"G01AF17",
+"oxiconazole"
+]
+],
+"oxybutynin": [
+[
+"G04BD04",
+"oxybutynin"
+]
+],
+"oxychloro complex": [],
+"oxyfedrin": [
+[
+"C01DX03",
+"oxyfedrine"
+],
+[
+"C01DX53",
+"oxyfedrine, combinations"
+]
+],
+"oxymetazoline": [
+[
+"D11AX27",
+"oxymetazoline"
+],
+[
+"R01AA05",
+"oxymetazoline"
+],
+[
+"R01AB07",
+"oxymetazoline"
+],
+[
+"S01GA04",
+"oxymetazoline"
+]
+],
+"oxyphenbutazone": [
+[
+"M01AA03",
+"oxyphenbutazone"
+],
+[
+"M02AA04",
+"oxyphenbutazone"
+],
+[
+"S01BC02",
+"oxyphenbutazone"
+]
+],
+"oxyphenonium": [
+[
+"A03AB03",
+"oxyphenonium"
+],
+[
+"A03AB53",
+"oxyphenonium, combinations"
+]
+],
+"oxytetracycline": [
+[
+"A01AB25",
+"oxytetracycline"
+],
+[
+"D06AA03",
+"oxytetracycline"
+],
+[
+"G01AA07",
+"oxytetracycline"
+],
+[
+"J01AA06",
+"oxytetracycline"
+],
+[
+"J01AA56",
+"oxytetracycline, combinations"
+],
+[
+"S01AA04",
+"oxytetracycline"
+]
+],
+"oxytocics and prostaglandin e1 e2 and products for cervical dilatation": [],
+"oxytocin": [
+[
+"H01BB02",
+"oxytocin"
+]
+],
+"ozagrel": [],
+"ozenoxacin": [
+[
+"D06AX14",
+"ozenoxacin"
+]
+],
+"paclitaxel": [
+[
+"L01CD01",
+"paclitaxel"
+],
+[
+"L01CD03",
+"paclitaxel poliglumex"
+],
+[
+"L01CD51",
+"paclitaxel and encequidar"
+]
+],
+"palbociclib": [
+[
+"L01EF01",
+"palbociclib"
+]
+],
+"paliperidone": [
+[
+"N05AX13",
+"paliperidone"
+]
+],
+"palonosetron": [
+[
+"A04AA05",
+"palonosetron"
+],
+[
+"A04AA55",
+"palonosetron, combinations"
+]
+],
+"pamabrom": [],
+"pamidronate": [],
+"pamidronic acid": [
+[
+"M05BA03",
+"pamidronic acid"
+]
+],
+"pancreatin": [],
+"pancuronium": [
+[
+"M03AC01",
+"pancuronium"
+]
+],
+"panitumumab": [
+[
+"L01FE02",
+"panitumumab"
+]
+],
+"pantoprazole": [
+[
+"A02BC02",
+"pantoprazole"
+],
+[
+"A02BD04",
+"pantoprazole, amoxicillin and clarithromycin"
+],
+[
+"A02BD11",
+"pantoprazole, amoxicillin, clarithromycin and metronidazole"
+]
+],
+"papain": [],
+"papaverine": [
+[
+"A03AD01",
+"papaverine"
+],
+[
+"G04BE02",
+"papaverine"
+],
+[
+"G04BE52",
+"papaverine, combinations"
+]
+],
+"paracetamol": [
+[
+"N02BE01",
+"paracetamol"
+],
+[
+"N02BE51",
+"paracetamol, combinations excl. psycholeptics"
+],
+[
+"N02BE71",
+"paracetamol, combinations with psycholeptics"
+]
+],
+"paracetamol/acetaminophen": [],
+"paradichlorobenzene": [],
+"parecoxib": [
+[
+"M01AH04",
+"parecoxib"
+]
+],
+"parnaparin": [
+[
+"B01AB07",
+"parnaparin"
+]
+],
+"paroxetine": [
+[
+"N06AB05",
+"paroxetine"
+]
+],
+"pazopanib": [
+[
+"L01EX03",
+"pazopanib"
+]
+],
+"pazufloxazin": [],
+"pefloxacin": [
+[
+"J01MA03",
+"pefloxacin"
+]
+],
+"pegaptanib": [
+[
+"S01LA03",
+"pegaptanib"
+]
+],
+"pegaspargase": [
+[
+"L01XX24",
+"pegaspargase"
+]
+],
+"pegfilgrastim": [
+[
+"L03AA13",
+"pegfilgrastim"
+]
+],
+"pegylated interferon alpha 2a": [],
+"pegylated interferon alpha 2b": [],
+"pegylated recombinant human erythropoietin": [],
+"pembrolizumab": [
+[
+"L01FF02",
+"pembrolizumab"
+]
+],
+"pemetrexed": [
+[
+"L01BA04",
+"pemetrexed"
+]
+],
+"penfluridol": [
+[
+"N05AG03",
+"penfluridol"
+]
+],
+"penicillamine": [
+[
+"M01CC01",
+"penicillamine"
+]
+],
+"penicillin": [
+[
+"J01RA01",
+"penicillins, combinations with other antibacterials"
+]
+],
+"penicillin g": [],
+"penicillin g benzathine anhydrous": [],
+"penicillin g procaine": [],
+"penicillin v": [],
+"penicillins": [
+[
+"J01RA01",
+"penicillins, combinations with other antibacterials"
+]
+],
+"pentamethylmethoxydisiloxane": [],
+"pentazocine": [
+[
+"N02AD01",
+"pentazocine"
+],
+[
+"N02AD51",
+"pentazocine and naloxone"
+]
+],
+"pentosan polysulfate": [
+[
+"C05BA04",
+"pentosan polysulfate sodium"
+],
+[
+"G04BX15",
+"pentosan polysulfate sodium"
+]
+],
+"pentosan polysulfate sodium": [
+[
+"C05BA04",
+"pentosan polysulfate sodium"
+],
+[
+"G04BX15",
+"pentosan polysulfate sodium"
+]
+],
+"pentoxifylline": [
+[
+"C04AD03",
+"pentoxifylline"
+]
+],
+"peppermint powder": [],
+"pepsin": [
+[
+"A09AA03",
+"pepsin"
+],
+[
+"A09AC01",
+"pepsin and acid preparations"
+]
+],
+"peptone": [],
+"perampanel": [
+[
+"N03AX22",
+"perampanel"
+]
+],
+"perindopril": [
+[
+"C09AA04",
+"perindopril"
+],
+[
+"C09BA04",
+"perindopril and diuretics"
+],
+[
+"C09BB04",
+"perindopril and amlodipine"
+],
+[
+"C09BX01",
+"perindopril, amlodipine and indapamide"
+],
+[
+"C09BX02",
+"perindopril and bisoprolol"
+],
+[
+"C09BX04",
+"perindopril, bisoprolol and amlodipine"
+],
+[
+"C09BX06",
+"perindopril, bisoprolol, amlodipine and indapamide"
+]
+],
+"perindopril erbumine": [],
+"permethrin": [
+[
+"P03AC04",
+"permethrin"
+],
+[
+"P03AC54",
+"permethrin, combinations"
+]
+],
+"pertuzumab": [
+[
+"L01FD02",
+"pertuzumab"
+],
+[
+"L01FY01",
+"pertuzumab and trastuzumab"
+]
+],
+"pethidine": [
+[
+"N02AB02",
+"pethidine"
+],
+[
+"N02AB52",
+"pethidine, combinations excl. psycholeptics"
+],
+[
+"N02AB72",
+"pethidine, combinations with psycholeptics"
+],
+[
+"N02AG03",
+"pethidine and antispasmodics"
+]
+],
+"phenazone": [
+[
+"N02BB01",
+"phenazone"
+],
+[
+"N02BB51",
+"phenazone, combinations excl. psycholeptics"
+],
+[
+"N02BB71",
+"phenazone, combinations with psycholeptics"
+],
+[
+"S02DA03",
+"phenazone"
+]
+],
+"phenazopyridine": [
+[
+"G04BX06",
+"phenazopyridine"
+]
+],
+"phenformin": [
+[
+"A10BA01",
+"phenformin"
+],
+[
+"A10BD01",
+"phenformin and sulfonylureas"
+]
+],
+"phenindione": [
+[
+"B01AA02",
+"phenindione"
+]
+],
+"pheniramine": [
+[
+"D04AA16",
+"pheniramine"
+],
+[
+"R06AB05",
+"pheniramine"
+]
+],
+"phenobarbital": [
+[
+"N03AA02",
+"phenobarbital"
+]
+],
+"phenobarbitone": [],
+"phenolphthalein": [
+[
+"A06AB04",
+"phenolphthalein"
+]
+],
+"phenoxybenzamine": [
+[
+"C04AX02",
+"phenoxybenzamine"
+]
+],
+"phenoxyethanol": [],
+"phenyl mercuric": [],
+"phenyl mercuric nitrate": [],
+"phenylalanine": [],
+"phenylephrine": [
+[
+"C01CA06",
+"phenylephrine"
+],
+[
+"C05AX06",
+"phenylephrine"
+],
+[
+"R01AA04",
+"phenylephrine"
+],
+[
+"R01AB01",
+"phenylephrine"
+],
+[
+"R01BA03",
+"phenylephrine"
+],
+[
+"R01BA53",
+"phenylephrine, combinations"
+],
+[
+"S01FB01",
+"phenylephrine"
+],
+[
+"S01FB51",
+"phenylephrine and ketorolac"
+],
+[
+"S01GA05",
+"phenylephrine"
+],
+[
+"S01GA55",
+"phenylephrine, combinations"
+]
+],
+"phenylpropanolamine": [
+[
+"R01BA01",
+"phenylpropanolamine"
+],
+[
+"R01BA51",
+"phenylpropanolamine, combinations"
+]
+],
+"phenyramidol": [],
+"phenyramidol (fenyramidol)": [],
+"phenytoin": [
+[
+"N03AB02",
+"phenytoin"
+],
+[
+"N03AB52",
+"phenytoin, combinations"
+]
+],
+"pholcodine": [
+[
+"R05DA08",
+"pholcodine"
+]
+],
+"phylloquinone": [],
+"phytomenadione": [
+[
+"B02BA01",
+"phytomenadione"
+]
+],
+"phytonadione": [],
+"picolinic acid": [],
+"pidotimod": [
+[
+"L03AX05",
+"pidotimod"
+]
+],
+"pilocarpine": [
+[
+"N07AX01",
+"pilocarpine"
+],
+[
+"S01EB01",
+"pilocarpine"
+],
+[
+"S01EB51",
+"pilocarpine, combinations"
+]
+],
+"pimecrolimus": [
+[
+"D11AH02",
+"pimecrolimus"
+]
+],
+"pimozide": [
+[
+"N05AG02",
+"pimozide"
+]
+],
+"pinaverium": [
+[
+"A03AX04",
+"pinaverium"
+]
+],
+"pinaverium bromide": [],
+"pindolol": [
+[
+"C07AA03",
+"pindolol"
+],
+[
+"C07CA03",
+"pindolol and other diuretics"
+]
+],
+"pine bark extract": [],
+"pioglitazone": [
+[
+"A10BD09",
+"pioglitazone and alogliptin"
+],
+[
+"A10BD12",
+"pioglitazone and sitagliptin"
+],
+[
+"A10BD33",
+"pioglitazone and dapagliflozin"
+],
+[
+"A10BG03",
+"pioglitazone"
+]
+],
+"pipecuronium": [
+[
+"M03AC06",
+"pipecuronium bromide"
+]
+],
+"pipecuronium bromide": [
+[
+"M03AC06",
+"pipecuronium bromide"
+]
+],
+"piperacillin": [
+[
+"J01CA12",
+"piperacillin"
+],
+[
+"J01CR05",
+"piperacillin and beta-lactamase inhibitor"
+]
+],
+"piperaquine": [],
+"piperazine": [
+[
+"P02CB01",
+"piperazine"
+]
+],
+"piracetam": [
+[
+"N06BX03",
+"piracetam"
+],
+[
+"N06BX53",
+"piracetam and cinnarizine"
+]
+],
+"pirfenidone": [
+[
+"L04AX05",
+"pirfenidone"
+]
+],
+"piribedil": [
+[
+"N04BC08",
+"piribedil"
+]
+],
+"piroctone": [],
+"piroctone olamine": [],
+"piroxicam": [
+[
+"M01AC01",
+"piroxicam"
+],
+[
+"M02AA07",
+"piroxicam"
+],
+[
+"S01BC06",
+"piroxicam"
+]
+],
+"pitavastatin": [
+[
+"C10AA08",
+"pitavastatin"
+],
+[
+"C10BA13",
+"pitavastatin and ezetimibe"
+],
+[
+"C10BA14",
+"pitavastatin and fenofibrate"
+]
+],
+"pitofenone": [
+[
+"A03DA02",
+"pitofenone and analgesics"
+]
+],
+"pizotifen": [
+[
+"N02CX01",
+"pizotifen"
+]
+],
+"placenta extracts": [],
+"plain": [],
+"plerixafor": [
+[
+"L03AX16",
+"plerixafor"
+]
+],
+"pneumococcal 13 valent conjugate vaccine": [],
+"pneumococcal polysaccharide conjugate vaccine": [],
+"pneumococcal polysaccharide vaccine": [],
+"podophyllum (resin)": [],
+"podophyllum resin": [],
+"polaprezinc": [],
+"policosanol": [
+[
+"C10AX08",
+"policosanol"
+]
+],
+"polidocanol": [
+[
+"C05BB02",
+"polidocanol"
+]
+],
+"polio vaccine": [],
+"poliomyelitis virus type 1": [],
+"poliomyelitis virus type 2": [],
+"polycarbophil": [
+[
+"A06AC08",
+"polycarbophil calcium"
+]
+],
+"polyethylene glycol": [],
+"polymyxin b": [
+[
+"A07AA05",
+"polymyxin b"
+],
+[
+"J01XB02",
+"polymyxin b"
+],
+[
+"S01AA18",
+"polymyxin b"
+],
+[
+"S02AA11",
+"polymyxin b"
+],
+[
+"S03AA03",
+"polymyxin b"
+]
+],
+"polypodium leucotomos extract": [],
+"polystyrene": [
+[
+"V03AE01",
+"polystyrene sulfonate"
+]
+],
+"polystyrene sulfonate": [
+[
+"V03AE01",
+"polystyrene sulfonate"
+]
+],
+"polyvalent": [],
+"polyvinyl alcohol": [],
+"polyvinyl alcohol (including pvp)": [],
+"pomalidomide": [
+[
+"L04AX06",
+"pomalidomide"
+]
+],
+"poractant alfa": [],
+"posaconazole": [
+[
+"J02AC04",
+"posaconazole"
+]
+],
+"potassium": [
+[
+"A12BA01",
+"potassium chloride"
+],
+[
+"A12BA02",
+"potassium citrate"
+],
+[
+"A12BA03",
+"potassium hydrogentartrate"
+],
+[
+"A12BA04",
+"potassium hydrogencarbonate"
+],
+[
+"A12BA05",
+"potassium gluconate"
+],
+[
+"A12BA30",
+"potassium (different salts in combination)"
+],
+[
+"A12BA51",
+"potassium, combinations"
+],
+[
+"B05XA01",
+"potassium chloride"
+],
+[
+"B05XA06",
+"potassium phosphate, incl. combinations with other potassium salts"
+],
+[
+"B05XA15",
+"potassium lactate"
+],
+[
+"B05XA17",
+"potassium acetate"
+],
+[
+"C03DA02",
+"potassium canrenoate"
+],
+[
+"D08AX06",
+"potassium permanganate"
+],
+[
+"H03BC01",
+"potassium perchlorate"
+],
+[
+"N02BA12",
+"potassium salicylate"
+],
+[
+"N05BA05",
+"potassium clorazepate"
+],
+[
+"P03AA02",
+"potassium polysulfide"
+],
+[
+"R05CA02",
+"potassium iodide"
+],
+[
+"S01XA04",
+"potassium iodide"
+],
+[
+"V03AB18",
+"potassium permanganate"
+],
+[
+"V03AB21",
+"potassium iodide"
+]
+],
+"potassium bicarbonate": [],
+"potassium chloride": [
+[
+"A12BA01",
+"potassium chloride"
+],
+[
+"B05XA01",
+"potassium chloride"
+]
+],
+"potassium citrate": [
+[
+"A12BA02",
+"potassium citrate"
+]
+],
+"potassium clavulanate": [],
+"potassium glycerophosphate": [],
+"potassium hydrogen": [
+[
+"A12BA03",
+"potassium hydrogentartrate"
+],
+[
+"A12BA04",
+"potassium hydrogencarbonate"
+]
+],
+"potassium hydrogen carbonate": [],
+"potassium iodide": [
+[
+"R05CA02",
+"potassium iodide"
+],
+[
+"S01XA04",
+"potassium iodide"
+],
+[
+"V03AB21",
+"potassium iodide"
+]
+],
+"potassium magnesium citrate": [],
+"potassium nitrate": [],
+"potassium sulfate": [],
+"potassium sulphate": [],
+"povidone iodine": [],
+"povidone-iodine": [
+[
+"D08AG02",
+"povidone-iodine"
+],
+[
+"D09AA09",
+"povidone-iodine"
+],
+[
+"D11AC06",
+"povidone-iodine"
+],
+[
+"G01AX11",
+"povidone-iodine"
+],
+[
+"R02AA15",
+"povidone-iodine"
+],
+[
+"S01AX18",
+"povidone-iodine"
+]
+],
+"pralidoxime": [
+[
+"V03AB04",
+"pralidoxime"
+],
+[
+"V03AB54",
+"pralidoxime and atropine"
+]
+],
+"pramipexole": [
+[
+"N04BC05",
+"pramipexole"
+]
+],
+"pramoxine": [],
+"prasugrel": [
+[
+"B01AC22",
+"prasugrel"
+]
+],
+"pravastatin": [
+[
+"C10AA03",
+"pravastatin"
+],
+[
+"C10BA03",
+"pravastatin and fenofibrate"
+],
+[
+"C10BA11",
+"pravastatin and ezetimibe"
+],
+[
+"C10BA12",
+"pravastatin, ezetimibe and fenofibrate"
+],
+[
+"C10BX02",
+"pravastatin and acetylsalicylic acid"
+]
+],
+"praziquantel": [
+[
+"P02BA01",
+"praziquantel"
+]
+],
+"prazosin": [
+[
+"C02CA01",
+"prazosin"
+],
+[
+"C02LE01",
+"prazosin and diuretics"
+]
+],
+"prednicarbate": [
+[
+"D07AC18",
+"prednicarbate"
+]
+],
+"prednisolone": [
+[
+"A01AC04",
+"prednisolone"
+],
+[
+"A01AC54",
+"prednisolone, combinations"
+],
+[
+"A07EA01",
+"prednisolone"
+],
+[
+"C05AA04",
+"prednisolone"
+],
+[
+"D07AA03",
+"prednisolone"
+],
+[
+"D07BA01",
+"prednisolone and antiseptics"
+],
+[
+"D07CA03",
+"prednisolone and antibiotics"
+],
+[
+"D07XA02",
+"prednisolone"
+],
+[
+"H02AB06",
+"prednisolone"
+],
+[
+"R01AD02",
+"prednisolone"
+],
+[
+"R01AD52",
+"prednisolone, combinations"
+],
+[
+"S01BA04",
+"prednisolone"
+],
+[
+"S01BB02",
+"prednisolone and mydriatics"
+],
+[
+"S01CA02",
+"prednisolone and antiinfectives"
+],
+[
+"S01CB02",
+"prednisolone"
+],
+[
+"S02BA03",
+"prednisolone"
+],
+[
+"S02CA01",
+"prednisolone and antiinfectives"
+],
+[
+"S03BA02",
+"prednisolone"
+],
+[
+"S03CA02",
+"prednisolone and antiinfectives"
+],
+[
+"V03AB05",
+"prednisolone and promethazine"
+]
+],
+"pregabalin": [
+[
+"N02BF02",
+"pregabalin"
+]
+],
+"prenoxdiazine": [
+[
+"R05DB18",
+"prenoxdiazine"
+]
+],
+"prilocaine": [
+[
+"N01BB04",
+"prilocaine"
+],
+[
+"N01BB54",
+"prilocaine, combinations"
+]
+],
+"primaquine": [
+[
+"P01BA03",
+"primaquine"
+]
+],
+"primidone": [
+[
+"N03AA03",
+"primidone"
+]
+],
+"proanthocyanidin": [],
+"probenecid": [
+[
+"M04AB01",
+"probenecid"
+]
+],
+"procaine": [
+[
+"C05AD05",
+"procaine"
+],
+[
+"J01CE09",
+"procaine benzylpenicillin"
+],
+[
+"N01BA02",
+"procaine"
+],
+[
+"N01BA52",
+"procaine, combinations"
+],
+[
+"S01HA05",
+"procaine"
+]
+],
+"procaine penicillin g": [],
+"procarbazine": [
+[
+"L01XB01",
+"procarbazine"
+]
+],
+"prochlorperazine": [
+[
+"N05AB04",
+"prochlorperazine"
+]
+],
+"procyclidine": [
+[
+"N04AA04",
+"procyclidine"
+]
+],
+"progesterone": [
+[
+"G03DA04",
+"progesterone"
+],
+[
+"G03FA04",
+"progesterone and estrogen"
+]
+],
+"progesterone (natural micronized)": [],
+"proguanil": [
+[
+"P01BB01",
+"proguanil"
+],
+[
+"P01BB51",
+"proguanil and atovaquone"
+]
+],
+"promethazine": [
+[
+"D04AA10",
+"promethazine"
+],
+[
+"R06AD02",
+"promethazine"
+],
+[
+"R06AD52",
+"promethazine, combinations"
+]
+],
+"propafenone": [
+[
+"C01BC03",
+"propafenone"
+]
+],
+"proparacaine": [],
+"propofol": [
+[
+"N01AX10",
+"propofol"
+]
+],
+"propranolol": [
+[
+"C07AA05",
+"propranolol"
+],
+[
+"C07BA05",
+"propranolol and thiazides"
+],
+[
+"C07FX01",
+"propranolol and other combinations"
+]
+],
+"propyl paraben": [],
+"propyl thiouracil": [],
+"propylene glycol": [],
+"propylparaben": [],
+"propylthiouracil": [
+[
+"H03BA02",
+"propylthiouracil"
+]
+],
+"protamine": [
+[
+"V03AB14",
+"protamine"
+]
+],
+"protamine sulfate": [],
+"prothionamide": [],
+"prucalopride": [
+[
+"A06AX05",
+"prucalopride"
+]
+],
+"prulifloxacin": [
+[
+"J01MA17",
+"prulifloxacin"
+]
+],
+"pseudoephedrine": [
+[
+"R01BA02",
+"pseudoephedrine"
+],
+[
+"R01BA52",
+"pseudoephedrine, combinations"
+]
+],
+"psoralen": [],
+"purified vi polysaccharide typhoid vaccine": [],
+"pyrantel": [
+[
+"P02CC01",
+"pyrantel"
+]
+],
+"pyrantel pamoate": [],
+"pyrazinamide": [
+[
+"J04AK01",
+"pyrazinamide"
+],
+[
+"J04AM09",
+"pyrazinamide, ethambutol, isoniazid and lomefloxacin"
+],
+[
+"J04AM10",
+"pyrazinamide, ethambutol, protionamide and lomefloxacin"
+]
+],
+"pyridostigmine": [
+[
+"N07AA02",
+"pyridostigmine"
+]
+],
+"pyridoxal 5'-phosphate": [],
+"pyridoxal-5-phosphate": [],
+"pyridoxamine": [],
+"pyridoxamine dihydrochloride": [],
+"pyridoxamine, dihydrochloride": [],
+"pyridoxine": [
+[
+"A11HA02",
+"pyridoxine (vit b6)"
+]
+],
+"pyrimethamine": [
+[
+"P01BD01",
+"pyrimethamine"
+],
+[
+"P01BD51",
+"pyrimethamine, combinations"
+]
+],
+"pyrithione": [
+[
+"D11AX12",
+"pyrithione zinc"
+]
+],
+"pyrithione zinc": [
+[
+"D11AX12",
+"pyrithione zinc"
+]
+],
+"pyritinol": [
+[
+"N06BX02",
+"pyritinol"
+]
+],
+"quadrivalent": [],
+"quetiapine": [
+[
+"N05AH04",
+"quetiapine"
+]
+],
+"quinapril": [
+[
+"C09AA06",
+"quinapril"
+],
+[
+"C09BA06",
+"quinapril and diuretics"
+]
+],
+"quinidine": [
+[
+"C01BA01",
+"quinidine"
+],
+[
+"C01BA51",
+"quinidine, combinations excl. psycholeptics"
+],
+[
+"C01BA71",
+"quinidine, combinations with psycholeptics"
+]
+],
+"quinine": [
+[
+"M09AA72",
+"quinine, combinations with psycholeptics"
+],
+[
+"P01BC01",
+"quinine"
+]
+],
+"quiniodochlor": [],
+"rabeprazole": [
+[
+"A02BC04",
+"rabeprazole"
+],
+[
+"A02BC54",
+"rabeprazole, combinations"
+],
+[
+"A02BD12",
+"rabeprazole, amoxicillin and clarithromycin"
+],
+[
+"A02BD13",
+"rabeprazole, amoxicillin and metronidazole"
+]
+],
+"rabies human monoclonal antibody": [],
+"rabies human monoclonal antibody (rdna)": [],
+"rabies vaccine, human": [],
+"racecadotril": [
+[
+"A07XA04",
+"racecadotril"
+]
+],
+"racemethionine": [],
+"raloxifene": [
+[
+"G03XC01",
+"raloxifene"
+]
+],
+"raltegravir": [
+[
+"J05AJ01",
+"raltegravir"
+]
+],
+"ramelteon": [
+[
+"N05CH02",
+"ramelteon"
+]
+],
+"ramipril": [
+[
+"C09AA05",
+"ramipril"
+],
+[
+"C09BA05",
+"ramipril and diuretics"
+],
+[
+"C09BB05",
+"ramipril and felodipine"
+],
+[
+"C09BB07",
+"ramipril and amlodipine"
+],
+[
+"C09BX03",
+"ramipril, amlodipine and hydrochlorothiazide"
+],
+[
+"C09BX05",
+"ramipril and bisoprolol"
+]
+],
+"ramosetron": [],
+"ramucirumab": [
+[
+"L01FG02",
+"ramucirumab"
+]
+],
+"ranibizumab": [
+[
+"S01LA04",
+"ranibizumab"
+]
+],
+"ranitidine": [
+[
+"A02BA02",
+"ranitidine"
+],
+[
+"A02BA07",
+"ranitidine bismuth citrate"
+]
+],
+"ranolazine": [
+[
+"C01EB18",
+"ranolazine"
+]
+],
+"rasagiline": [
+[
+"N04BD02",
+"rasagiline"
+]
+],
+"rasburicase": [
+[
+"V03AF07",
+"rasburicase"
+]
+],
+"rdna": [],
+"rebamipide": [
+[
+"A02BX14",
+"rebamipide"
+]
+],
+"reboxetine": [
+[
+"N06AX18",
+"reboxetine"
+]
+],
+"recombinant": [],
+"recombinant follicle stimulating hormone": [],
+"recombinant human epidermal growth factor": [],
+"recombinant human erythropoietin alfa": [],
+"recombinant human erythropoietin beta": [],
+"recombinant human luteinizing hormone": [],
+"recombinant human parathyroid hormone": [],
+"regorafenib": [
+[
+"L01EX05",
+"regorafenib"
+]
+],
+"remdesivir": [
+[
+"J05AB16",
+"remdesivir"
+]
+],
+"remogliflozin": [],
+"remogliflozin etabonate": [],
+"repaglinide": [
+[
+"A10BX02",
+"repaglinide"
+]
+],
+"reserpine": [
+[
+"C02AA02",
+"reserpine"
+],
+[
+"C02AA52",
+"reserpine, combinations"
+],
+[
+"C02LA01",
+"reserpine and diuretics"
+],
+[
+"C02LA51",
+"reserpine and diuretics, combinations with other drugs"
+],
+[
+"C02LA71",
+"reserpine and diuretics, combinations with psycholeptics"
+]
+],
+"resveratrol": [],
+"retapamulin": [
+[
+"D06AX13",
+"retapamulin"
+]
+],
+"reteplase": [
+[
+"B01AD07",
+"reteplase"
+]
+],
+"retinol": [
+[
+"A11CA01",
+"retinol (vit a)"
+],
+[
+"D10AD02",
+"retinol"
+],
+[
+"R01AX02",
+"retinol"
+],
+[
+"S01XA02",
+"retinol"
+]
+],
+"revaprazan": [],
+"reviparin": [
+[
+"B01AB08",
+"reviparin"
+]
+],
+"ribavirin": [
+[
+"J05AP01",
+"ribavirin"
+]
+],
+"ribociclib": [
+[
+"L01EF02",
+"ribociclib"
+]
+],
+"riboflavin": [
+[
+"A11HA04",
+"riboflavin (vit b2)"
+],
+[
+"S01XA26",
+"riboflavin"
+]
+],
+"rifabutin": [
+[
+"J04AB04",
+"rifabutin"
+],
+[
+"J04AM11",
+"rifabutin, pyrazinamide and protionamide"
+]
+],
+"rifampicin": [
+[
+"J04AB02",
+"rifampicin"
+],
+[
+"J04AM02",
+"rifampicin and isoniazid"
+],
+[
+"J04AM05",
+"rifampicin, pyrazinamide and isoniazid"
+],
+[
+"J04AM06",
+"rifampicin, pyrazinamide, ethambutol and isoniazid"
+],
+[
+"J04AM07",
+"rifampicin, ethambutol and isoniazid"
+],
+[
+"J04AM12",
+"rifampicin, pyrazinamide, isoniazid and levofloxacin"
+]
+],
+"rifampin": [],
+"rifaximin": [
+[
+"A07AA11",
+"rifaximin"
+],
+[
+"D06AX11",
+"rifaximin"
+]
+],
+"riluzole": [
+[
+"N07XX02",
+"riluzole"
+]
+],
+"rimonabant": [
+[
+"A08AX01",
+"rimonabant"
+]
+],
+"ringer's": [],
+"ringer's lactate": [],
+"riociguat": [
+[
+"C02KX05",
+"riociguat"
+]
+],
+"ripasudil": [
+[
+"S01EX07",
+"ripasudil"
+]
+],
+"risedronate": [],
+"risperidone": [
+[
+"N05AX08",
+"risperidone"
+]
+],
+"ritodrine": [
+[
+"G02CA01",
+"ritodrine"
+]
+],
+"ritonavir": [
+[
+"J05AE03",
+"ritonavir"
+]
+],
+"rituximab": [
+[
+"L01FA01",
+"rituximab"
+]
+],
+"rivaroxaban": [
+[
+"B01AF01",
+"rivaroxaban"
+],
+[
+"B01AF51",
+"rivaroxaban and acetylsalicylic acid"
+]
+],
+"rivastigmine": [
+[
+"N06DA03",
+"rivastigmine"
+]
+],
+"rizatriptan": [
+[
+"N02CC04",
+"rizatriptan"
+]
+],
+"rocuronium": [
+[
+"M03AC09",
+"rocuronium bromide"
+]
+],
+"rofecoxib": [
+[
+"M01AH02",
+"rofecoxib"
+]
+],
+"roflumilast": [
+[
+"D05AX06",
+"roflumilast"
+],
+[
+"R03DX07",
+"roflumilast"
+]
+],
+"romiplostim": [
+[
+"B02BX04",
+"romiplostim"
+]
+],
+"ropinirole": [
+[
+"N04BC04",
+"ropinirole"
+]
+],
+"ropivacaine": [
+[
+"N01BB09",
+"ropivacaine"
+]
+],
+"rosehip": [],
+"rosiglitazone": [
+[
+"A10BG02",
+"rosiglitazone"
+]
+],
+"rosuvastatin": [
+[
+"C10AA07",
+"rosuvastatin"
+],
+[
+"C10BA06",
+"rosuvastatin and ezetimibe"
+],
+[
+"C10BA07",
+"rosuvastatin and omega-3 fatty acids"
+],
+[
+"C10BA09",
+"rosuvastatin and fenofibrate"
+],
+[
+"C10BA15",
+"rosuvastatin, ezetimibe and fenofibrate"
+],
+[
+"C10BX05",
+"rosuvastatin and acetylsalicylic acid"
+],
+[
+"C10BX07",
+"rosuvastatin, amlodipine and lisinopril"
+],
+[
+"C10BX09",
+"rosuvastatin and amlodipine"
+],
+[
+"C10BX10",
+"rosuvastatin and valsartan"
+],
+[
+"C10BX13",
+"rosuvastatin, perindopril and indapamide"
+],
+[
+"C10BX14",
+"rosuvastatin, amlodipine and perindopril"
+],
+[
+"C10BX16",
+"rosuvastatin and fimasartan"
+],
+[
+"C10BX17",
+"rosuvastatin and ramipril"
+],
+[
+"C10BX20",
+"rosuvastatin and telmisartan"
+],
+[
+"C10BX21",
+"rosuvastatin and perindopril"
+],
+[
+"C10BX22",
+"rosuvastatin and nebivolol"
+],
+[
+"C10BX23",
+"rosuvastatin, amlodipine and ramipril"
+],
+[
+"C10BX24",
+"rosuvastatin, amlodipine and telmisartan"
+]
+],
+"rotavirus vaccine": [],
+"rotavirus vaccine (live attenuated,oral)": [],
+"roxatidine": [
+[
+"A02BA06",
+"roxatidine"
+]
+],
+"roxithromycin": [
+[
+"J01FA06",
+"roxithromycin"
+]
+],
+"rubella vaccine": [],
+"rubella vaccine (live)": [],
+"rucaparib": [
+[
+"L01XK03",
+"rucaparib"
+]
+],
+"rupatadine": [
+[
+"R06AX28",
+"rupatadine"
+]
+],
+"rutin": [],
+"rutoside": [
+[
+"C05CA01",
+"rutoside"
+],
+[
+"C05CA51",
+"rutoside, combinations"
+]
+],
+"ruxolitinib": [
+[
+"D11AH09",
+"ruxolitinib"
+],
+[
+"L01EJ01",
+"ruxolitinib"
+]
+],
+"s-adenosyl l-methoinine disulfate tosylate": [],
+"s-amlodipine": [],
+"s-etodolac": [],
+"s-metoprolol": [],
+"s-metoprolol succinate": [],
+"s-metoprolol tartrate": [],
+"saccharomyces boulardii": [
+[
+"A07FA02",
+"saccharomyces boulardii"
+]
+],
+"sacubitril": [],
+"safinamide": [
+[
+"N04BD03",
+"safinamide"
+]
+],
+"salbutamol": [
+[
+"R03AC02",
+"salbutamol"
+],
+[
+"R03AK04",
+"salbutamol and sodium cromoglicate"
+],
+[
+"R03AK13",
+"salbutamol and beclometasone"
+],
+[
+"R03AK15",
+"salbutamol and budesonide"
+],
+[
+"R03AL02",
+"salbutamol and ipratropium bromide"
+],
+[
+"R03CC02",
+"salbutamol"
+]
+],
+"salicylic acid": [
+[
+"D01AE12",
+"salicylic acid"
+],
+[
+"S01BC08",
+"salicylic acid"
+]
+],
+"saline": [],
+"salmeterol": [
+[
+"R03AC12",
+"salmeterol"
+],
+[
+"R03AK06",
+"salmeterol and fluticasone"
+],
+[
+"R03AK12",
+"salmeterol and budesonide"
+]
+],
+"salmon": [],
+"salmonella typhi vaccine": [],
+"saquinavir": [
+[
+"J05AE01",
+"saquinavir"
+]
+],
+"sargramostim": [
+[
+"L03AA09",
+"sargramostim"
+]
+],
+"saroglitazar": [],
+"satranidazole": [
+[
+"P01AB08",
+"satranidazole"
+]
+],
+"saxagliptin": [
+[
+"A10BD21",
+"saxagliptin and dapagliflozin"
+],
+[
+"A10BH03",
+"saxagliptin"
+]
+],
+"secnidazole": [
+[
+"P01AB07",
+"secnidazole"
+]
+],
+"secukinumab": [
+[
+"L04AC10",
+"secukinumab"
+]
+],
+"selegiline": [
+[
+"N04BD01",
+"selegiline"
+]
+],
+"selenium": [
+[
+"D01AE13",
+"selenium sulfide"
+],
+[
+"D11AC03",
+"selenium compounds"
+],
+[
+"V09DX01",
+"selenium ("
+],
+[
+"V09XX03",
+"selenium ("
+]
+],
+"selenium sulfide": [
+[
+"D01AE13",
+"selenium sulfide"
+]
+],
+"selenium sulphide": [],
+"selexipag": [
+[
+"B01AC27",
+"selexipag"
+]
+],
+"semaglutide": [
+[
+"A10BJ06",
+"semaglutide"
+]
+],
+"seratrodast": [
+[
+"R03DX06",
+"seratrodast"
+]
+],
+"serrapeptase": [],
+"serratiopeptidase": [],
+"sertaconazole": [
+[
+"D01AC14",
+"sertaconazole"
+],
+[
+"G01AF19",
+"sertaconazole"
+]
+],
+"sertindole": [
+[
+"N05AE03",
+"sertindole"
+]
+],
+"sertraline": [
+[
+"N06AB06",
+"sertraline"
+]
+],
+"sevelamer": [
+[
+"V03AE02",
+"sevelamer"
+]
+],
+"sevoflurane": [
+[
+"N01AB08",
+"sevoflurane"
+]
+],
+"sildenafil": [
+[
+"G04BE03",
+"sildenafil"
+]
+],
+"silodosin": [
+[
+"G04CA04",
+"silodosin"
+]
+],
+"silver": [
+[
+"D06BA01",
+"silver sulfadiazine"
+],
+[
+"D06BA51",
+"silver sulfadiazine, combinations"
+],
+[
+"D08AL01",
+"silver nitrate"
+],
+[
+"D08AL30",
+"silver"
+],
+[
+"S01AX02",
+"silver compounds"
+]
+],
+"silver colloid": [],
+"silver nano particles": [],
+"silver nitrate": [
+[
+"D08AL01",
+"silver nitrate"
+]
+],
+"silver sulfadiazine": [
+[
+"D06BA01",
+"silver sulfadiazine"
+],
+[
+"D06BA51",
+"silver sulfadiazine, combinations"
+]
+],
+"silymarin": [
+[
+"A05BA03",
+"silymarin"
+]
+],
+"simethicone": [],
+"simvastatin": [
+[
+"C10AA01",
+"simvastatin"
+],
+[
+"C10BA02",
+"simvastatin and ezetimibe"
+],
+[
+"C10BA04",
+"simvastatin and fenofibrate"
+],
+[
+"C10BX01",
+"simvastatin and acetylsalicylic acid"
+],
+[
+"C10BX04",
+"simvastatin, acetylsalicylic acid and ramipril"
+]
+],
+"sirolimus": [
+[
+"L01EG04",
+"sirolimus"
+],
+[
+"L04AH01",
+"sirolimus"
+],
+[
+"S01XA23",
+"sirolimus"
+]
+],
+"sisomicin": [
+[
+"J01GB08",
+"sisomicin"
+]
+],
+"sitagliptin": [
+[
+"A10BD24",
+"sitagliptin and ertugliflozin"
+],
+[
+"A10BD29",
+"sitagliptin and dapagliflozin"
+],
+[
+"A10BH01",
+"sitagliptin"
+],
+[
+"A10BH51",
+"sitagliptin and simvastatin"
+]
+],
+"snake venom antiserum": [
+[
+"J06AA03",
+"snake venom antiserum"
+]
+],
+"snake venom antiserum (polyvalent)": [],
+"sodium": [
+[
+"A01AA01",
+"sodium fluoride"
+],
+[
+"A01AA02",
+"sodium monofluorophosphate"
+],
+[
+"A01AA51",
+"sodium fluoride, combinations"
+],
+[
+"A01AB19",
+"sodium perborate"
+],
+[
+"A06AB08",
+"sodium picosulfate"
+],
+[
+"A06AB58",
+"sodium picosulfate, combinations"
+],
+[
+"A06AD13",
+"sodium sulfate"
+],
+[
+"A06AD17",
+"sodium phosphate"
+],
+[
+"A06AD21",
+"sodium tartrate"
+],
+[
+"A06AG01",
+"sodium phosphate"
+],
+[
+"A06AG11",
+"sodium lauryl sulfoacetate, incl. combinations"
+],
+[
+"A12CA01",
+"sodium chloride"
+],
+[
+"A12CA02",
+"sodium sulfate"
+],
+[
+"A12CD01",
+"sodium fluoride"
+],
+[
+"A12CD02",
+"sodium monofluorophosphate"
+],
+[
+"A12CE01",
+"sodium selenate"
+],
+[
+"A12CE02",
+"sodium selenite"
+],
+[
+"A16AX03",
+"sodium phenylbutyrate"
+],
+[
+"A16AX11",
+"sodium benzoate"
+],
+[
+"A16AX30",
+"sodium benzoate and sodium phenylacetate"
+],
+[
+"B03AB03",
+"sodium feredetate"
+],
+[
+"B05CB01",
+"sodium chloride"
+],
+[
+"B05CB02",
+"sodium citrate"
+],
+[
+"B05CB04",
+"sodium bicarbonate"
+],
+[
+"B05XA02",
+"sodium bicarbonate"
+],
+[
+"B05XA03",
+"sodium chloride"
+],
+[
+"B05XA08",
+"sodium acetate"
+],
+[
+"B05XA09",
+"sodium phosphate"
+],
+[
+"B05XA14",
+"sodium glycerophosphate"
+],
+[
+"B05XA20",
+"sodium selenite"
+],
+[
+"C05BA02",
+"sodium apolate"
+],
+[
+"C05BB04",
+"sodium tetradecyl sulfate"
+],
+[
+"D03AX11",
+"sodium chlorite"
+],
+[
+"D08AX07",
+"sodium hypochlorite"
+],
+[
+"G04BX17",
+"sodium salicylate and methenamine"
+],
+[
+"J04AA02",
+"sodium aminosalicylate"
+],
+[
+"M01CB01",
+"sodium aurothiomalate"
+],
+[
+"M01CB02",
+"sodium aurotiosulfate"
+],
+[
+"N01AX11",
+"sodium oxybate"
+],
+[
+"N02BA04",
+"sodium salicylate"
+],
+[
+"N07XX04",
+"sodium oxybate"
+],
+[
+"N07XX19",
+"sodium phenylbutyrate and ursodoxicoltaurine"
+],
+[
+"P01CB02",
+"sodium stibogluconate"
+],
+[
+"S01AX07",
+"sodium borate"
+],
+[
+"S01AX10",
+"sodium propionate"
+],
+[
+"S01XA03",
+"sodium chloride, hypertonic"
+],
+[
+"S01XA05",
+"sodium edetate"
+],
+[
+"V03AB08",
+"sodium nitrite"
+],
+[
+"V03AE10",
+"sodium zirconium cyclosilicate"
+],
+[
+"V03AF06",
+"sodium folinate"
+],
+[
+"V03AF10",
+"sodium levofolinate"
+],
+[
+"V03AG01",
+"sodium cellulose phosphate"
+],
+[
+"V03AG05",
+"sodium phosphate"
+],
+[
+"V08AC08",
+"sodium iopodate"
+],
+[
+"V09CX01",
+"sodium iodohippurate ("
+],
+[
+"V09CX02",
+"sodium iodohippurate ("
+],
+[
+"V09CX03",
+"sodium iothalamate ("
+],
+[
+"V09FX02",
+"sodium iodide ("
+],
+[
+"V09FX03",
+"sodium iodide ("
+],
+[
+"V09FX04",
+"sodium iodide (124i)"
+],
+[
+"V09IX06",
+"sodium fluoride ("
+],
+[
+"V10XA01",
+"sodium iodide ("
+],
+[
+"V10XX01",
+"sodium phosphate ("
+]
+],
+"sodium acid": [],
+"sodium acid phosphate": [],
+"sodium aminosalicylate": [
+[
+"J04AA02",
+"sodium aminosalicylate"
+]
+],
+"sodium bicarbonate": [
+[
+"B05CB04",
+"sodium bicarbonate"
+],
+[
+"B05XA02",
+"sodium bicarbonate"
+]
+],
+"sodium chloride": [
+[
+"A12CA01",
+"sodium chloride"
+],
+[
+"B05CB01",
+"sodium chloride"
+],
+[
+"B05XA03",
+"sodium chloride"
+],
+[
+"S01XA03",
+"sodium chloride, hypertonic"
+]
+],
+"sodium citrate": [
+[
+"B05CB02",
+"sodium citrate"
+]
+],
+"sodium cromoglycate": [],
+"sodium diatrizoate": [],
+"sodium feredetate": [
+[
+"B03AB03",
+"sodium feredetate"
+]
+],
+"sodium fluoride": [
+[
+"A01AA01",
+"sodium fluoride"
+],
+[
+"A01AA51",
+"sodium fluoride, combinations"
+],
+[
+"A12CD01",
+"sodium fluoride"
+],
+[
+"V09IX06",
+"sodium fluoride ("
+]
+],
+"sodium fusidate": [],
+"sodium hyaluronate": [],
+"sodium iodide": [
+[
+"V09FX02",
+"sodium iodide ("
+],
+[
+"V09FX03",
+"sodium iodide ("
+],
+[
+"V09FX04",
+"sodium iodide (124i)"
+],
+[
+"V10XA01",
+"sodium iodide ("
+]
+],
+"sodium lactate": [],
+"sodium metabisulfite": [],
+"sodium metabisulphite": [],
+"sodium monofluorophosphate": [
+[
+"A01AA02",
+"sodium monofluorophosphate"
+],
+[
+"A12CD02",
+"sodium monofluorophosphate"
+]
+],
+"sodium perborate": [
+[
+"A01AB19",
+"sodium perborate"
+]
+],
+"sodium perborate monohydrate": [],
+"sodium phosphate, dibasic": [],
+"sodium picosulfate": [
+[
+"A06AB08",
+"sodium picosulfate"
+],
+[
+"A06AB58",
+"sodium picosulfate, combinations"
+]
+],
+"sodium pyrosulfite": [],
+"sodium stibogluconate": [
+[
+"P01CB02",
+"sodium stibogluconate"
+]
+],
+"sodium sulfate": [
+[
+"A06AD13",
+"sodium sulfate"
+],
+[
+"A12CA02",
+"sodium sulfate"
+]
+],
+"sodium sulphate": [],
+"sodium tauroglycocholate": [],
+"sodium valproate": [],
+"sofalcone": [],
+"sofosbuvir": [
+[
+"J05AP08",
+"sofosbuvir"
+],
+[
+"J05AP51",
+"sofosbuvir and ledipasvir"
+],
+[
+"J05AP55",
+"sofosbuvir and velpatasvir"
+],
+[
+"J05AP56",
+"sofosbuvir, velpatasvir and voxilaprevir"
+]
+],
+"solifenacin": [
+[
+"G04BD08",
+"solifenacin"
+]
+],
+"soluble insulin": [],
+"somatostatin": [
+[
+"H01CB01",
+"somatostatin"
+]
+],
+"somatropin": [
+[
+"H01AC01",
+"somatropin"
+]
+],
+"sorafenib": [
+[
+"L01EX02",
+"sorafenib"
+]
+],
+"sorbitol": [
+[
+"A06AD18",
+"sorbitol"
+],
+[
+"A06AG07",
+"sorbitol"
+],
+[
+"B05CX02",
+"sorbitol"
+],
+[
+"V04CC01",
+"sorbitol"
+]
+],
+"sorbitol solution": [],
+"sotalol": [
+[
+"C07AA07",
+"sotalol"
+],
+[
+"C07BA07",
+"sotalol and thiazides"
+],
+[
+"C07FX02",
+"sotalol and acetylsalicylic acid"
+]
+],
+"sparfloxacin": [
+[
+"J01MA09",
+"sparfloxacin"
+]
+],
+"spiramycin": [
+[
+"J01FA02",
+"spiramycin"
+],
+[
+"J01RA04",
+"spiramycin and metronidazole"
+]
+],
+"spironolactone": [
+[
+"C03DA01",
+"spironolactone"
+]
+],
+"stabilized oxychloro": [],
+"standard cobra venom": [],
+"standard cobra venom (naja naja)": [],
+"standard common krait venom": [],
+"standard common krait venom (bangarus caeruleus)": [],
+"stannous": [
+[
+"A01AA04",
+"stannous fluoride"
+]
+],
+"stannous fluoride": [
+[
+"A01AA04",
+"stannous fluoride"
+]
+],
+"stanozolol": [
+[
+"A14AA02",
+"stanozolol"
+]
+],
+"stavudine": [
+[
+"J05AF04",
+"stavudine"
+],
+[
+"J05AR07",
+"stavudine, lamivudine and nevirapine"
+],
+[
+"J05AR28",
+"stavudine and lamivudine"
+]
+],
+"sterile water": [],
+"streptokinase": [
+[
+"B01AD01",
+"streptokinase"
+],
+[
+"B06AA55",
+"streptokinase, combinations"
+]
+],
+"streptomycin": [
+[
+"A07AA04",
+"streptomycin"
+],
+[
+"A07AA54",
+"streptomycin, combinations"
+],
+[
+"J01GA01",
+"streptomycin"
+],
+[
+"J04AM01",
+"streptomycin and isoniazid"
+]
+],
+"strontium": [
+[
+"M05BX03",
+"strontium ranelate"
+],
+[
+"M05BX53",
+"strontium ranelate and colecalciferol"
+],
+[
+"V10BX01",
+"strontium ("
+]
+],
+"strontium chloride": [],
+"strontium ranelate": [
+[
+"M05BX03",
+"strontium ranelate"
+],
+[
+"M05BX53",
+"strontium ranelate and colecalciferol"
+]
+],
+"succinyl choline": [],
+"succinyl choline chloride": [],
+"succinylcholine": [],
+"sucralfate": [
+[
+"A02BX02",
+"sucralfate"
+]
+],
+"sucroferric oxyhydroxide": [
+[
+"V03AE05",
+"sucroferric oxyhydroxide"
+]
+],
+"sugammadex": [
+[
+"V03AB35",
+"sugammadex"
+]
+],
+"sulbactam": [
+[
+"J01CG01",
+"sulbactam"
+],
+[
+"J01CG30",
+"sulbactam and durlobactam"
+]
+],
+"sulfacetamide": [
+[
+"D10AF06",
+"sulfacetamide"
+],
+[
+"S01AB04",
+"sulfacetamide"
+]
+],
+"sulfadiazine": [
+[
+"J01EC02",
+"sulfadiazine"
+],
+[
+"J01EE02",
+"sulfadiazine and trimethoprim"
+],
+[
+"J01EE06",
+"sulfadiazine and tetroxoprim"
+]
+],
+"sulfadoxine": [],
+"sulfalene": [
+[
+"J01ED02",
+"sulfalene"
+]
+],
+"sulfamethopyrazine": [],
+"sulfamethoxazole": [
+[
+"J01EC01",
+"sulfamethoxazole"
+],
+[
+"J01EE01",
+"sulfamethoxazole and trimethoprim"
+]
+],
+"sulfamethoxazole-trimethoprim mixt.": [],
+"sulfasalazine": [
+[
+"A07EC01",
+"sulfasalazine"
+]
+],
+"sulfiram": [],
+"sulfur": [
+[
+"D10AB02",
+"sulfur"
+],
+[
+"D11AC08",
+"sulfur compounds"
+],
+[
+"V08DA05",
+"sulfur hexafluoride, phospholipid microspheres"
+]
+],
+"sulphacetamide": [],
+"sulphadoxine": [],
+"sulphur": [],
+"sulpiride": [
+[
+"N05AL01",
+"sulpiride"
+]
+],
+"sultamicillin": [
+[
+"J01CR04",
+"sultamicillin"
+]
+],
+"sultamicillin tosilate": [],
+"sultamicillin tosylate": [],
+"sumatriptan": [
+[
+"N02CC01",
+"sumatriptan"
+],
+[
+"N02CC51",
+"sumatriptan and naproxen"
+]
+],
+"sunitinib": [
+[
+"L01EX01",
+"sunitinib"
+]
+],
+"suxamethonium": [
+[
+"M03AB01",
+"suxamethonium"
+]
+],
+"tacalcitol": [
+[
+"D05AX04",
+"tacalcitol"
+]
+],
+"tacrolimus": [
+[
+"D11AH01",
+"tacrolimus"
+],
+[
+"L04AD02",
+"tacrolimus"
+]
+],
+"tadalafil": [
+[
+"G04BE08",
+"tadalafil"
+]
+],
+"tadalafil ip": [],
+"tafamidis": [
+[
+"N07XX08",
+"tafamidis"
+]
+],
+"tafluprost": [
+[
+"S01EE05",
+"tafluprost"
+]
+],
+"tamoxifen": [
+[
+"L02BA01",
+"tamoxifen"
+]
+],
+"tamsulosin": [
+[
+"G04CA02",
+"tamsulosin"
+],
+[
+"G04CA52",
+"tamsulosin and dutasteride"
+],
+[
+"G04CA53",
+"tamsulosin and solifenacin"
+],
+[
+"G04CA54",
+"tamsulosin and tadalafil"
+]
+],
+"tannic acid": [],
+"tapentadol": [
+[
+"N02AX06",
+"tapentadol"
+]
+],
+"taurine": [],
+"tauroglycocholic acid": [],
+"tazarotene": [
+[
+"D05AX05",
+"tazarotene"
+],
+[
+"D05AX55",
+"tazarotene and ulobetasol"
+]
+],
+"tazobactam": [
+[
+"J01CG02",
+"tazobactam"
+]
+],
+"tazobactum": [],
+"tegafur": [
+[
+"L01BC03",
+"tegafur"
+],
+[
+"L01BC53",
+"tegafur, combinations"
+]
+],
+"tegaserod": [
+[
+"A06AX06",
+"tegaserod"
+]
+],
+"teicoplanin": [
+[
+"J01XA02",
+"teicoplanin"
+]
+],
+"telbivudine": [
+[
+"J05AF11",
+"telbivudine"
+]
+],
+"telmisartan": [
+[
+"C09CA07",
+"telmisartan"
+],
+[
+"C09DA07",
+"telmisartan and diuretics"
+],
+[
+"C09DB04",
+"telmisartan and amlodipine"
+],
+[
+"C09DX08",
+"telmisartan, amlodipine and hydrochlorothiazide"
+]
+],
+"temozolomide": [
+[
+"L01AX03",
+"temozolomide"
+]
+],
+"temsirolimus": [
+[
+"L01EG01",
+"temsirolimus"
+]
+],
+"tenecteplase": [
+[
+"B01AD11",
+"tenecteplase"
+]
+],
+"teneligliptin": [
+[
+"A10BH08",
+"teneligliptin"
+]
+],
+"tenofovir alafenamide": [
+[
+"J05AF13",
+"tenofovir alafenamide"
+]
+],
+"tenofovir disoproxil": [
+[
+"J05AF07",
+"tenofovir disoproxil"
+],
+[
+"J05AR03",
+"tenofovir disoproxil and emtricitabine"
+]
+],
+"tenofovir disoproxil fumarate": [],
+"tenoxicam": [
+[
+"M01AC02",
+"tenoxicam"
+]
+],
+"terazosin": [
+[
+"G04CA03",
+"terazosin"
+]
+],
+"terbinafine": [
+[
+"D01AE15",
+"terbinafine"
+],
+[
+"D01BA02",
+"terbinafine"
+]
+],
+"terbutaline": [
+[
+"R03AC03",
+"terbutaline"
+],
+[
+"R03CC03",
+"terbutaline"
+],
+[
+"R03CC53",
+"terbutaline, combinations"
+]
+],
+"terfenadine": [
+[
+"R06AX12",
+"terfenadine"
+]
+],
+"teriflunomide": [
+[
+"L04AK02",
+"teriflunomide"
+]
+],
+"teriparatide": [
+[
+"H05AA02",
+"teriparatide"
+]
+],
+"terizidone": [
+[
+"J04AK03",
+"terizidone"
+]
+],
+"terlipressin": [
+[
+"H01BA04",
+"terlipressin"
+]
+],
+"terpin": [],
+"terpin hydrate": [],
+"testosterone": [
+[
+"G03BA03",
+"testosterone"
+],
+[
+"G03EA02",
+"testosterone and estrogen"
+]
+],
+"testosterone phenylpropionate": [],
+"testosterone propionate": [],
+"tetanus immunoglobulin": [
+[
+"J06BB02",
+"tetanus immunoglobulin"
+]
+],
+"tetanus toxoid": [
+[
+"J07AM01",
+"tetanus toxoid"
+],
+[
+"J07AM51",
+"tetanus toxoid, combinations with diphtheria toxoid"
+],
+[
+"J07AM52",
+"tetanus toxoid, combinations with tetanus immunoglobulin"
+]
+],
+"tetrabenazine": [
+[
+"N07XX06",
+"tetrabenazine"
+]
+],
+"tetracaine": [
+[
+"C05AD02",
+"tetracaine"
+],
+[
+"D04AB06",
+"tetracaine"
+],
+[
+"N01BA03",
+"tetracaine"
+],
+[
+"N01BA53",
+"tetracaine, combinations"
+],
+[
+"S01HA03",
+"tetracaine"
+]
+],
+"tetrachlorodecaoxygen anion": [],
+"tetracosactide": [
+[
+"H01AA02",
+"tetracosactide"
+]
+],
+"tetracycline": [
+[
+"A01AB13",
+"tetracycline"
+],
+[
+"D06AA04",
+"tetracycline"
+],
+[
+"J01AA07",
+"tetracycline"
+],
+[
+"J01RA08",
+"tetracycline and oleandomycin"
+],
+[
+"J01RA19",
+"tetracycline and nystatin"
+],
+[
+"S01AA09",
+"tetracycline"
+],
+[
+"S02AA08",
+"tetracycline"
+],
+[
+"S03AA02",
+"tetracycline"
+]
+],
+"tetrahydrozoline": [],
+"thalidomide": [
+[
+"L04AX02",
+"thalidomide"
+]
+],
+"theophylline": [
+[
+"R03DA04",
+"theophylline"
+],
+[
+"R03DA54",
+"theophylline, combinations excl. psycholeptics"
+],
+[
+"R03DA74",
+"theophylline, combinations with psycholeptics"
+],
+[
+"R03DB04",
+"theophylline and adrenergics"
+]
+],
+"thiamine": [
+[
+"A11DA01",
+"thiamine (vit b1)"
+]
+],
+"thiamine mononitrate": [],
+"thiamine nitrate": [],
+"thiamine(vitamin b1)": [],
+"thiamine(vitamin b12)": [],
+"thiocolchicoside": [
+[
+"M03BX05",
+"thiocolchicoside"
+],
+[
+"M03BX55",
+"thiocolchicoside, combinations"
+]
+],
+"thioguanine": [],
+"thiomersal": [
+[
+"D08AK06",
+"thiomersal"
+]
+],
+"thiopental": [
+[
+"N01AF03",
+"thiopental"
+],
+[
+"N05CA19",
+"thiopental"
+]
+],
+"thiopental sodium": [],
+"thioridazine": [
+[
+"N05AC02",
+"thioridazine"
+]
+],
+"thiotepa": [
+[
+"L01AC01",
+"thiotepa"
+]
+],
+"thrombin": [
+[
+"B02BC06",
+"thrombin"
+],
+[
+"B02BD30",
+"thrombin"
+]
+],
+"thymosin alpha": [],
+"thyroxine": [],
+"tiagabine": [
+[
+"N03AG06",
+"tiagabine"
+]
+],
+"tianeptine": [
+[
+"N06AX14",
+"tianeptine"
+]
+],
+"tiapride": [
+[
+"N05AL03",
+"tiapride"
+]
+],
+"tibolone": [
+[
+"G03CX01",
+"tibolone"
+]
+],
+"ticagrelor": [
+[
+"B01AC24",
+"ticagrelor"
+]
+],
+"ticarcillin": [
+[
+"J01CA13",
+"ticarcillin"
+],
+[
+"J01CR03",
+"ticarcillin and beta-lactamase inhibitor"
+]
+],
+"ticlopidine": [
+[
+"B01AC05",
+"ticlopidine"
+]
+],
+"tigecycline": [
+[
+"J01AA12",
+"tigecycline"
+]
+],
+"timolol": [
+[
+"C07AA06",
+"timolol"
+],
+[
+"C07BA06",
+"timolol and thiazides"
+],
+[
+"C07DA06",
+"timolol, thiazides and other diuretics"
+],
+[
+"S01ED01",
+"timolol"
+],
+[
+"S01ED51",
+"timolol, combinations"
+]
+],
+"tinidazole": [
+[
+"G01AF21",
+"tinidazole"
+],
+[
+"J01XD02",
+"tinidazole"
+],
+[
+"P01AB02",
+"tinidazole"
+],
+[
+"P01AB53",
+"tinidazole and diloxanide"
+]
+],
+"tinzaparin": [
+[
+"B01AB10",
+"tinzaparin"
+]
+],
+"tioconazole": [
+[
+"D01AC07",
+"tioconazole"
+],
+[
+"G01AF08",
+"tioconazole"
+]
+],
+"tiotropium": [
+[
+"R03BB04",
+"tiotropium bromide"
+],
+[
+"R03BB54",
+"tiotropium bromide, combinations"
+]
+],
+"tipiracil": [],
+"tirofiban": [
+[
+"B01AC17",
+"tirofiban"
+]
+],
+"tiropramide": [
+[
+"A03AC05",
+"tiropramide"
+]
+],
+"tizanidine": [
+[
+"M03BX02",
+"tizanidine"
+]
+],
+"tobramycin": [
+[
+"J01GB01",
+"tobramycin"
+],
+[
+"S01AA12",
+"tobramycin"
+]
+],
+"tocilizumab": [
+[
+"L04AC07",
+"tocilizumab"
+]
+],
+"tocoferol": [],
+"tocopherol": [
+[
+"A11HA03",
+"tocopherol (vit e)"
+]
+],
+"tofacitinib": [
+[
+"L04AF01",
+"tofacitinib"
+]
+],
+"tofisopam": [
+[
+"N05BA23",
+"tofisopam"
+]
+],
+"tolbutamide": [
+[
+"A10BB03",
+"tolbutamide"
+],
+[
+"V04CA01",
+"tolbutamide"
+]
+],
+"tolfenamic acid": [
+[
+"M01AG02",
+"tolfenamic acid"
+]
+],
+"tolmetin": [
+[
+"M01AB03",
+"tolmetin"
+],
+[
+"M02AA21",
+"tolmetin"
+]
+],
+"tolnaftate": [
+[
+"D01AE18",
+"tolnaftate"
+]
+],
+"tolperisone": [
+[
+"M02AX06",
+"tolperisone"
+],
+[
+"M03BX04",
+"tolperisone"
+]
+],
+"tolterodine": [
+[
+"G04BD07",
+"tolterodine"
+]
+],
+"tolvaptan": [
+[
+"C03XA01",
+"tolvaptan"
+]
+],
+"topiramate": [
+[
+"N03AX11",
+"topiramate"
+]
+],
+"topiroxostat": [],
+"topotecan": [
+[
+"L01CE01",
+"topotecan"
+]
+],
+"torasemide": [
+[
+"C03CA04",
+"torasemide"
+],
+[
+"C03EB03",
+"torasemide and potassium-sparing agents"
+]
+],
+"trabectedin": [
+[
+"L01CX01",
+"trabectedin"
+]
+],
+"tramadol": [
+[
+"N02AJ13",
+"tramadol and paracetamol"
+],
+[
+"N02AJ14",
+"tramadol and dexketoprofen"
+],
+[
+"N02AJ15",
+"tramadol and other non-opioid analgesics"
+],
+[
+"N02AJ16",
+"tramadol and celecoxib"
+],
+[
+"N02AX02",
+"tramadol"
+]
+],
+"trametinib": [
+[
+"L01EE01",
+"trametinib"
+]
+],
+"tramiprosate": [],
+"tranexamic acid": [
+[
+"B02AA02",
+"tranexamic acid"
+]
+],
+"tranylcypromine": [
+[
+"N06AF04",
+"tranylcypromine"
+]
+],
+"trastuzumab": [
+[
+"L01FD01",
+"trastuzumab"
+],
+[
+"L01FD03",
+"trastuzumab emtansine"
+],
+[
+"L01FD04",
+"trastuzumab deruxtecan"
+],
+[
+"L01FD05",
+"trastuzumab duocarmazine"
+]
+],
+"travoprost": [
+[
+"S01EE04",
+"travoprost"
+]
+],
+"trazodone": [
+[
+"N06AX05",
+"trazodone"
+]
+],
+"treosulfan": [
+[
+"L01AB02",
+"treosulfan"
+]
+],
+"tretinoin": [
+[
+"D10AD01",
+"tretinoin"
+],
+[
+"D10AD51",
+"tretinoin, combinations"
+],
+[
+"L01XF01",
+"tretinoin"
+]
+],
+"triamcinolone": [
+[
+"A01AC01",
+"triamcinolone"
+],
+[
+"C05AA12",
+"triamcinolone"
+],
+[
+"D07AB09",
+"triamcinolone"
+],
+[
+"D07BB03",
+"triamcinolone and antiseptics"
+],
+[
+"D07CB01",
+"triamcinolone and antibiotics"
+],
+[
+"D07XB02",
+"triamcinolone"
+],
+[
+"H02AB08",
+"triamcinolone"
+],
+[
+"R01AD11",
+"triamcinolone"
+],
+[
+"R03BA06",
+"triamcinolone"
+],
+[
+"S01BA05",
+"triamcinolone"
+],
+[
+"S02CA04",
+"triamcinolone and antiinfectives"
+]
+],
+"triamcinolone acetonide": [],
+"triamcinolone hexacetonide": [],
+"triamterene": [
+[
+"C03DB02",
+"triamterene"
+]
+],
+"tribasic": [],
+"tribasic calcium phosphate": [],
+"tricholine": [],
+"tricholine citrate": [],
+"triclofos": [
+[
+"N05CM07",
+"triclofos"
+]
+],
+"triclosan": [
+[
+"D08AE04",
+"triclosan"
+],
+[
+"D09AA06",
+"triclosan"
+]
+],
+"trientine": [
+[
+"A16AX12",
+"trientine"
+]
+],
+"trientine hydrochloride": [],
+"trifluoperazine": [
+[
+"N05AB06",
+"trifluoperazine"
+]
+],
+"trifluridine": [
+[
+"L01BC59",
+"trifluridine, combinations"
+],
+[
+"S01AD02",
+"trifluridine"
+]
+],
+"trihexyphenidyl": [
+[
+"N04AA01",
+"trihexyphenidyl"
+]
+],
+"trimebutine": [
+[
+"A03AA05",
+"trimebutine"
+]
+],
+"trimetazidine": [
+[
+"C01EB15",
+"trimetazidine"
+]
+],
+"trimethoprim": [
+[
+"J01EA01",
+"trimethoprim"
+]
+],
+"trimethoprim combinations": [],
+"trimipramine": [
+[
+"N06AA06",
+"trimipramine"
+]
+],
+"trioxasalen": [],
+"triprolidine": [
+[
+"R06AX07",
+"triprolidine"
+]
+],
+"triptorelin": [
+[
+"L02AE04",
+"triptorelin"
+]
+],
+"trithioparamethoxy phenylpropene": [],
+"triticum vulgare extract": [],
+"tropicamide": [
+[
+"S01FA06",
+"tropicamide"
+],
+[
+"S01FA56",
+"tropicamide, combinations"
+]
+],
+"trospium": [
+[
+"A03DA06",
+"trospium and analgesics"
+],
+[
+"G04BD09",
+"trospium"
+]
+],
+"troxerutin": [
+[
+"C05CA04",
+"troxerutin"
+],
+[
+"C05CA54",
+"troxerutin, combinations"
+]
+],
+"troxipide": [
+[
+"A02BX11",
+"troxipide"
+]
+],
+"trypan blue": [
+[
+"S01KX02",
+"trypan blue"
+]
+],
+"trypsin": [
+[
+"B06AA07",
+"trypsin"
+],
+[
+"D03BA01",
+"trypsin"
+],
+[
+"M09AB52",
+"trypsin, combinations"
+]
+],
+"trypsin chymotrypsin": [],
+"tulobuterol": [
+[
+"R03AC11",
+"tulobuterol"
+],
+[
+"R03CC11",
+"tulobuterol"
+]
+],
+"types 16 and 18": [],
+"types 6, 11, 16, and 18": [],
+"udenafil": [
+[
+"G04BE11",
+"udenafil"
+]
+],
+"ulinastatin": [
+[
+"B02AB05",
+"ulinastatin"
+]
+],
+"ulipristal": [
+[
+"G03AD02",
+"ulipristal"
+],
+[
+"G03XB02",
+"ulipristal"
+]
+],
+"ulipristal acetate": [],
+"umeclidinium": [
+[
+"R03BB07",
+"umeclidinium bromide"
+]
+],
+"uniflexin": [],
+"unii-98f8y85b6w": [],
+"univestin": [],
+"uracil": [],
+"urea": [],
+"urofollitropin": [
+[
+"G03GA04",
+"urofollitropin"
+]
+],
+"urokinase": [
+[
+"B01AD04",
+"urokinase"
+]
+],
+"ursodeoxycholic acid": [
+[
+"A05AA02",
+"ursodeoxycholic acid"
+]
+],
+"ursodeoxycholic acid/ursodiol": [],
+"ursodiol": [],
+"vaccine": [],
+"valacyclovir": [],
+"valdecoxib": [
+[
+"M01AH03",
+"valdecoxib"
+]
+],
+"valethamate": [
+[
+"A03AX14",
+"valethamate"
+]
+],
+"valganciclovir": [
+[
+"J05AB14",
+"valganciclovir"
+]
+],
+"valproate": [],
+"valproate sodium": [],
+"valproic acid": [
+[
+"N03AG01",
+"valproic acid"
+]
+],
+"valsartan": [
+[
+"C09CA03",
+"valsartan"
+],
+[
+"C09DA03",
+"valsartan and diuretics"
+],
+[
+"C09DB01",
+"valsartan and amlodipine"
+],
+[
+"C09DB08",
+"valsartan and lercanidipine"
+],
+[
+"C09DX01",
+"valsartan, amlodipine and hydrochlorothiazide"
+],
+[
+"C09DX02",
+"valsartan and aliskiren"
+],
+[
+"C09DX04",
+"valsartan and sacubitril"
+],
+[
+"C09DX05",
+"valsartan and nebivolol"
+]
+],
+"vancomycin": [
+[
+"A07AA09",
+"vancomycin"
+],
+[
+"J01XA01",
+"vancomycin"
+],
+[
+"S01AA28",
+"vancomycin"
+]
+],
+"vandetanib": [
+[
+"L01EX04",
+"vandetanib"
+]
+],
+"vardenafil": [
+[
+"G04BE09",
+"vardenafil"
+]
+],
+"varenicline": [
+[
+"N07BA03",
+"varenicline"
+],
+[
+"S01XA28",
+"varenicline"
+]
+],
+"varicella vaccine (live) attenuated": [],
+"varicella vaccine attenuated": [],
+"vasopressin": [
+[
+"H01BA01",
+"vasopressin (argipressin)"
+]
+],
+"vecuronium": [
+[
+"M03AC03",
+"vecuronium"
+]
+],
+"velpatasvir": [],
+"venlafaxine": [
+[
+"N06AX16",
+"venlafaxine"
+]
+],
+"verapamil": [
+[
+"C08DA01",
+"verapamil"
+],
+[
+"C08DA51",
+"verapamil, combinations"
+]
+],
+"vericiguat": [
+[
+"C01DX22",
+"vericiguat"
+]
+],
+"verteporfin": [
+[
+"S01LA01",
+"verteporfin"
+]
+],
+"vi capsular polysaccharide of salmonella typhi": [],
+"vigabatrin": [
+[
+"N03AG04",
+"vigabatrin"
+]
+],
+"vilanterol": [
+[
+"R03AK10",
+"vilanterol and fluticasone furoate"
+],
+[
+"R03AL03",
+"vilanterol and umeclidinium bromide"
+],
+[
+"R03AL08",
+"vilanterol, umeclidinium bromide and fluticasone furoate"
+]
+],
+"vilazodone": [
+[
+"N06AX24",
+"vilazodone"
+]
+],
+"vildagliptin": [
+[
+"A10BH02",
+"vildagliptin"
+]
+],
+"vinblastine": [
+[
+"L01CA01",
+"vinblastine"
+]
+],
+"vincristine": [
+[
+"L01CA02",
+"vincristine"
+]
+],
+"vinorelbine": [
+[
+"L01CA04",
+"vinorelbine"
+]
+],
+"vinpocetine": [
+[
+"N06BX18",
+"vinpocetine"
+]
+],
+"vitamin a": [
+[
+"V04CB01",
+"vitamin a concentrates"
+]
+],
+"vitamin b": [],
+"vitamin b1": [],
+"vitamin b12": [],
+"vitamin b2": [],
+"vitamin b3": [],
+"vitamin b3(nicotinic acid)": [],
+"vitamin b6": [],
+"vitamin b6 (pyridoxine)": [],
+"vitamin c": [],
+"vitamin d": [],
+"vitamin d3": [],
+"vitamin e": [],
+"vitamin k": [],
+"voglibose": [
+[
+"A10BF03",
+"voglibose"
+]
+],
+"voriconazole": [
+[
+"J02AC03",
+"voriconazole"
+]
+],
+"vortioxetine": [
+[
+"N06AX26",
+"vortioxetine"
+]
+],
+"warfarin": [
+[
+"B01AA03",
+"warfarin"
+]
+],
+"white mineral oil": [],
+"whole virion, inactivated corona virus vaccine": [],
+"xantinol nicotinate": [
+[
+"C04AD02",
+"xantinol nicotinate"
+]
+],
+"xipamide": [
+[
+"C03BA10",
+"xipamide"
+]
+],
+"xylitol": [],
+"xylometazoline": [
+[
+"R01AA07",
+"xylometazoline"
+],
+[
+"R01AB06",
+"xylometazoline"
+],
+[
+"S01GA03",
+"xylometazoline"
+],
+[
+"S01GA53",
+"xylometazoline, combinations"
+]
+],
+"yellow fever virus": [],
+"yellow fever virus (live, attenuated)": [],
+"zafirlukast": [
+[
+"R03DC01",
+"zafirlukast"
+]
+],
+"zaleplon": [
+[
+"N05CF03",
+"zaleplon"
+]
+],
+"zaltoprofen": [],
+"zidovudine": [
+[
+"J05AF01",
+"zidovudine"
+],
+[
+"J05AR01",
+"zidovudine and lamivudine"
+],
+[
+"J05AR04",
+"zidovudine, lamivudine and abacavir"
+],
+[
+"J05AR05",
+"zidovudine, lamivudine and nevirapine"
+]
+],
+"zileuton": [],
+"zinc": [
+[
+"A12CB01",
+"zinc sulfate"
+],
+[
+"A12CB02",
+"zinc gluconate"
+],
+[
+"A12CB03",
+"zinc protein complex"
+],
+[
+"A12CB04",
+"zinc orotate"
+],
+[
+"A16AX05",
+"zinc acetate"
+],
+[
+"B05XA12",
+"zinc chloride"
+],
+[
+"B05XA18",
+"zinc sulfate"
+],
+[
+"C05AX04",
+"zinc preparations"
+],
+[
+"D09AB01",
+"zinc bandage without supplements"
+],
+[
+"D09AB02",
+"zinc bandage with supplements"
+],
+[
+"S01AX03",
+"zinc compounds"
+]
+],
+"zinc acetate": [
+[
+"A16AX05",
+"zinc acetate"
+]
+],
+"zinc bisglycinate": [],
+"zinc carnosine": [],
+"zinc chloride": [
+[
+"B05XA12",
+"zinc chloride"
+]
+],
+"zinc gluconate": [
+[
+"A12CB02",
+"zinc gluconate"
+]
+],
+"zinc glycinate": [],
+"zinc oxide": [],
+"zinc pyrithione": [],
+"zinc sulfate": [
+[
+"A12CB01",
+"zinc sulfate"
+],
+[
+"B05XA18",
+"zinc sulfate"
+]
+],
+"zinc sulfate monohydrate": [],
+"zinc sulphate monohydrate": [],
+"ziprasidone": [
+[
+"N05AE04",
+"ziprasidone"
+]
+],
+"zoledronic acid": [
+[
+"M05BA08",
+"zoledronic acid"
+],
+[
+"M05BB08",
+"zoledronic acid, calcium and colecalciferol, sequential"
+]
+],
+"zolmitriptan": [
+[
+"N02CC03",
+"zolmitriptan"
+]
+],
+"zolpidem": [
+[
+"N05CF02",
+"zolpidem"
+]
+],
+"zonisamide": [
+[
+"N03AX15",
+"zonisamide"
+]
+],
+"zopiclone": [
+[
+"N05CF01",
+"zopiclone"
+]
+],
+"zotepine": [
+[
+"N05AX11",
+"zotepine"
+]
+],
+"zuclopenthixol": [
+[
+"N05AF05",
+"zuclopenthixol"
+]
+]
+}

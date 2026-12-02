@@ -1,0 +1,19 @@
+{
+ "doi": "10.3390/coatings15070742",
+ "title": "Sustainable Use of Expired Metoprolol as Corrosion Inhibitor for Carbon Steel in Saline Solution",
+ "journal": "Coatings",
+ "year": 2025,
+ "authors": [
+  "Dan, Mircea Laurențiu",
+  "Rudenko, Nataliia",
+  "Vaszilcsin, Cristian George",
+  "Dima, George-Daniel"
+ ],
+ "type": "journal-article",
+ "abstract": "The current paper examines the sustainable possibility for recycling unused or expired Metoprolol (MET), a benzodiazepine derivative, as an effective corrosion inhibitor for carbon steel in saline solutions. Repurposing expired medicinal drugs aligns with green chemistry concepts and supports circular economy initiatives by reducing pharmaceutical waste and averting the production of new synthetic inhibitors. The technical benefit of recycling expired MET drugs pertains to the elimination of costs associated with organic inhibitor manufacturing and the decrease in disposal expenses for the expired medication. A combination of electrochemical techniques (potentiodynamic polarization and electrochemical impedance spectroscopy) and quantum chemical calculations was employed to evaluate the inhibitory mechanism and efficacy of MET. At a concentration of 10−3 M, MET reduced the corrosion current density from 19.38 to 5.97 μA cm−2, achieving a maximum IE of 69.1%. Adsorption Gibbs free energy, determined using different adsorption isotherms, revealed that interactions between metal atoms and MET adsorbed molecules have a chemical character with a ∆Goads value of −50.7 kJ·mol−1. Furthermore, quantum chemistry calculations indicate that the investigated drug, owing to its molecular structure (EHOMO = −9.12 eV, ELUMO = 0.21 eV, µ = 3.95 D), possesses the capacity to establish an adsorption layer on the metal surface, thereby impeding the diffusion of molecules and ions involved in the overall corrosion process. The results obtained using the different techniques were in good agreement and highlighted the effectiveness of MET in the corrosion inhibition of carbon steel.",
+ "abstract_source": "crossref",
+ "pmid": null,
+ "is_oa": true,
+ "crossref_status": 200,
+ "oa_url": "https://www.mdpi.com/2079-6412/15/7/742/pdf?version=1750583574"
+}

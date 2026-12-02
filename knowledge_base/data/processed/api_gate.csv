@@ -1,0 +1,1717 @@
+api_name_raw,api_name_clean,pubchem_cid,atc_codes,n_products,gate_class,gate_rule,gate_source
+paracetamol,paracetamol,1983,N02BE01,17585,pass,,
+aceclofenac,aceclofenac,71771,M01AB16;M02AA25,9126,pass,,
+domperidone,domperidone,3151,A03FA03,9019,pass,,
+cefixime,cefixime,5362065,J01DD08,9000,antimicrobial,ATC J01: antibacterials for systemic use,https://www.who.int/publications/i/item/9789241509763
+ofloxacin,ofloxacin,4583,J01MA01;S01AE01;S02AA16,8799,antimicrobial,ATC J01: antibacterials for systemic use,https://www.who.int/publications/i/item/9789241509763
+clavulanic acid,clavulanic acid,5280980,,8559,antimicrobial,name rule: beta-lactamase inhibitor (J01C combinations),https://atcddd.fhi.no/atc_ddd_index/
+amoxycillin,amoxicillin,33613,J01CA04,8552,antimicrobial,ATC J01: antibacterials for systemic use,https://www.who.int/publications/i/item/9789241509763
+metformin,metformin,4091,A10BA02,7885,pass,,
+rabeprazole,rabeprazole,5029,A02BC04,7350,pass,,
+levocetirizine,levocetirizine,1549000,R06AE09,6207,pass,,
+ceftriaxone,ceftriaxone,5479530,J01DD04,6185,antimicrobial,ATC J01: antibacterials for systemic use,https://www.who.int/publications/i/item/9789241509763
+cefpodoxime proxetil,cefpodoxime proxetil,6526396,J01DD13,6099,antimicrobial,ATC J01: antibacterials for systemic use,https://www.who.int/publications/i/item/9789241509763
+diclofenac,diclofenac,3033,D11AX18;M01AB05;M02AA15;S01BC03,6047,pass,,
+pantoprazole,pantoprazole,4679,A02BC02,5909,pass,,
+azithromycin,azithromycin,447043,J01FA10;S01AA26,5558,antimicrobial,ATC J01: antibacterials for systemic use,https://www.who.int/publications/i/item/9789241509763
+glimepiride,glimepiride,3476,A10BB12,5308,pass,,
+montelukast,montelukast,5281040,R03DC03,4925,pass,,
+telmisartan,telmisartan,65999,C09CA07,4328,pass,,
+methylcobalamin,mecobalamin,10898559,B03BA05,4047,pass,,
+chlorpheniramine maleate,chlorphenamine maleate,6433151,R06AB04,3920,pass,,
+sulbactam,sulbactam,130313,J01CG01,3858,antimicrobial,ATC J01: antibacterials for systemic use,https://www.who.int/publications/i/item/9789241509763
+ambroxol,ambroxol,2132,R02AD05;R05CB06,3463,pass,,
+nimesulide,nimesulide,4495,M01AX17;M02AA26,3392,pass,,
+ornidazole,ornidazole,28061,G01AF06;J01XD03;P01AB03,3356,antimicrobial,ATC G01: gynecological anti-infectives,https://www.who.int/publications/i/item/9789241509763
+cefuroxime,cefuroxime,5479529,J01DC02;S01AA27,3267,antimicrobial,ATC J01: antibacterials for systemic use,https://www.who.int/publications/i/item/9789241509763
+amlodipine,amlodipine,2162,C08CA01,2833,pass,,
+mefenamic acid,mefenamic acid,4044,M01AG01,2695,pass,,
+itraconazole,itraconazole,55283,J02AC02,2639,antimicrobial,ATC J02: antimycotics for systemic use,https://www.who.int/publications/i/item/9789241509763
+pregabalin,pregabalin,5486971,N02BF02,2614,pass,,
+ondansetron,ondansetron,4595,A04AA01,2528,pass,,
+rosuvastatin,rosuvastatin,446157,C10AA07,2524,pass,,
+atorvastatin,atorvastatin,60823,C10AA05,2503,pass,,
+omeprazole,omeprazole,4594,A02BC01,2403,pass,,
+guaifenesin,guaifenesin,3516,R05CA03,2362,pass,,
+levofloxacin,levofloxacin,149096,J01MA12;S01AE05,2350,antimicrobial,ATC J01: antibacterials for systemic use,https://www.who.int/publications/i/item/9789241509763
+deflazacort,deflazacort,189821,H02AB13,2135,hormone,ATC H: systemic hormonal preparations (excl. sex hormones and insulins),https://atcddd.fhi.no/atc_ddd_index/
+thiocolchicoside,thiocolchicoside,9915886,M03BX05,2131,pass,,
+tazobactum,tazobactam,123630,J01CG02,2113,antimicrobial,ATC J01: antibacterials for systemic use,https://www.who.int/publications/i/item/9789241509763
+etoricoxib,etoricoxib,123619,M01AH05,2003,pass,,
+phenylephrine,phenylephrine,6041,C01CA06;C05AX06;R01AA04;R01AB01;R01BA03;S01FB01;S01GA05,1923,pass,,
+ciprofloxacin,ciprofloxacin,2764,J01MA02;S01AE03;S02AA15;S03AA07,1874,antimicrobial,ATC J01: antibacterials for systemic use,https://www.who.int/publications/i/item/9789241509763
+serratiopeptidase,serratiopeptidase,171666295,,1867,biologic,name rule: enzyme (protein),https://atcddd.fhi.no/atc_ddd_index/
+amikacin,amikacin,37768,D06AX12;J01GB06;S01AA21,1809,antimicrobial,ATC D06: antibiotics and chemotherapeutics for dermatological use,https://www.who.int/publications/i/item/9789241509763
+levosulpiride,levosulpiride,688272,N05AL07,1760,pass,,
+cetirizine,cetirizine,2678,R06AE07;S01GX12,1663,pass,,
+hydrochlorothiazide,hydrochlorothiazide,3639,C03AA03,1643,pass,,
+metoprolol succinate,metoprolol succinate,62937,C07AB02,1606,pass,,
+clonazepam,clonazepam,2802,N03AE01,1602,controlled,ATC N03AE: benzodiazepine antiepileptics (clonazepam),https://dor.gov.in/narcotic-drugs-and-psychotropic-substances
+fexofenadine,fexofenadine,3348,R06AX26,1559,pass,,
+fluconazole,fluconazole,3365,D01AC15;J02AC01,1537,antimicrobial,ATC D01: antifungals for dermatological use,https://www.who.int/publications/i/item/9789241509763
+lactobacillus,lactobacillus,,G01AX14,1492,antimicrobial,ATC G01: gynecological anti-infectives,https://www.who.int/publications/i/item/9789241509763
+nandrolone decanoate,nandrolone decanoate,9677,A14AB01;S01XA11,1478,hormone,ATC A14: anabolic agents for systemic use,https://atcddd.fhi.no/atc_ddd_index/
+escitalopram oxalate,escitalopram oxalate,146571,N06AB10,1467,pass,,
+gabapentin,gabapentin,3446,N02BF01,1386,pass,,
+tramadol,tramadol,33741,N02AX02,1385,controlled,ATC N02A: opioids,https://dor.gov.in/narcotic-drugs-and-psychotropic-substances
+albendazole,albendazole,2082,P02CA03,1363,antimicrobial,ATC P02: anthelmintics,https://www.who.int/publications/i/item/9789241509763
+cefoperazone,cefoperazone,44187,J01DD12,1353,antimicrobial,ATC J01: antibacterials for systemic use,https://www.who.int/publications/i/item/9789241509763
+esomeprazole,esomeprazole,9568614,A02BC05,1324,pass,,
+drotaverine,drotaverine,1712095,A03AD02,1258,pass,,
+methylprednisolone,methylprednisolone,6741,D07AA01;D10AA02;H02AB04,1254,hormone,ATC H: systemic hormonal preparations (excl. sex hormones and insulins),https://atcddd.fhi.no/atc_ddd_index/
+clobetasol,clobetasol,5311051,D07AD01;S01BA17,1217,pass,,
+nortriptyline,nortriptyline,4543,N06AA10,1180,pass,,
+meropenem,meropenem,441130,J01DH02,1154,antimicrobial,ATC J01: antibacterials for systemic use,https://www.who.int/publications/i/item/9789241509763
+dicyclomine,dicycloverine,3042,A03AA07,1153,pass,,
+ketoconazole,ketoconazole,47576,D01AC08;G01AF11;H02CA03;J02AB02,1146,antimicrobial,ATC D01: antifungals for dermatological use,https://www.who.int/publications/i/item/9789241509763
+cyproheptadine,cyproheptadine,2913,R06AX02,1123,pass,,
+voglibose,voglibose,444020,A10BF03,1101,pass,,
+levosalbutamol,levosalbutamol,,,1095,unclassified,no WHO ATC code and no name rule,
+olmesartan medoxomil,olmesartan medoxomil,130881,C09CA08,1090,pass,,
+luliconazole,luliconazole,3003141,D01AC18,1068,antimicrobial,ATC D01: antifungals for dermatological use,https://www.who.int/publications/i/item/9789241509763
+bromhexine,bromhexine,2442,R05CB02,1058,pass,,
+trypsin,trypsin,,B06AA07;D03BA01,1044,biologic,name rule: enzyme (protein),https://atcddd.fhi.no/atc_ddd_index/
+tinidazole,tinidazole,5479,G01AF21;J01XD02;P01AB02,1044,antimicrobial,ATC G01: gynecological anti-infectives,https://www.who.int/publications/i/item/9789241509763
+chlorzoxazone,chlorzoxazone,2733,M03BB03,1039,pass,,
+progesterone (natural micronized),progesterone (natural micronized),5994,G03DA04,1024,hormone,ATC G03: sex hormones and modulators of the genital system,https://www.cdc.gov/niosh/docs/2025-103/
+bromelain,bromelain,,,1023,biologic,name rule: enzyme (protein),https://atcddd.fhi.no/atc_ddd_index/
+betahistine,betahistine,2366,N07CA01,1010,pass,,
+aspirin,aspirin,2244,A01AD05;B01AC06;N02BA01,1009,pass,,
+terbinafine,terbinafine,1549008,D01AE15;D01BA02,1002,antimicrobial,ATC D01: antifungals for dermatological use,https://www.who.int/publications/i/item/9789241509763
+alprazolam,alprazolam,2118,N05BA12,978,controlled,ATC N05BA: benzodiazepine anxiolytics,https://dor.gov.in/narcotic-drugs-and-psychotropic-substances
+moxifloxacin,moxifloxacin,152946,J01MA14;S01AE07,975,antimicrobial,ATC J01: antibacterials for systemic use,https://www.who.int/publications/i/item/9789241509763
+clotrimazole,clotrimazole,2812,A01AB18;D01AC01;G01AF02,936,antimicrobial,ATC A01AB: anti-infectives for local oral treatment,https://www.who.int/publications/i/item/9789241509763
+clindamycin,clindamycin,446598,D10AF01;G01AA10;J01FF01,934,antimicrobial,ATC D10AF: anti-infectives for acne,https://www.who.int/publications/i/item/9789241509763
+piperacillin,piperacillin,43672,J01CA12,934,antimicrobial,ATC J01: antibacterials for systemic use,https://www.who.int/publications/i/item/9789241509763
+tricholine citrate,tricholine citrate,11024,,923,unclassified,no WHO ATC code and no name rule,
+vitamin b6 (pyridoxine),vitamin b6 (pyridoxine),,A11HA02,918,pass,,
+cilnidipine,cilnidipine,5282138,C08CA14,915,pass,,
+caffeine,caffeine,2519,D11AX26;N06BC01,911,pass,,
+tranexamic acid,tranexamic acid,5526,B02AA02,888,pass,,
+teneligliptin,teneligliptin,11949652,A10BH08,876,pass,,
+metronidazole,metronidazole,4173,A01AB17;D06BX01;G01AF01;J01XD01;P01AB01,872,antimicrobial,ATC A01AB: anti-infectives for local oral treatment,https://www.who.int/publications/i/item/9789241509763
+beclometasone,beclometasone,20469,A07EA07;D07AC15;R01AD01;R03BA01,862,pass,,
+olanzapine,olanzapine,135398745,N05AH03,856,pass,,
+vildagliptin,vildagliptin,6918537,A10BH02,848,pass,,
+losartan,losartan,3961,C09CA01,825,pass,,
+sucralfate,sucralfate,,A02BX02,822,pass,,
+atenolol,atenolol,2249,C07AB03,821,pass,,
+gliclazide,gliclazide,3475,A10BB09,815,pass,,
+ursodeoxycholic acid,ursodeoxycholic acid,31401,A05AA02,814,pass,,
+piracetam,piracetam,4843,N06BX03,797,pass,,
+simethicone,simethicone,6433516,,778,unclassified,no WHO ATC code and no name rule,
+febuxostat,febuxostat,134018,M04AA03,771,pass,,
+mometasone,mometasone,441335,D07AC13;D07XC03;R01AD09;R03BA07,764,pass,,
+citicoline,citicoline,13804,N06BX06,749,pass,,
+ivermectin,ivermectin,,D11AX22;P02CF01,748,antimicrobial,ATC P02: anthelmintics,https://www.who.int/publications/i/item/9789241509763
+clopidogrel,clopidogrel,60606,B01AC04,745,pass,,
+cloxacillin,cloxacillin,6098,J01CF02,744,antimicrobial,ATC J01: antibacterials for systemic use,https://www.who.int/publications/i/item/9789241509763
+propranolol,propranolol,4946,C07AA05,728,pass,,
+diacerein,diacerein,26248,M01AX21,722,pass,,
+ramipril,ramipril,5362129,C09AA05,714,pass,,
+chlorthalidone,chlorthalidone,2732,C03BA04,701,pass,,
+ceftazidime,ceftazidime,5481173,J01DD02,697,antimicrobial,ATC J01: antibacterials for systemic use,https://www.who.int/publications/i/item/9789241509763
+oxetacaine,oxetacaine,4621,C05AD06,687,pass,,
+fenofibrate,fenofibrate,3339,C10AB05,676,pass,,
+magaldrate,magaldrate,122706784,A02AD02,665,pass,,
+cefalexin,cefalexin,27447,J01DB01,636,antimicrobial,ATC J01: antibacterials for systemic use,https://www.who.int/publications/i/item/9789241509763
+amitriptyline,amitriptyline,2160,N06AA09,631,pass,,
+linezolid,linezolid,441401,J01XX08,625,antimicrobial,ATC J01: antibacterials for systemic use,https://www.who.int/publications/i/item/9789241509763
+dextromethorphan hydrobromide,dextromethorphan hydrobromide,5464025,R05DA09,621,pass,,
+acebrophylline,acebrophylline,176595,,618,unclassified,no WHO ATC code and no name rule,
+cefadroxil,cefadroxil,47965,J01DB05,612,antimicrobial,ATC J01: antibacterials for systemic use,https://www.who.int/publications/i/item/9789241509763
+roxithromycin,roxithromycin,6915744,J01FA06,611,antimicrobial,ATC J01: antibacterials for systemic use,https://www.who.int/publications/i/item/9789241509763
+dexamethasone,dexamethasone,5743,A01AC02;C05AA09;D07AB19;D07XB05;D10AA03;H02AB02;R01AD03;S01BA01;S01CB01;S02BA06;S03BA01,584,hormone,ATC H: systemic hormonal preparations (excl. sex hormones and insulins),https://atcddd.fhi.no/atc_ddd_index/
+levetiracetam,levetiracetam,5284583,N03AX14,579,pass,,
+chlordiazepoxide,chlordiazepoxide,2712,N05BA02,578,controlled,ATC N05BA: benzodiazepine anxiolytics,https://dor.gov.in/narcotic-drugs-and-psychotropic-substances
+dapagliflozin,dapagliflozin,9887712,A10BK01,577,pass,,
+doxylamine,doxylamine,3162,R06AA09,575,pass,,
+ampicillin,ampicillin,6249,J01CA01;S01AA19,565,antimicrobial,ATC J01: antibacterials for systemic use,https://www.who.int/publications/i/item/9789241509763
+dicloxacillin,dicloxacillin,18381,J01CF01,551,antimicrobial,ATC J01: antibacterials for systemic use,https://www.who.int/publications/i/item/9789241509763
+norfloxacin,norfloxacin,4539,J01MA06;S01AE02,530,antimicrobial,ATC J01: antibacterials for systemic use,https://www.who.int/publications/i/item/9789241509763
+artesunate,artesunate,6917864,P01BE03,525,antimicrobial,"ATC P01: antiprotozoals (incl. nitroimidazoles, antimalarials)",https://www.who.int/publications/i/item/9789241509763
+risperidone,risperidone,5073,N05AX08,524,pass,,
+salicylic acid,salicylic acid,338,D01AE12;S01BC08,521,antimicrobial,ATC D01: antifungals for dermatological use,https://www.who.int/publications/i/item/9789241509763
+divalproex,divalproex sodium,23663956,N03AG01,520,pass,,
+etizolam,etizolam,3307,N05BA19,512,controlled,ATC N05BA: benzodiazepine anxiolytics,https://dor.gov.in/narcotic-drugs-and-psychotropic-substances
+ibuprofen,ibuprofen,3672,C01EB16;G02CC01;M01AE01;M02AA13;R02AX02,510,pass,,
+neomycin,neomycin,8378,A01AB08;A07AA01;B05CA09;D06AX04;D09AA01;J01GB05;R01AX08;R02AB01;S01AA03;S01AA07;S02AA07;S03AA01,509,antimicrobial,ATC A01AB: anti-infectives for local oral treatment,https://www.who.int/publications/i/item/9789241509763
+povidone iodine,povidone iodine,410087,D08AG02;D09AA09;D11AC06;G01AX11;R02AA15;S01AX18,495,antimicrobial,ATC G01: gynecological anti-infectives,https://www.who.int/publications/i/item/9789241509763
+trihexyphenidyl,trihexyphenidyl,5572,N04AA01,489,pass,,
+flunarizine,flunarizine,941361,N07CA03,478,pass,,
+fluoxetine,fluoxetine,3386,N06AB03,476,pass,,
+lornoxicam,lornoxicam,54690031,M01AC05,475,pass,,
+gatifloxacin,gatifloxacin,5379,J01MA16;S01AE06,457,antimicrobial,ATC J01: antibacterials for systemic use,https://www.who.int/publications/i/item/9789241509763
+sildenafil,sildenafil,135398744,G04BE03,447,pass,,
+carboxymethylcellulose,carboxymethylcellulose,,,440,unclassified,no WHO ATC code and no name rule,
+torasemide,torasemide,41781,C03CA04,436,pass,,
+tamsulosin,tamsulosin,129211,G04CA02,434,pass,,
+hydroxyzine,hydroxyzine,3658,N05BB01,432,pass,,
+cinnarizine,cinnarizine,1547484,N07CA02,429,pass,,
+paroxetine,paroxetine,43815,N06AB05,428,pass,,
+terbutaline,terbutaline,5403,R03AC03;R03CC03,427,pass,,
+lidocaine,lidocaine,3676,C01BB01;C05AD01;D04AB01;N01BB02;R02AD02;S01HA07;S02DA01,426,pass,,
+itopride,itopride,3792,A03FA07,424,pass,,
+betamethasone,betamethasone,9782,A07EA04;C05AA05;D07AC01;D07XC01;H02AB01;R01AD06;R03BA04;S01BA06;S01CB04;S02BA07;S03BA03,423,hormone,ATC H: systemic hormonal preparations (excl. sex hormones and insulins),https://atcddd.fhi.no/atc_ddd_index/
+ranitidine,ranitidine,3001055,A02BA02,421,pass,,
+doxycycline,doxycycline,54671203,A01AB22;J01AA02,421,antimicrobial,ATC A01AB: anti-infectives for local oral treatment,https://www.who.int/publications/i/item/9789241509763
+isotretinoin,isotretinoin,5282379,D10AD04;D10BA01,420,pass,,
+ethamsylate,etamsylate,17506,B02BX01,420,pass,,
+ketorolac,ketorolac,3826,M01AB15;S01BC05,418,pass,,
+sodium valproate,valproate sodium,16760703,N03AG01,411,pass,,
+lumefantrine,lumefantrine,6437380,,407,unclassified,no WHO ATC code and no name rule,
+sertraline,sertraline,68617,N06AB06,402,pass,,
+miconazole,miconazole,4189,A01AB09;A07AC01;D01AC02;G01AF04;J02AB01;S02AA13,399,antimicrobial,ATC A01AB: anti-infectives for local oral treatment,https://www.who.int/publications/i/item/9789241509763
+gentamicin,gentamicin,3467,D06AX07;J01GB03;S01AA11;S02AA14;S03AA06,399,antimicrobial,ATC D06: antibiotics and chemotherapeutics for dermatological use,https://www.who.int/publications/i/item/9789241509763
+iron sucrose,iron sucrose,,,397,unclassified,no WHO ATC code and no name rule,
+diphenhydramine,diphenhydramine,3100,D04AA32;R06AA02,397,pass,,
+duloxetine,duloxetine,60835,N06AX21,392,pass,,
+artemether,artemether,68911,P01BE02,389,antimicrobial,"ATC P01: antiprotozoals (incl. nitroimidazoles, antimalarials)",https://www.who.int/publications/i/item/9789241509763
+alpha-beta arteether,alpha-beta arteether,,,387,unclassified,no WHO ATC code and no name rule,
+chloramphenicol,chloramphenicol,5959,D06AX02;D10AF03;G01AA05;J01BA01;S01AA01;S02AA01;S03AA08,384,antimicrobial,ATC D06: antibiotics and chemotherapeutics for dermatological use,https://www.who.int/publications/i/item/9789241509763
+permethrin,permethrin,40326,P03AC04,383,antimicrobial,ATC P03: ectoparasiticides,https://www.who.int/publications/i/item/9789241509763
+quetiapine,quetiapine,5002,N05AH04,380,pass,,
+amisulpride,amisulpride,2159,N05AL05,373,pass,,
+minoxidil,minoxidil,4201,C02DC01;D11AX01,372,pass,,
+dutasteride,dutasteride,6918296,G04CB02,369,pass,,
+progesterone,progesterone,5994,G03DA04,369,hormone,ATC G03: sex hormones and modulators of the genital system,https://www.cdc.gov/niosh/docs/2025-103/
+tacrolimus,tacrolimus,445643,D11AH01;L04AD02,363,cytotoxic,ATC L04: immunosuppressants,https://www.cdc.gov/niosh/docs/2025-103/
+vitamin d3,cholecalciferol,5280795,A11CC05,361,pass,,
+glucosamine,glucosamine,439213,M01AX05,357,pass,,
+isoniazid,isoniazid,3767,J04AC01,355,antimicrobial,ATC J04: antimycobacterials,https://www.who.int/publications/i/item/9789241509763
+pioglitazone,pioglitazone,4829,A10BG03,351,pass,,
+thyroxine,levothyroxine sodium,5819,H03AA01,347,hormone,ATC H: systemic hormonal preparations (excl. sex hormones and insulins),https://atcddd.fhi.no/atc_ddd_index/
+hydroquinone,hydroquinone,785,D11AX11,346,pass,,
+clarithromycin,clarithromycin,84029,J01FA09,343,antimicrobial,ATC J01: antibacterials for systemic use,https://www.who.int/publications/i/item/9789241509763
+fluticasone propionate,fluticasone propionate,444036,D07AC17;R01AD08;R03BA05,342,pass,,
+tobramycin,tobramycin,36294,J01GB01;S01AA12,338,antimicrobial,ATC J01: antibacterials for systemic use,https://www.who.int/publications/i/item/9789241509763
+doxofylline,doxofylline,50942,R03DA11,337,pass,,
+cefotaxime,cefotaxime,5742673,J01DD01,337,antimicrobial,ATC J01: antibacterials for systemic use,https://www.who.int/publications/i/item/9789241509763
+acyclovir,acyclovir,135398513,D06BB03;J05AB01;S01AD03,334,antimicrobial,ATC D06: antibiotics and chemotherapeutics for dermatological use,https://www.who.int/publications/i/item/9789241509763
+lactulose,lactulose,11333,A06AD11,332,pass,,
+cefepime,cefepime,5479537,J01DE01,332,antimicrobial,ATC J01: antibacterials for systemic use,https://www.who.int/publications/i/item/9789241509763
+rifaximin,rifaximin,6436173,A07AA11;D06AX11,330,antimicrobial,ATC A07A: intestinal anti-infectives,https://www.who.int/publications/i/item/9789241509763
+piroxicam,piroxicam,54676228,M01AC01;M02AA07;S01BC06,326,pass,,
+acetylcysteine,acetylcysteine,12035,R05CB01;S01XA08;V03AB23,320,pass,,
+phenylpropanolamine,phenylpropanolamine,10297,R01BA01,315,pass,,
+fusidic acid,fusidic acid,3000226,D06AX01;D09AA02;J01XC01;S01AA13,312,antimicrobial,ATC D06: antibiotics and chemotherapeutics for dermatological use,https://www.who.int/publications/i/item/9789241509763
+salbutamol,salbutamol,2083,R03AC02;R03CC02,306,pass,,
+formoterol,formoterol,3410,R03AC13;R03CC15,304,pass,,
+sitagliptin,sitagliptin,4369359,A10BH01,304,pass,,
+rifampicin,rifampin,135398735,J04AB02,304,antimicrobial,ATC J04: antimycobacterials,https://www.who.int/publications/i/item/9789241509763
+disodium hydrogen citrate,disodium hydrogen citrate,8950,A09AB04,302,biologic,ATC A09A: digestives incl. enzymes,https://atcddd.fhi.no/atc_ddd_index/
+prednisolone,prednisolone,5755,A01AC04;A07EA01;C05AA04;D07AA03;D07XA02;H02AB06;R01AD02;S01BA04;S01CB02;S02BA03;S03BA02,301,hormone,ATC H: systemic hormonal preparations (excl. sex hormones and insulins),https://atcddd.fhi.no/atc_ddd_index/
+glucosamine sulfate potassium chloride,glucosamine sulfate potassium chloride,76965765,M01AX05,299,pass,,
+lansoprazole,lansoprazole,3883,A02BC03,289,pass,,
+valproic acid,valproic acid,3121,N03AG01,284,pass,,
+chlorhexidine gluconate,chlorhexidine gluconate,9552081,A01AB03;B05CA02;D08AC02;D09AA12;R02AA05;S01AX09;S02AA09;S03AA04,282,antimicrobial,ATC A01AB: anti-infectives for local oral treatment,https://www.who.int/publications/i/item/9789241509763
+aluminium hydroxide,aluminium hydroxide,10176082,A02AB01,276,pass,,
+sparfloxacin,sparfloxacin,60464,J01MA09,276,antimicrobial,ATC J01: antibacterials for systemic use,https://www.who.int/publications/i/item/9789241509763
+paracetamol/acetaminophen,paracetamol/acetaminophen,1983,N02BE01,275,pass,,
+oxcarbazepine,oxcarbazepine,34312,N03AF02,273,pass,,
+sodium picosulfate,sodium picosulfate,68654,A06AB08,270,pass,,
+ammonium chloride,ammonium chloride,25517,B05XA04;G04BA01,268,pass,,
+niacinamide,niacinamide,936,A11HA01,260,pass,,
+haloperidol,haloperidol,3559,N05AD01,259,pass,,
+budesonide,budesonide,5281004,A07EA06;D07AC09;R01AD05;R03BA02,257,pass,,
+nebivolol,nebivolol,71301,C07AB12,256,pass,,
+hydrocortisone,hydrocortisone,5754,A01AC03;A07EA02;C05AA01;D07AA02;D07XA01;H02AB09;S01BA02;S01CB03;S02BA01,255,hormone,ATC H: systemic hormonal preparations (excl. sex hormones and insulins),https://atcddd.fhi.no/atc_ddd_index/
+isoxsuprine,isoxsuprine,11779629,C04AA01,254,pass,,
+mupirocin,mupirocin,446596,D06AX09;R01AX06,254,antimicrobial,ATC D06: antibiotics and chemotherapeutics for dermatological use,https://www.who.int/publications/i/item/9789241509763
+hydroxyprogesterone,hydroxyprogesterone,6238,G03DA03,253,hormone,ATC G03: sex hormones and modulators of the genital system,https://www.cdc.gov/niosh/docs/2025-103/
+folic acid,folic acid,135398658,B03BB01;V04CX02,249,pass,,
+aripiprazole,aripiprazole,60795,N05AX12,245,pass,,
+bilastine,bilastine,185460,R06AX29;S01GX13,243,pass,,
+etodolac,etodolac,3308,M01AB08,243,pass,,
+flupenthixol,flupentixol,53627486,N05AF01,242,pass,,
+zinc pyrithione,zinc pyrithione,26041,D11AX12,241,pass,,
+lorazepam,lorazepam,3958,N05BA06,240,controlled,ATC N05BA: benzodiazepine anxiolytics,https://dor.gov.in/narcotic-drugs-and-psychotropic-substances
+norethisterone,norethisterone,6230,G03AC01;G03DC02,239,hormone,ATC G03: sex hormones and modulators of the genital system,https://www.cdc.gov/niosh/docs/2025-103/
+xylometazoline,xylometazoline,5709,R01AA07;R01AB06;S01GA03,232,pass,,
+silodosin,silodosin,5312125,G04CA04,232,pass,,
+tadalafil,tadalafil,110635,G04BE08,231,pass,,
+nitroglycerin,nitroglycerin,4510,C01DA02;C05AE01,229,pass,,
+sodium chloride,sodium chloride,5234,A12CA01;B05CB01;B05XA03;S01XA03,221,pass,,
+timolol,timolol,33624,C07AA06;S01ED01,220,pass,,
+adapalene,adapalene,60164,D10AD03,220,pass,,
+enoxaparin,enoxaparin,,B01AB05,219,biologic,ATC B01AB: heparin group,https://atcddd.fhi.no/atc_ddd_index/
+codeine,codeine,5284371,R05DA04,217,controlled,ATC R05DA04: codeine,https://dor.gov.in/narcotic-drugs-and-psychotropic-substances
+trypsin chymotrypsin,trypsin chymotrypsin,,,217,biologic,name rule: enzyme (protein),https://atcddd.fhi.no/atc_ddd_index/
+finasteride,finasteride,57363,D11AX10;G04CB01,215,pass,,
+trifluoperazine,trifluoperazine,5566,N05AB06,214,pass,,
+clomiphene,clomifene,1548955,G03GB02,212,hormone,ATC G03: sex hormones and modulators of the genital system,https://www.cdc.gov/niosh/docs/2025-103/
+clobazam,clobazam,2789,N05BA09,210,controlled,ATC N05BA: benzodiazepine anxiolytics,https://dor.gov.in/narcotic-drugs-and-psychotropic-substances
+arteether,arteether,3000469,P01BE04,208,antimicrobial,"ATC P01: antiprotozoals (incl. nitroimidazoles, antimalarials)",https://www.who.int/publications/i/item/9789241509763
+l-ornithine l-aspartate,l-ornithine l-aspartate,10220941,,208,unclassified,no WHO ATC code and no name rule,
+zolpidem,zolpidem,5732,N05CF02,208,controlled,ATC N05CF: benzodiazepine-related hypnotics (Z-drugs),https://dor.gov.in/narcotic-drugs-and-psychotropic-substances
+carvedilol,carvedilol,2585,C07AG02,207,pass,,
+quinine,quinine,3034034,P01BC01,205,antimicrobial,"ATC P01: antiprotozoals (incl. nitroimidazoles, antimalarials)",https://www.who.int/publications/i/item/9789241509763
+tolperisone,tolperisone,5511,M02AX06;M03BX04,203,pass,,
+tizanidine,tizanidine,5487,M03BX02,201,pass,,
+mirtazapine,mirtazapine,4205,N06AX11,199,pass,,
+desloratadine,desloratadine,124087,R06AX27,198,pass,,
+nicotinamide,nicotinamide,936,A11HA01,193,pass,,
+methotrexate,methotrexate,126941,L01BA01;L04AX03,193,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+imipenem,imipenem,104838,,189,antimicrobial,ATC (WHO combination entry) J01: antibacterials for systemic use,https://www.who.int/publications/i/item/9789241509763
+cilastatin,cilastatin,6435415,,188,unclassified,no WHO ATC code and no name rule,
+pseudoephedrine,pseudoephedrine,7028,R01BA02,187,pass,,
+glibenclamide,glyburide,3488,A10BB01,186,pass,,
+loratadine,loratadine,3957,R06AX13,186,pass,,
+flavoxate,flavoxate,3354,G04BD02,186,pass,,
+olopatadine,olopatadine,5281071,R01AC08;S01GX09,183,pass,,
+diazepam,diazepam,3016,N05BA01,182,controlled,ATC N05BA: benzodiazepine anxiolytics,https://dor.gov.in/narcotic-drugs-and-psychotropic-substances
+cetrimide,cetrimide,,D08AJ04;D11AC01,182,pass,,
+naproxen,naproxen,156391,G02CC02;M01AE02;M02AA12,182,pass,,
+ezetimibe,ezetimibe,150311,C10AX09,181,pass,,
+pancreatin,pancreatin,,,181,biologic,name rule: enzyme (protein),https://atcddd.fhi.no/atc_ddd_index/
+enalapril,enalapril,5388962,C09AA02,179,pass,,
+baclofen,baclofen,2284,M03BX01,175,pass,,
+letrozole,letrozole,3902,L02BG04,175,hormone,ATC L02: endocrine therapy (antineoplastic),https://www.cdc.gov/niosh/docs/2025-103/
+linseed oil,linseed oil,,,174,unclassified,no WHO ATC code and no name rule,
+lisinopril,lisinopril,5362119,C09AA03,173,pass,,
+recombinant human erythropoietin alfa,recombinant human erythropoietin alfa,,,173,biologic,name rule: biologic product,https://atcddd.fhi.no/atc_ddd_index/
+carbamazepine,carbamazepine,2554,N03AF01,172,pass,,
+lamotrigine,lamotrigine,3878,N03AX09,172,pass,,
+colistimethate sodium,colistimethate sodium,44585614,,171,unclassified,no WHO ATC code and no name rule,
+tapentadol,tapentadol,9838022,N02AX06,171,controlled,ATC N02A: opioids,https://dor.gov.in/narcotic-drugs-and-psychotropic-substances
+bisoprolol,bisoprolol,2405,C07AB07,171,pass,,
+loteprednol etabonate,loteprednol etabonate,444025,S01BA14,170,pass,,
+ethinyl estradiol,ethinyl estradiol,5991,G03CA01;L02AA03,169,hormone,ATC G03: sex hormones and modulators of the genital system,https://www.cdc.gov/niosh/docs/2025-103/
+promethazine,promethazine,4927,D04AA10;R06AD02,169,pass,,
+imipramine,imipramine,3696,N06AA02,168,pass,,
+clozapine,clozapine,135398737,N05AH02,166,pass,,
+hydroxypropylmethylcellulose,hydroxypropylmethylcellulose,57503849,,165,unclassified,no WHO ATC code and no name rule,
+allopurinol,allopurinol,135401907,M04AA01,165,pass,,
+desvenlafaxine,desvenlafaxine,125017,N06AX23,165,pass,,
+tretinoin,tretinoin,444795,D10AD01;L01XF01,160,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+human chorionic gonadotropin (hcg),human chorionic gonadotropin (hcg),,,158,biologic,name rule: biologic product,https://atcddd.fhi.no/atc_ddd_index/
+faropenem,faropenem,65894,J01DI03,158,antimicrobial,ATC J01: antibacterials for systemic use,https://www.who.int/publications/i/item/9789241509763
+sulfamethoxazole,sulfamethoxazole,5329,J01EC01,158,antimicrobial,ATC J01: antibacterials for systemic use,https://www.who.int/publications/i/item/9789241509763
+isosorbide mononitrate,isosorbide mononitrate,27661,C01DA14,158,pass,,
+triamcinolone,triamcinolone,31307,A01AC01;C05AA12;D07AB09;D07XB02;H02AB08;R01AD11;R03BA06;S01BA05,157,hormone,ATC H: systemic hormonal preparations (excl. sex hormones and insulins),https://atcddd.fhi.no/atc_ddd_index/
+trimethoprim,trimethoprim,5578,J01EA01,155,antimicrobial,ATC J01: antibacterials for systemic use,https://www.who.int/publications/i/item/9789241509763
+dimethicone,dimeticone,,P03AX05,154,antimicrobial,ATC P03: ectoparasiticides,https://www.who.int/publications/i/item/9789241509763
+dosulepin,dosulepin,5284550,N06AA16,154,pass,,
+racecadotril,racecadotril,107751,A07XA04,154,pass,,
+rivaroxaban,rivaroxaban,9875401,B01AF01,154,pass,,
+liquid paraffin,liquid paraffin,,A06AA01,154,pass,,
+levo-carnitine,levocarnitine,,A16AA01,153,pass,,
+theophylline,theophylline,2153,R03DA04,151,pass,,
+clidinium,clidinium,2784,,150,pass,,
+diltiazem,diltiazem,39186,C05AE03;C08DB01,147,pass,,
+paclitaxel,paclitaxel,36314,L01CD01,147,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+erythromycin,erythromycin,12560,D10AF02;J01FA01;S01AA17,146,antimicrobial,ATC D10AF: anti-infectives for acne,https://www.who.int/publications/i/item/9789241509763
+chloroquine,chloroquine,2719,P01BA01,146,antimicrobial,"ATC P01: antiprotozoals (incl. nitroimidazoles, antimalarials)",https://www.who.int/publications/i/item/9789241509763
+pyrazinamide,pyrazinamide,1046,J04AK01,145,antimicrobial,ATC J04: antimycobacterials,https://www.who.int/publications/i/item/9789241509763
+nitrofurantoin,nitrofurantoin,6604200,J01XE01,144,antimicrobial,ATC J01: antibacterials for systemic use,https://www.who.int/publications/i/item/9789241509763
+spironolactone,spironolactone,5833,C03DA01,143,pass,,
+topiramate,topiramate,5284627,N03AX11,142,pass,,
+diclofenac diethylamine,diclofenac diethylamine,115087,D11AX18;M01AB05;M02AA15;S01BC03,141,pass,,
+sevelamer,sevelamer,,V03AE02,140,pass,,
+vancomycin,vancomycin,14969,A07AA09;J01XA01;S01AA28,138,antimicrobial,ATC A07A: intestinal anti-infectives,https://www.who.int/publications/i/item/9789241509763
+repaglinide,repaglinide,65981,A10BX02,138,pass,,
+alpha lipoic acid,alpha lipoic acid,864,A16AX01,138,pass,,
+benidipine,benidipine,656668,C08CA15,138,pass,,
+orlistat,orlistat,3034010,A08AB01,136,pass,,
+azilsartan medoxomil,azilsartan medoxomil,135409642,C09CA09,136,pass,,
+donepezil,donepezil,3152,N06DA02,134,pass,,
+docetaxel,docetaxel,148124,L01CD02,133,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+melitracen,melitracen,25382,N06AA14,133,pass,,
+chlorpromazine,chlorpromazine,2726,N05AA01,133,pass,,
+phenytoin,phenytoin,1775,N03AB02,132,pass,,
+sodium hyaluronate,sodium hyaluronate,,,130,unclassified,no WHO ATC code and no name rule,
+brivaracetam,brivaracetam,9837243,N03AX23,130,pass,,
+halobetasol,halobetasol,5311167,D07AC21,129,pass,,
+benzoyl peroxide,benzoyl peroxide,7187,D10AE01,128,pass,,
+silymarin,silymarin,5213,A05BA03,128,pass,,
+sodium bicarbonate,sodium bicarbonate,516892,B05CB04;B05XA02,125,pass,,
+nitazoxanide,nitazoxanide,41684,P01AX11,125,antimicrobial,"ATC P01: antiprotozoals (incl. nitroimidazoles, antimalarials)",https://www.who.int/publications/i/item/9789241509763
+ethambutol,ethambutol,14052,J04AK02,124,antimicrobial,ATC J04: antimycobacterials,https://www.who.int/publications/i/item/9789241509763
+nicorandil,nicorandil,47528,C01DX16,123,pass,,
+rofecoxib,rofecoxib,5090,M01AH02,123,pass,,
+teicoplanin,teicoplanin,133065662,J01XA02,123,antimicrobial,ATC J01: antibacterials for systemic use,https://www.who.int/publications/i/item/9789241509763
+venlafaxine,venlafaxine,5656,N06AX16,122,pass,,
+fluorometholone,fluorometholone,9878,C05AA06;D07AB06;D07XB04;D10AA01;S01BA07;S01CB05,121,pass,,
+sertaconazole,sertaconazole,65863,D01AC14;G01AF19,121,antimicrobial,ATC D01: antifungals for dermatological use,https://www.who.int/publications/i/item/9789241509763
+dapoxetine,dapoxetine,71353,G04BX14,118,pass,,
+fluvoxamine,fluvoxamine,5324346,N06AB08,116,pass,,
+ivabradine,ivabradine,132999,C01EB17,115,pass,,
+lindane,lindane,727,P03AB02,115,antimicrobial,ATC P03: ectoparasiticides,https://www.who.int/publications/i/item/9789241509763
+nepafenac,nepafenac,151075,S01BC10,115,pass,,
+ebastine,ebastine,3191,R06AX22,114,pass,,
+flupirtine,flupirtine,53276,N02BG07,114,pass,,
+lithium carbonate,lithium carbonate,11125,N05AN01,114,pass,,
+nifedipine,nifedipine,4485,C08CA05,113,pass,,
+coenzyme q10,coenzyme q10,5281915,C01EB09,112,pass,,
+temozolomide,temozolomide,5394,L01AX03,112,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+gemcitabine,gemcitabine,60750,L01BC05,112,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+salmeterol,salmeterol,5152,R03AC12,110,pass,,
+lactitol,lactitol,157355,A06AD12,109,pass,,
+lamivudine,lamivudine,60825,J05AF05,109,antimicrobial,ATC J05: antivirals for systemic use,https://www.who.int/publications/i/item/9789241509763
+famotidine,famotidine,5702160,A02BA03,108,pass,,
+misoprostol,misoprostol,5282381,A02BB01;G02AD06,108,hormone,ATC G02AD: prostaglandins (uterotonic),https://www.cdc.gov/niosh/docs/2025-103/
+calcitriol,calcitriol,5280453,A11CC04;D05AX03,108,pass,,
+fluocinolone acetonide,fluocinolone acetonide,6215,C05AA10;D07AC04;S01BA15;S02BA08,105,pass,,
+amorolfine,amorolfine,54260,D01AE16,105,antimicrobial,ATC D01: antifungals for dermatological use,https://www.who.int/publications/i/item/9789241509763
+brimonidine,brimonidine,2435,D11AX21;S01EA05;S01GA07,104,pass,,
+hydroxychloroquine,hydroxychloroquine,3652,P01BA02,104,antimicrobial,"ATC P01: antiprotozoals (incl. nitroimidazoles, antimalarials)",https://www.who.int/publications/i/item/9789241509763
+mifepristone,mifepristone,55245,G03XB01,103,hormone,ATC G03: sex hormones and modulators of the genital system,https://www.cdc.gov/niosh/docs/2025-103/
+nitrazepam,nitrazepam,4506,N05CD02,102,controlled,ATC N05CD: benzodiazepine hypnotics,https://dor.gov.in/narcotic-drugs-and-psychotropic-substances
+clomipramine,clomipramine,2801,N06AA04,100,pass,,
+thiamine(vitamin b1),thiamine(vitamin b1),,A11DA01,100,pass,,
+mebeverine,mebeverine,4031,A03AA04,100,pass,,
+oxaliplatin,oxaliplatin,9887053,L01XA03,99,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+naphazoline,naphazoline,4436,R01AA08;R01AB02;S01GA01,98,pass,,
+heparin,heparin,,B01AB01;C05BA03;S01XA14,98,biologic,ATC B01AB: heparin group,https://atcddd.fhi.no/atc_ddd_index/
+ciclosporin,ciclosporin,5284373,L04AD01;S01XA18,98,cytotoxic,ATC L04: immunosuppressants,https://www.cdc.gov/niosh/docs/2025-103/
+prochlorperazine,prochlorperazine,4917,N05AB04,98,pass,,
+lacosamide,lacosamide,219078,N03AX18,98,pass,,
+metoclopramide,metoclopramide,4168,A03FA01,98,pass,,
+glipizide,glipizide,3478,A10BB07,97,pass,,
+estradiol,estradiol,5757,G03CA03,95,hormone,ATC G03: sex hormones and modulators of the genital system,https://www.cdc.gov/niosh/docs/2025-103/
+loperamide,loperamide,3955,A07DA03,94,pass,,
+lactic acid bacillus,lactic acid bacillus,,,94,biologic,name rule: live microorganism (probiotic),https://atcddd.fhi.no/atc_ddd_index/
+calcium dobesilate,calcium dobesilate,29963,C05BX01,92,pass,,
+triamcinolone acetonide,triamcinolone acetonide,6436,A01AC01;C05AA12;D07AB09;D07XB02;H02AB08;R01AD11;R03BA06;S01BA05,92,hormone,ATC H: systemic hormonal preparations (excl. sex hormones and insulins),https://atcddd.fhi.no/atc_ddd_index/
+melatonin,melatonin,896,N05CH01,92,pass,,
+rutoside,rutoside,5280805,C05CA01,91,pass,,
+s-amlodipine,s-amlodipine,9822750,C08CA17,89,pass,,
+colistin sulphate,colistin sulfate,71457944,A07AA10;J01XB01,88,antimicrobial,ATC A07A: intestinal anti-infectives,https://www.who.int/publications/i/item/9789241509763
+labetalol,labetalol,3869,C07AG01,87,pass,,
+solifenacin,solifenacin,154059,G04BD08,87,pass,,
+magnesium,magnesium,5462224,A12CC30,87,pass,,
+benzocaine,benzocaine,2337,C05AD03;D04AB04;N01BA05;R02AD01,87,pass,,
+mesalazine,mesalazine,4075,A07EC02,86,pass,,
+acarbose,acarbose,9811704,A10BF01,86,pass,,
+sodium citrate,sodium citrate,6224,A09AB04;B05CB02,86,biologic,ATC A09A: digestives incl. enzymes,https://atcddd.fhi.no/atc_ddd_index/
+trimetazidine,trimetazidine,21109,C01EB15,85,pass,,
+minocycline,minocycline,54675783,A01AB23;D10AF07;J01AA08,85,antimicrobial,ATC A01AB: anti-infectives for local oral treatment,https://www.who.int/publications/i/item/9789241509763
+calcium,calcium,5460341,A12AA20,85,pass,,
+medroxyprogesterone acetate,medroxyprogesterone acetate,6279,G03AC06;G03DA02;L02AB02,84,hormone,ATC G03: sex hormones and modulators of the genital system,https://www.cdc.gov/niosh/docs/2025-103/
+favipiravir,favipiravir,492405,J05AX27,84,antimicrobial,ATC J05: antivirals for systemic use,https://www.who.int/publications/i/item/9789241509763
+mycophenolate mofetil,mycophenolate mofetil,5281078,,83,unclassified,no WHO ATC code and no name rule,
+voriconazole,voriconazole,71616,J02AC03,83,antimicrobial,ATC J02: antimycotics for systemic use,https://www.who.int/publications/i/item/9789241509763
+menthol,menthol,1254,,83,unclassified,no WHO ATC code and no name rule,
+menotrophin,menotrophin,,,83,unclassified,no WHO ATC code and no name rule,
+tigecycline,tigecycline,54686904,J01AA12,82,antimicrobial,ATC J01: antibacterials for systemic use,https://www.who.int/publications/i/item/9789241509763
+etofylline,etofylline,1892,,82,unclassified,no WHO ATC code and no name rule,
+simvastatin,simvastatin,54454,C10AA01,81,pass,,
+polyethylene glycol,polyethylene glycol,,,80,unclassified,no WHO ATC code and no name rule,
+valsartan,valsartan,60846,C09CA03,80,pass,,
+ranolazine,ranolazine,56959,C01EB18,80,pass,,
+ispaghula,ispaghula,,A06AC01,80,pass,,
+citalopram,citalopram,2771,N06AB04,79,pass,,
+methylergometrine,methylergometrine,8226,G02AB01,79,pass,,
+thioridazine,thioridazine,5452,N05AC02,79,pass,,
+valdecoxib,valdecoxib,119607,M01AH03,79,pass,,
+memantine,memantine,4054,N06DX01,79,pass,,
+imatinib mesylate,imatinib mesylate,123596,L01EA01,77,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+ilaprazole,ilaprazole,214351,A02BC11,77,pass,,
+griseofulvin,griseofulvin,441140,D01AA08;D01BA01,77,antimicrobial,ATC D01: antifungals for dermatological use,https://www.who.int/publications/i/item/9789241509763
+granisetron,granisetron,5284566,A04AA02,77,pass,,
+chlorbutol,chlorbutol,5977,A04AD04,77,pass,,
+sultamicillin tosilate,sultamicillin tosilate,444021,J01CR04,76,antimicrobial,ATC J01: antibacterials for systemic use,https://www.who.int/publications/i/item/9789241509763
+diethylcarbamazine,diethylcarbamazine,3052,P02CB02,75,antimicrobial,ATC P02: anthelmintics,https://www.who.int/publications/i/item/9789241509763
+epirubicin,epirubicin,41867,L01DB03,74,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+choline salicylate,choline salicylate,54686350,N02BA03,73,pass,,
+cerebroprotein hydrolysate,cerebroprotein hydrolysate,,,73,unclassified,no WHO ATC code and no name rule,
+flurbiprofen,flurbiprofen,3394,M01AE09;M02AA19;R02AX01;S01BC04,72,pass,,
+cefaclor,cefaclor,51039,J01DC04,72,antimicrobial,ATC J01: antibacterials for systemic use,https://www.who.int/publications/i/item/9789241509763
+propylene glycol,propylene glycol,1030,,72,unclassified,no WHO ATC code and no name rule,
+ipratropium,ipratropium,657309,R01AX03;R03BB01,72,pass,,
+dabigatran etexilate,dabigatran etexilate,135565674,B01AE07,72,pass,,
+mirabegron,mirabegron,9865528,G04BD12,72,pass,,
+dehydroepiandrosterone (micronized),dehydroepiandrosterone (micronized),,,71,unclassified,no WHO ATC code and no name rule,
+pramipexole,pramipexole,119570,N04BC05,71,pass,,
+doxorubicin (plain),doxorubicin (plain),,L01DB01,71,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+alfuzosin,alfuzosin,2092,G04CA01,70,pass,,
+furazolidone,furazolidone,5323714,G01AX06,70,antimicrobial,ATC G01: gynecological anti-infectives,https://www.who.int/publications/i/item/9789241509763
+aztreonam,aztreonam,5742832,J01DF01,69,antimicrobial,ATC J01: antibacterials for systemic use,https://www.who.int/publications/i/item/9789241509763
+cefdinir,cefdinir,6915944,J01DD15,69,antimicrobial,ATC J01: antibacterials for systemic use,https://www.who.int/publications/i/item/9789241509763
+atropine,atropine,174174,A03BA01;S01FA01,69,pass,,
+leflunomide,leflunomide,3899,L04AK01,69,cytotoxic,ATC L04: immunosuppressants,https://www.cdc.gov/niosh/docs/2025-103/
+urofollitropin,urofollitropin,73759969,G03GA04,68,hormone,ATC G03: sex hormones and modulators of the genital system,https://www.cdc.gov/niosh/docs/2025-103/
+phenobarbitone,phenobarbitone,4763,N03AA02,68,controlled,ATC N03AA: barbiturates,https://dor.gov.in/narcotic-drugs-and-psychotropic-substances
+calcium carbonate,calcium carbonate,10112,A02AC01;A12AA04,68,pass,,
+netilmicin,netilmicin,441306,J01GB07;S01AA23,68,antimicrobial,ATC J01: antibacterials for systemic use,https://www.who.int/publications/i/item/9789241509763
+metoprolol tartrate,metoprolol tartrate,441308,C07AB02,68,pass,,
+iron,iron,23925,,67,pass,,
+carboplatin,carboplatin,426756,L01XA02,67,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+tenofovir disoproxil fumarate,tenofovir disoproxil fumarate,6398764,J05AF07,67,antimicrobial,ATC J05: antivirals for systemic use,https://www.who.int/publications/i/item/9789241509763
+glycerin,glycerin,753,A06AG04;A06AX01,67,pass,,
+dexchlorpheniramine,dexchlorpheniramine,33036,R06AB02,66,pass,,
+bromfenac,bromfenac,60726,S01BC11,66,pass,,
+leuprolide,leuprolide,657181,L02AE02,66,hormone,ATC L02: endocrine therapy (antineoplastic),https://www.cdc.gov/niosh/docs/2025-103/
+travoprost,travoprost,5282226,S01EE04,65,pass,,
+levamisole,levamisole,26879,P02CE01,65,antimicrobial,ATC P02: anthelmintics,https://www.who.int/publications/i/item/9789241509763
+fluticasone furoate,fluticasone furoate,9854489,R01AD12;R03BA09,65,pass,,
+furosemide,furosemide,3440,C03CA01,65,pass,,
+potassium clavulanate,potassium clavulanate,23665591,,65,antimicrobial,name rule: beta-lactamase inhibitor (J01C combinations),https://atcddd.fhi.no/atc_ddd_index/
+mosapride,mosapride,119584,A03FA09,65,pass,,
+allylestrenol,allylestrenol,235905,G03DC01,64,hormone,ATC G03: sex hormones and modulators of the genital system,https://www.cdc.gov/niosh/docs/2025-103/
+levonorgestrel,levonorgestrel,13109,G03AC03;G03AD01,64,hormone,ATC G03: sex hormones and modulators of the genital system,https://www.cdc.gov/niosh/docs/2025-103/
+indapamide,indapamide,3702,C03BA11,64,pass,,
+eberconazole,eberconazole,72051,D01AC17,64,antimicrobial,ATC D01: antifungals for dermatological use,https://www.who.int/publications/i/item/9789241509763
+recombinant follicle stimulating hormone,recombinant follicle stimulating hormone,,,62,biologic,name rule: biologic product,https://atcddd.fhi.no/atc_ddd_index/
+dimenhydrinate,dimenhydrinate,10660,R06AA11,62,pass,,
+indomethacin,indomethacin,3715,C01EB03;M01AB01;M02AA23;S01BC01,61,pass,,
+prazosin,prazosin,4893,C02CA01,60,pass,,
+tropicamide,tropicamide,5593,S01FA06,60,pass,,
+capecitabine,capecitabine,60953,L01BC06,60,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+lenalidomide,lenalidomide,216326,L04AX04,60,cytotoxic,ATC L04: immunosuppressants,https://www.cdc.gov/niosh/docs/2025-103/
+lincomycin,lincomycin,3000540,J01FF02,59,antimicrobial,ATC J01: antibacterials for systemic use,https://www.who.int/publications/i/item/9789241509763
+darbepoetin alfa,darbepoetin alfa,,B03XA02,59,biologic,ATC B03XA: erythropoiesis stimulants,https://atcddd.fhi.no/atc_ddd_index/
+triprolidine,triprolidine,5282443,R06AX07,59,pass,,
+mycophenolate sodium,mycophenolate sodium,23665584,L04AA06,59,cytotoxic,ATC L04: immunosuppressants,https://www.cdc.gov/niosh/docs/2025-103/
+alpha ketoanalogue,alpha ketoanalogue,,,58,unclassified,no WHO ATC code and no name rule,
+prucalopride,prucalopride,3052762,A06AX05,58,pass,,
+diloxanide,diloxanide,11367,P01AC01,58,antimicrobial,"ATC P01: antiprotozoals (incl. nitroimidazoles, antimalarials)",https://www.who.int/publications/i/item/9789241509763
+azelastine,azelastine,2267,R01AC03;R06AX19;S01GX07,58,pass,,
+trioxasalen,trioxasalen,,,58,unclassified,no WHO ATC code and no name rule,
+taurine,taurine,1123,,57,unclassified,no WHO ATC code and no name rule,
+cisapride,cisapride,6917698,A03FA02,57,pass,,
+tiotropium,tiotropium,5487427,R03BB04,57,pass,,
+potassium citrate,potassium citrate,2735208,A09AB04;A12BA02,57,biologic,ATC A09A: digestives incl. enzymes,https://atcddd.fhi.no/atc_ddd_index/
+ginkgo biloba,ginkgo biloba,,,57,unclassified,no WHO ATC code and no name rule,
+tetracycline,tetracycline,54675776,A01AB13;D06AA04;J01AA07;S01AA09;S02AA08;S03AA02,57,antimicrobial,ATC A01AB: anti-infectives for local oral treatment,https://www.who.int/publications/i/item/9789241509763
+cyclophosphamide,cyclophosphamide,2907,L01AA01,57,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+eperisone,eperisone,3236,M03BX09,57,pass,,
+myo-inositol,myo-inositol,892,,56,unclassified,no WHO ATC code and no name rule,
+polymyxin b,polymyxin b,,A07AA05;J01XB02;S01AA18;S02AA11;S03AA03,56,antimicrobial,ATC A07A: intestinal anti-infectives,https://www.who.int/publications/i/item/9789241509763
+procyclidine,procyclidine,4919,N04AA04,56,pass,,
+octreotide acetate,octreotide acetate,155804637,H01CB02,56,hormone,ATC H: systemic hormonal preparations (excl. sex hormones and insulins),https://atcddd.fhi.no/atc_ddd_index/
+azathioprine,azathioprine,2265,L04AX01,56,cytotoxic,ATC L04: immunosuppressants,https://www.cdc.gov/niosh/docs/2025-103/
+ferrous ascorbate,ferrous ascorbate,86763295,A11GA01;B03AA10;G01AD03;S01XA15,55,antimicrobial,ATC G01: gynecological anti-infectives,https://www.who.int/publications/i/item/9789241509763
+metaxalone,metaxalone,15459,,55,unclassified,no WHO ATC code and no name rule,
+prasugrel,prasugrel,6918456,B01AC22,54,pass,,
+gefitinib,gefitinib,123631,L01EB01,54,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+oxychloro complex,oxychloro complex,,,54,unclassified,no WHO ATC code and no name rule,
+zoledronic acid,zoledronic acid,68740,M05BA08,54,pass,,
+ticagrelor,ticagrelor,9871419,B01AC24,54,pass,,
+sulphadoxine,sulfadoxine,17134,,53,unclassified,no WHO ATC code and no name rule,
+terlipressin,terlipressin,72081,H01BA04,53,hormone,ATC H: systemic hormonal preparations (excl. sex hormones and insulins),https://atcddd.fhi.no/atc_ddd_index/
+human insulin/soluble insulin,human insulin/soluble insulin,118984375,A10AB01;A10AC01;A10AD01;A10AE01;A10AF01,52,biologic,ATC A10A: insulins and analogues,https://atcddd.fhi.no/atc_ddd_index/
+abiraterone acetate,abiraterone acetate,9821849,L02BX03,52,hormone,ATC L02: endocrine therapy (antineoplastic),https://www.cdc.gov/niosh/docs/2025-103/
+insulin isophane/nph,insulin isophane/nph,24839622,,52,biologic,name rule: biologic product,https://atcddd.fhi.no/atc_ddd_index/
+milk of magnesia,milk of magnesia,73981,A02AA04;G04BX01,51,pass,,
+disulfiram,disulfiram,3117,N07BB01;P03AA04,51,antimicrobial,ATC P03: ectoparasiticides,https://www.who.int/publications/i/item/9789241509763
+bortezomib,bortezomib,387447,L01XG01,51,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+caspofungin,caspofungin,16119814,J02AX04,51,antimicrobial,ATC J02: antimycotics for systemic use,https://www.who.int/publications/i/item/9789241509763
+sorbitol,sorbitol,5780,A06AD18;A06AG07;B05CX02;V04CC01,50,pass,,
+oxymetazoline,oxymetazoline,4636,D11AX27;R01AA05;R01AB07;S01GA04,50,pass,,
+azelaic acid,azelaic acid,2266,D10AX03,49,pass,,
+fosfomycin,fosfomycin,446987,J01XX01;S02AA17,49,antimicrobial,ATC J01: antibacterials for systemic use,https://www.who.int/publications/i/item/9789241509763
+dienogest,dienogest,68861,G03DB08,49,hormone,ATC G03: sex hormones and modulators of the genital system,https://www.cdc.gov/niosh/docs/2025-103/
+dorzolamide,dorzolamide,5284549,S01EC03,49,pass,,
+tetanus toxoid,tetanus toxoid,,J07AM01,49,biologic,ATC J07: vaccines,https://atcddd.fhi.no/atc_ddd_index/
+glycopyrrolate,glycopyrrolate,11693,A03AB02;D11AA01;R03BB06,49,pass,,
+doxepin,doxepin,3158,D04AX01;N06AA12,48,pass,,
+l-methyl folate,l-methyl folate,135398561,,48,unclassified,no WHO ATC code and no name rule,
+anastrozole,anastrozole,2187,L02BG03,48,hormone,ATC L02: endocrine therapy (antineoplastic),https://www.cdc.gov/niosh/docs/2025-103/
+testosterone,testosterone,6013,G03BA03,48,hormone,ATC G03: sex hormones and modulators of the genital system,https://www.cdc.gov/niosh/docs/2025-103/
+cisplatin,cisplatin,5702198,L01XA01,48,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+nadifloxacin,nadifloxacin,4410,D10AF05,47,antimicrobial,ATC D10AF: anti-infectives for acne,https://www.who.int/publications/i/item/9789241509763
+celecoxib,celecoxib,2662,L01XX33;M01AH01,47,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+tolterodine,tolterodine,443879,G04BD07,47,pass,,
+glutathione,glutathione,124886,V03AB32,47,pass,,
+ciclopirox,ciclopirox,2749,D01AE14;G01AX12,46,antimicrobial,ATC D01: antifungals for dermatological use,https://www.who.int/publications/i/item/9789241509763
+tamoxifen,tamoxifen,2733526,L02BA01,46,hormone,ATC L02: endocrine therapy (antineoplastic),https://www.cdc.gov/niosh/docs/2025-103/
+stavudine,stavudine,18283,J05AF04,46,antimicrobial,ATC J05: antivirals for systemic use,https://www.who.int/publications/i/item/9789241509763
+danazol,danazol,28417,G03XA01,46,hormone,ATC G03: sex hormones and modulators of the genital system,https://www.cdc.gov/niosh/docs/2025-103/
+atomoxetine,atomoxetine,54841,N06BA09,46,controlled,ATC N06BA: centrally acting sympathomimetics,https://dor.gov.in/narcotic-drugs-and-psychotropic-substances
+cinitapride,cinitapride,68867,A03FA08,45,pass,,
+citric acid,citric acid,311,A09AB04,45,biologic,ATC A09A: digestives incl. enzymes,https://atcddd.fhi.no/atc_ddd_index/
+hyoscine butylbromide,butylscopolamine bromide,6852391,A03BB01,45,pass,,
+cilostazol,cilostazol,2754,B01AC23,45,pass,,
+capsaicin based rubefacients,capsaicin based rubefacients,,,45,unclassified,no WHO ATC code and no name rule,
+acenocoumarol,acenocoumarol,54676537,B01AA07,45,pass,,
+bisacodyl,bisacodyl,2391,A06AB02;A06AG02,44,pass,,
+obeticholic acid,obeticholic acid,447715,A05AA04,44,pass,,
+primaquine,primaquine,4908,P01BA03,44,antimicrobial,"ATC P01: antiprotozoals (incl. nitroimidazoles, antimalarials)",https://www.who.int/publications/i/item/9789241509763
+sofosbuvir,sofosbuvir,45375808,J05AP08,44,antimicrobial,ATC J05: antivirals for systemic use,https://www.who.int/publications/i/item/9789241509763
+mannitol,mannitol,6251,A06AD16;B05BC01;B05CX04;R05CB16;V04CX04,43,pass,,
+pyrimethamine,pyrimethamine,4993,P01BD01,43,antimicrobial,"ATC P01: antiprotozoals (incl. nitroimidazoles, antimalarials)",https://www.who.int/publications/i/item/9789241509763
+clioquinol (iodochlorhydroxyquin),clioquinol (iodochlorhydroxyquin),,D08AH30;D09AA10;G01AC02;P01AA02;S02AA05,43,antimicrobial,ATC G01: gynecological anti-infectives,https://www.who.int/publications/i/item/9789241509763
+doripenem,doripenem,73303,J01DH04,43,antimicrobial,ATC J01: antibacterials for systemic use,https://www.who.int/publications/i/item/9789241509763
+dasatinib,dasatinib,3062316,L01EA02,42,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+bimatoprost,bimatoprost,5311027,S01EE03,42,pass,,
+cefpirome,cefpirome,5479539,J01DE02,42,antimicrobial,ATC J01: antibacterials for systemic use,https://www.who.int/publications/i/item/9789241509763
+zidovudine,zidovudine,35370,J05AF01,41,antimicrobial,ATC J05: antivirals for systemic use,https://www.who.int/publications/i/item/9789241509763
+filgrastim,filgrastim,,L03AA02,41,biologic,"ATC L03: immunostimulants (interferons, colony stimulating factors)",https://atcddd.fhi.no/atc_ddd_index/
+albumin,albumin,,B05AA01,41,biologic,ATC B05AA: blood substitutes and plasma protein fractions,https://atcddd.fhi.no/atc_ddd_index/
+bevacizumab,bevacizumab,,L01FG01;S01LA08,41,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+ibandronic acid,ibandronic acid,60852,M05BA06,41,pass,,
+perindopril erbumine,perindopril erbumine,441313,C09AA04,41,pass,,
+moxonidine,moxonidine,4810,C02AC05,41,pass,,
+dexrabeprazole,dexrabeprazole,9906855,A02BC07,41,pass,,
+hyaluronic acid,hyaluronic acid,,D03AX05;M09AX01;R01AX09;S01KA01,41,pass,,
+vecuronium,vecuronium,39765,M03AC03,41,pass,,
+methoxsalen,methoxsalen,4114,D05AD02;D05BA02,41,pass,,
+amiodarone,amiodarone,2157,C01BD01,40,pass,,
+eplerenone,eplerenone,443872,C03DA04,40,pass,,
+azelnidipine,azelnidipine,65948,,40,unclassified,no WHO ATC code and no name rule,
+midazolam,midazolam,4192,N05CD08,40,controlled,ATC N05CD: benzodiazepine hypnotics,https://dor.gov.in/narcotic-drugs-and-psychotropic-substances
+benfotiamine,benfotiamine,3032771,A11DA03,40,pass,,
+chondroitin,chondroitin,,M01AX25,40,pass,,
+sulphacetamide,sulfacetamide,5320,D10AF06;S01AB04,40,antimicrobial,ATC D10AF: anti-infectives for acne,https://www.who.int/publications/i/item/9789241509763
+bromocriptine,bromocriptine,31101,G02CB01;N04BC01,40,pass,,
+erlotinib,erlotinib,176870,L01EB02,40,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+coal tar,coal tar,,,39,unclassified,no WHO ATC code and no name rule,
+cytarabine,cytarabine,6253,L01BC01,39,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+rizatriptan,rizatriptan,5078,N02CC04,39,pass,,
+oxaceprol,oxaceprol,65784,D11AX09;M01AX24,39,pass,,
+rituximab,rituximab,,L01FA01,39,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+desogestrel,desogestrel,40973,G03AC09,38,hormone,ATC G03: sex hormones and modulators of the genital system,https://www.cdc.gov/niosh/docs/2025-103/
+saccharomyces boulardii,saccharomyces boulardii,,A07FA02,38,biologic,ATC A07FA: antidiarrheal microorganisms (probiotics),https://atcddd.fhi.no/atc_ddd_index/
+ritodrine,ritodrine,33572,G02CA01,38,pass,,
+rivastigmine,rivastigmine,77991,N06DA03,38,pass,,
+ropinirole,ropinirole,5095,N04BC04,38,pass,,
+mebendazole,mebendazole,4030,P02CA01,38,antimicrobial,ATC P02: anthelmintics,https://www.who.int/publications/i/item/9789241509763
+meloxicam,meloxicam,54677470,M01AC06,38,pass,,
+linagliptin,linagliptin,10096344,A10BH05,38,pass,,
+magnesium citrate,magnesium citrate,6099959,A06AD19;A09AB04;A12CC04;B05CB03,38,biologic,ATC A09A: digestives incl. enzymes,https://atcddd.fhi.no/atc_ddd_index/
+lactobacillus acidophilus,lactobacillus acidophilus,,,38,biologic,name rule: live microorganism (probiotic),https://atcddd.fhi.no/atc_ddd_index/
+alendronic acid,alendronic acid,2088,M05BA04,38,pass,,
+irinotecan,irinotecan,60838,L01CE02,37,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+irbesartan,irbesartan,3749,C09CA04,37,pass,,
+cabergoline,cabergoline,54746,G02CB03;N04BC06,37,pass,,
+gemifloxacin,gemifloxacin,9571107,J01MA15,37,antimicrobial,ATC J01: antibacterials for systemic use,https://www.who.int/publications/i/item/9789241509763
+cyclopentolate,cyclopentolate,2905,S01FA04,37,pass,,
+trazodone,trazodone,5533,N06AX05,36,pass,,
+human insulin,human insulin,118984375,A10AB01;A10AC01;A10AD01;A10AE01;A10AF01,36,biologic,ATC A10A: insulins and analogues,https://atcddd.fhi.no/atc_ddd_index/
+bupropion,bupropion,444,N06AX12,36,pass,,
+hepatitis b vaccine (rdna),hepatitis b vaccine (rdna),,,36,biologic,name rule: biologic product,https://atcddd.fhi.no/atc_ddd_index/
+calcium leucovorin,calcium leucovorin,135403647,,36,unclassified,no WHO ATC code and no name rule,
+etoposide,etoposide,36462,L01CB01,36,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+penicillin g,penicillin g,5904,J01CE01;S01AA14,36,antimicrobial,ATC J01: antibacterials for systemic use,https://www.who.int/publications/i/item/9789241509763
+acotiamide,acotiamide,5282338,A03FA10,35,pass,,
+amphotericin b,amphotericin b,5280965,A01AB04;A07AA07;G01AA03;J02AA01,35,antimicrobial,ATC A01AB: anti-infectives for local oral treatment,https://www.who.int/publications/i/item/9789241509763
+modafinil,modafinil,4236,N06BA07,35,controlled,ATC N06BA: centrally acting sympathomimetics,https://dor.gov.in/narcotic-drugs-and-psychotropic-substances
+docosahexanoic acid(dha),docosahexanoic acid(dha),445580,,35,unclassified,no WHO ATC code and no name rule,
+levodopa,levodopa,6047,N04BA01,34,pass,,
+entecavir,entecavir,135398508,J05AF10,34,antimicrobial,ATC J05: antivirals for systemic use,https://www.who.int/publications/i/item/9789241509763
+tolvaptan,tolvaptan,216237,C03XA01,34,pass,,
+sunitinib,sunitinib,5329102,L01EX01,34,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+lurasidone,lurasidone,213046,N05AE05,34,pass,,
+cyproterone,cyproterone,5284537,G03HA01,34,hormone,ATC G03: sex hormones and modulators of the genital system,https://www.cdc.gov/niosh/docs/2025-103/
+silver sulfadiazine,silver sulfadiazine,441244,D06BA01;J01EC02,34,antimicrobial,ATC D06: antibiotics and chemotherapeutics for dermatological use,https://www.who.int/publications/i/item/9789241509763
+drospirenone,drospirenone,68873,G03AC10,34,hormone,ATC G03: sex hormones and modulators of the genital system,https://www.cdc.gov/niosh/docs/2025-103/
+pemetrexed,pemetrexed,135410875,L01BA04,34,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+edaravone,edaravone,4021,N07XX14,34,pass,,
+loxapine,loxapine,3964,N05AH01,34,pass,,
+buprenorphine,buprenorphine,644073,N02AE01;N07BC01,34,controlled,ATC N02A: opioids,https://dor.gov.in/narcotic-drugs-and-psychotropic-substances
+sulfasalazine,sulfasalazine,5339,A07EC01,34,pass,,
+vortioxetine,vortioxetine,9966051,N06AX26,34,pass,,
+everolimus,everolimus,6442177,L01EG02;L04AH02,34,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+nalidixic acid,nalidixic acid,4421,J01MB02,34,antimicrobial,ATC J01: antibacterials for systemic use,https://www.who.int/publications/i/item/9789241509763
+ketamine,ketamine,3821,N01AX03,33,controlled,ATC N01AX03: ketamine,https://dor.gov.in/narcotic-drugs-and-psychotropic-substances
+tofacitinib,tofacitinib,9926791,L04AF01,33,cytotoxic,ATC L04: immunosuppressants,https://www.cdc.gov/niosh/docs/2025-103/
+human normal immunoglobulin,human normal immunoglobulin,,,33,biologic,name rule: biologic product,https://atcddd.fhi.no/atc_ddd_index/
+diphtheria toxoid,diphtheria toxoid,,J07AF01,33,biologic,ATC J07: vaccines,https://atcddd.fhi.no/atc_ddd_index/
+sumatriptan,sumatriptan,5358,N02CC01,33,pass,,
+rosiglitazone,rosiglitazone,77999,A10BG02,33,pass,,
+dacarbazine,dacarbazine,135398738,L01AX04,33,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+doxorubicin (liposomal),doxorubicin (liposomal),,L01DB01,32,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+difluprednate,difluprednate,443936,D07AC19;S01BA16,32,pass,,
+lafutidine,lafutidine,5282136,A02BA08,32,pass,,
+eicosapentaenoic acid,eicosapentaenoic acid,5282847,,32,unclassified,no WHO ATC code and no name rule,
+fenticonazole,fenticonazole,51755,D01AC12;G01AF12,32,antimicrobial,ATC D01: antifungals for dermatological use,https://www.who.int/publications/i/item/9789241509763
+acetazolamide,acetazolamide,1986,S01EC01,32,pass,,
+lovastatin,lovastatin,53232,C10AA02,32,pass,,
+dobutamine,dobutamine,36811,C01CA07,32,pass,,
+calcipotriol,calcipotriol,5288783,D05AX02,31,pass,,
+vitamin c,ascorbic acid,54670067,A11GA01;G01AD03;S01XA15,31,antimicrobial,ATC G01: gynecological anti-infectives,https://www.who.int/publications/i/item/9789241509763
+benzydamine,benzydamine,12555,A01AD02;G02CC03;M01AX07;M02AA05;R02AX03,31,pass,,
+carbidopa,carbidopa,34359,,31,unclassified,no WHO ATC code and no name rule,
+thalidomide,thalidomide,5426,L04AX02,31,cytotoxic,ATC L04: immunosuppressants,https://www.cdc.gov/niosh/docs/2025-103/
+potassium nitrate,potassium nitrate,24434,A12BA30,31,pass,,
+insulin isophane,insulin isophane,24839622,,31,biologic,name rule: biologic product,https://atcddd.fhi.no/atc_ddd_index/
+valacyclovir,valacyclovir,135398742,J05AB11,31,antimicrobial,ATC J05: antivirals for systemic use,https://www.who.int/publications/i/item/9789241509763
+streptokinase,streptokinase,,B01AD01,31,biologic,ATC B01AD: enzymes (thrombolytics),https://atcddd.fhi.no/atc_ddd_index/
+epalrestat,epalrestat,1549120,,31,unclassified,no WHO ATC code and no name rule,
+cyclobenzaprine,cyclobenzaprine,2895,M03BX08,30,pass,,
+bambuterol,bambuterol,54766,R03CC12,30,pass,,
+latanoprost,latanoprost,5311221,S01EE01,30,pass,,
+sodium monofluorophosphate,sodium monofluorophosphate,24266,A01AA02;A12CD02,30,pass,,
+atracurium,atracurium,47319,M03AC04,30,pass,,
+bepotastine,bepotastine,164522,,30,unclassified,no WHO ATC code and no name rule,
+camylofin,camylofin,5902,A03AA03,30,pass,,
+propofol,propofol,4943,N01AX10,30,pass,,
+vilazodone,vilazodone,6918314,N06AX24,30,pass,,
+trastuzumab,trastuzumab,,L01FD01,30,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+desonide,desonide,5311066,D07AB08;S01BA11,30,pass,,
+bicalutamide,bicalutamide,2375,L02BB03,29,hormone,ATC L02: endocrine therapy (antineoplastic),https://www.cdc.gov/niosh/docs/2025-103/
+ritonavir,ritonavir,392622,J05AE03,29,antimicrobial,ATC J05: antivirals for systemic use,https://www.who.int/publications/i/item/9789241509763
+valganciclovir,valganciclovir,135413535,J05AB14,29,antimicrobial,ATC J05: antivirals for systemic use,https://www.who.int/publications/i/item/9789241509763
+bupivacaine,bupivacaine,2474,N01BB01,29,pass,,
+natamycin,natamycin,5284447,A01AB10;A07AA03;D01AA02;G01AA02;S01AA10,29,antimicrobial,ATC A01AB: anti-infectives for local oral treatment,https://www.who.int/publications/i/item/9789241509763
+iloperidone,iloperidone,71360,N05AX14,29,pass,,
+terazosin,terazosin,5401,G04CA03,29,pass,,
+asparaginase,asparaginase,,L01XX02,29,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+perampanel,perampanel,9924495,N03AX22,28,pass,,
+acitretin,acitretin,5284513,D05BB02,28,pass,,
+magnesium trisilicate,magnesium trisilicate,5311266,,28,unclassified,no WHO ATC code and no name rule,
+megestrol,megestrol,19090,G03AC05;G03DB02;L02AB01,28,hormone,ATC G03: sex hormones and modulators of the genital system,https://www.cdc.gov/niosh/docs/2025-103/
+potassium chloride,potassium chloride,4873,A12BA01;B05XA01,28,pass,,
+oxytocin,oxytocin,439302,H01BB02,28,hormone,ATC H: systemic hormonal preparations (excl. sex hormones and insulins),https://atcddd.fhi.no/atc_ddd_index/
+calcitonin (salmon),calcitonin (salmon),16220016,H05BA01;H05BA02;H05BA03,28,hormone,ATC H: systemic hormonal preparations (excl. sex hormones and insulins),https://atcddd.fhi.no/atc_ddd_index/
+pirfenidone,pirfenidone,40632,L04AX05,27,cytotoxic,ATC L04: immunosuppressants,https://www.cdc.gov/niosh/docs/2025-103/
+methyl salicylate,methyl salicylate,4133,,27,unclassified,no WHO ATC code and no name rule,
+oxytetracycline,oxytetracycline,54675779,A01AB25;D06AA03;G01AA07;J01AA06;S01AA04,27,antimicrobial,ATC A01AB: anti-infectives for local oral treatment,https://www.who.int/publications/i/item/9789241509763
+fluorouracil,fluorouracil,3385,L01BC02,27,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+isosorbide dinitrate,isosorbide dinitrate,6883,C01DA08;C05AE02,27,pass,,
+ifosfamide,ifosfamide,3690,L01AA06,27,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+ciclesonide,ciclesonide,6918155,R01AD13;R03BA08,27,pass,,
+hydroxyurea,hydroxyurea,3657,L01XX05,27,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+secnidazole,secnidazole,71815,P01AB07,27,antimicrobial,"ATC P01: antiprotozoals (incl. nitroimidazoles, antimalarials)",https://www.who.int/publications/i/item/9789241509763
+levocloperastine,levocloperastine,688420,,27,unclassified,no WHO ATC code and no name rule,
+emtricitabine,emtricitabine,60877,J05AF09,27,antimicrobial,ATC J05: antivirals for systemic use,https://www.who.int/publications/i/item/9789241509763
+ozenoxacin,ozenoxacin,9863827,D06AX14,27,antimicrobial,ATC D06: antibiotics and chemotherapeutics for dermatological use,https://www.who.int/publications/i/item/9789241509763
+elemental iron,elemental iron,,,26,unclassified,no WHO ATC code and no name rule,
+remogliflozin etabonate,remogliflozin etabonate,9871420,,26,unclassified,no WHO ATC code and no name rule,
+bacillus clausii,bacillus clausii,,,26,biologic,name rule: live microorganism (probiotic),https://atcddd.fhi.no/atc_ddd_index/
+inactivated influenza vaccine,inactivated influenza vaccine,,,26,biologic,name rule: biologic product,https://atcddd.fhi.no/atc_ddd_index/
+dextrose,dextrose,5793,B05CX01;V04CA02;V06DC01,26,pass,,
+teriparatide,teriparatide,16133850,H05AA02,26,hormone,ATC H: systemic hormonal preparations (excl. sex hormones and insulins),https://atcddd.fhi.no/atc_ddd_index/
+pitavastatin,pitavastatin,5282452,C10AA08,26,pass,,
+sodium fluoride,sodium fluoride,5235,A01AA01;A12CD01,26,pass,,
+bendamustine,bendamustine,65628,L01AA09,26,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+dextropropoxyphene,dextropropoxyphene,10100,N02AC04,26,controlled,ATC N02A: opioids,https://dor.gov.in/narcotic-drugs-and-psychotropic-substances
+nicotine,nicotine,89594,N07BA01,26,pass,,
+metolazone,metolazone,4170,C03BA08,26,pass,,
+ketoprofen,ketoprofen,3825,M01AE03;M02AA10,26,pass,,
+aminexil,aminexil,10197687,,26,unclassified,no WHO ATC code and no name rule,
+cefazolin,cefazolin,33255,J01DB04,25,antimicrobial,ATC J01: antibacterials for systemic use,https://www.who.int/publications/i/item/9789241509763
+eptifibatide,eptifibatide,448812,B01AC16,25,pass,,
+ganciclovir,ganciclovir,135398740,J05AB06;S01AD09,25,antimicrobial,ATC J05: antivirals for systemic use,https://www.who.int/publications/i/item/9789241509763
+adrenaline,epinephrine,5816,A01AD01;B02BC09;C01CA24;R01AA14;R03AA01;S01EA01,25,pass,,
+brinzolamide,brinzolamide,68844,S01EC04,25,pass,,
+camphor,camphor,2537,C01EB02,25,pass,,
+pimozide,pimozide,16362,N05AG02,25,pass,,
+haloperidol decanoate,haloperidol decanoate,52919,N05AD01,25,pass,,
+opipramol,opipramol,9417,N06AA05,24,pass,,
+mefloquine,mefloquine,4046,P01BC02,24,antimicrobial,"ATC P01: antiprotozoals (incl. nitroimidazoles, antimalarials)",https://www.who.int/publications/i/item/9789241509763
+digoxin,digoxin,2724385,C01AA05,24,pass,,
+metadoxine,metadoxine,115198,A05BA09,24,pass,,
+clobetasone,clobetasone,71387,D07AB01;S01BA09,24,pass,,
+nintedanib,nintedanib,135423438,L01EX09,24,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+insulin glargine,insulin glargine,118984454,A10AE04,24,biologic,ATC A10A: insulins and analogues,https://atcddd.fhi.no/atc_ddd_index/
+ulipristal acetate,ulipristal acetate,130904,G03AD02;G03XB02,24,hormone,ATC G03: sex hormones and modulators of the genital system,https://www.cdc.gov/niosh/docs/2025-103/
+prilocaine,prilocaine,4906,N01BB04,24,pass,,
+lenvatinib,lenvatinib,9823820,L01EX08,24,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+ertapenem,ertapenem,150610,J01DH03,23,antimicrobial,ATC J01: antibacterials for systemic use,https://www.who.int/publications/i/item/9789241509763
+l-arginine,l-arginine,6322,,23,unclassified,no WHO ATC code and no name rule,
+methylphenidate,methylphenidate,4158,N06BA04,23,controlled,ATC N06BA: centrally acting sympathomimetics,https://dor.gov.in/narcotic-drugs-and-psychotropic-substances
+norepinephrine,norepinephrine,439260,C01CA03,23,pass,,
+vitamin b,vitamin b,,,23,unclassified,no WHO ATC code and no name rule,
+enclomiphene,enclomiphene,1548953,G03GB02,23,hormone,ATC G03: sex hormones and modulators of the genital system,https://www.cdc.gov/niosh/docs/2025-103/
+urokinase,urokinase,,B01AD04,23,biologic,ATC B01AD: enzymes (thrombolytics),https://atcddd.fhi.no/atc_ddd_index/
+probenecid,probenecid,4911,M04AB01,23,pass,,
+dydrogesterone,dydrogesterone,9051,G03DB01,23,hormone,ATC G03: sex hormones and modulators of the genital system,https://www.cdc.gov/niosh/docs/2025-103/
+primidone,primidone,4909,N03AA03,23,controlled,ATC N03AA: barbiturates,https://dor.gov.in/narcotic-drugs-and-psychotropic-substances
+azacitidine,azacitidine,9444,L01BC07,23,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+apixaban,apixaban,10182969,B01AF02,23,pass,,
+pentazocine,pentazocine,441278,N02AD01,23,controlled,ATC N02A: opioids,https://dor.gov.in/narcotic-drugs-and-psychotropic-substances
+miglitol,miglitol,441314,A10BF02,22,pass,,
+apremilast,apremilast,11561674,L04AA32,22,cytotoxic,ATC L04: immunosuppressants,https://www.cdc.gov/niosh/docs/2025-103/
+choline,choline,305,,22,unclassified,no WHO ATC code and no name rule,
+dopamine,dopamine,681,C01CA04,22,pass,,
+carbimazole,carbimazole,31072,H03BB01,22,hormone,ATC H: systemic hormonal preparations (excl. sex hormones and insulins),https://atcddd.fhi.no/atc_ddd_index/
+midodrine,midodrine,4195,C01CA17,22,pass,,
+sacubitril,sacubitril,9811834,,21,unclassified,no WHO ATC code and no name rule,
+aprepitant,aprepitant,135413536,A04AD12,21,pass,,
+racemethionine,racemethionine,876,,21,unclassified,no WHO ATC code and no name rule,
+carbocisteine,carbocisteine,193653,R05CB03,21,pass,,
+balofloxacin,balofloxacin,65958,,21,unclassified,no WHO ATC code and no name rule,
+"rabies vaccine, human","rabies vaccine, human",,,21,biologic,name rule: biologic product,https://atcddd.fhi.no/atc_ddd_index/
+choline theophyllinate,choline theophyllinate,656652,R03DA02,21,pass,,
+ketotifen,ketotifen,3827,R06AX17;S01GX08,21,pass,,
+calcium citrate,calcium citrate,13136,A09AB04;A12AA13,21,biologic,ATC A09A: digestives incl. enzymes,https://atcddd.fhi.no/atc_ddd_index/
+clonidine,clonidine,2803,C02AC01;N02CX02;S01EA04,21,pass,,
+sodium fusidate,sodium fusidate,23672955,D06AX01;D09AA02;J01XC01;S01AA13,21,antimicrobial,ATC D06: antibiotics and chemotherapeutics for dermatological use,https://www.who.int/publications/i/item/9789241509763
+sodium cromoglycate,cromolyn sodium,27503,A07EB01;D11AH03;R01AC01;R03BC01;S01GX01,20,pass,,
+candesartan,candesartan,2541,C09CA06,20,pass,,
+pomalidomide,pomalidomide,134780,L04AX06,20,cytotoxic,ATC L04: immunosuppressants,https://www.cdc.gov/niosh/docs/2025-103/
+proanthocyanidin,proanthocyanidin,108065,,20,unclassified,no WHO ATC code and no name rule,
+posaconazole,posaconazole,468595,J02AC04,20,antimicrobial,ATC J02: antimycotics for systemic use,https://www.who.int/publications/i/item/9789241509763
+amoxapine,amoxapine,2170,N06AA17,20,pass,,
+cetrorelix,cetrorelix,25074887,H01CC02,20,hormone,ATC H: systemic hormonal preparations (excl. sex hormones and insulins),https://atcddd.fhi.no/atc_ddd_index/
+ropivacaine,ropivacaine,175805,N01BB09,20,pass,,
+empagliflozin,empagliflozin,11949646,A10BK03,20,pass,,
+oseltamivir phosphate,oseltamivir phosphate,78000,J05AH02,20,antimicrobial,ATC J05: antivirals for systemic use,https://www.who.int/publications/i/item/9789241509763
+fulvestrant,fulvestrant,104741,L02BA03,20,hormone,ATC L02: endocrine therapy (antineoplastic),https://www.cdc.gov/niosh/docs/2025-103/
+bleomycin,bleomycin,5360373,L01DC01,20,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+ribavirin,ribavirin,37542,J05AP01,20,antimicrobial,ATC J05: antivirals for systemic use,https://www.who.int/publications/i/item/9789241509763
+ceftizoxime,ceftizoxime,6533629,J01DD07,20,antimicrobial,ATC J01: antibacterials for systemic use,https://www.who.int/publications/i/item/9789241509763
+famciclovir,famciclovir,3324,J05AB09;S01AD07,19,antimicrobial,ATC J05: antivirals for systemic use,https://www.who.int/publications/i/item/9789241509763
+micafungin,micafungin,477468,J02AX05,19,antimicrobial,ATC J02: antimycotics for systemic use,https://www.who.int/publications/i/item/9789241509763
+triclofos,triclofos,5563,N05CM07,19,pass,,
+rupatadine,rupatadine,133017,R06AX28,19,pass,,
+daclatasvir,daclatasvir,25154714,J05AP07,19,antimicrobial,ATC J05: antivirals for systemic use,https://www.who.int/publications/i/item/9789241509763
+eszopiclone,eszopiclone,969472,N05CF04,19,controlled,ATC N05CF: benzodiazepine-related hypnotics (Z-drugs),https://dor.gov.in/narcotic-drugs-and-psychotropic-substances
+paliperidone,paliperidone,115237,N05AX13,19,pass,,
+enzalutamide,enzalutamide,15951529,L02BB04,19,hormone,ATC L02: endocrine therapy (antineoplastic),https://www.cdc.gov/niosh/docs/2025-103/
+pilocarpine,pilocarpine,5910,N07AX01;S01EB01,19,pass,,
+polyvinyl alcohol (including pvp),polyvinyl alcohol (including pvp),,,19,unclassified,no WHO ATC code and no name rule,
+diosmin,diosmin,5281613,C05CA03,19,pass,,
+pralidoxime,pralidoxime,135398747,V03AB04,19,pass,,
+lomefloxacin,lomefloxacin,3948,J01MA07;S01AE04,19,antimicrobial,ATC J01: antibacterials for systemic use,https://www.who.int/publications/i/item/9789241509763
+ademetionine,ademetionine,34755,A16AA02,18,pass,,
+vincristine,vincristine,5978,L01CA02,18,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+blonanserin,blonanserin,125564,,18,unclassified,no WHO ATC code and no name rule,
+buspirone,buspirone,2477,N05BE01,18,pass,,
+biotin,biotin,171548,A11HA05,18,pass,,
+warfarin,warfarin,54678486,B01AA03,18,pass,,
+palonosetron,palonosetron,6337614,A04AA05,18,pass,,
+magnesium valproate,magnesium valproate,147515,N03AG01,18,pass,,
+pegfilgrastim,pegfilgrastim,,L03AA13,17,biologic,"ATC L03: immunostimulants (interferons, colony stimulating factors)",https://atcddd.fhi.no/atc_ddd_index/
+anti rh d immunoglobulin,anti rh d immunoglobulin,,,17,biologic,name rule: biologic product,https://atcddd.fhi.no/atc_ddd_index/
+darifenacin,darifenacin,444031,G04BD10,17,pass,,
+mesna,mesna,23662354,R05CB05;V03AF01,17,pass,,
+sulfadiazine,sulfadiazine,5215,J01EC02,17,antimicrobial,ATC J01: antibacterials for systemic use,https://www.who.int/publications/i/item/9789241509763
+meclizine,meclizine,4034,R06AE05,17,pass,,
+oxiconazole,oxiconazole,5353853,D01AC11;G01AF17,17,antimicrobial,ATC D01: antifungals for dermatological use,https://www.who.int/publications/i/item/9789241509763
+nimodipine,nimodipine,4497,C08CA06,17,pass,,
+verapamil,verapamil,2520,C08DA01,17,pass,,
+zinc oxide,zinc oxide,3007857,A12CB01;A12CB02;A12CB04;A16AX05;B05XA12;B05XA18,17,pass,,
+vinpocetine,vinpocetine,443955,N06BX18,17,pass,,
+collagen peptide,collagen peptide,,,17,unclassified,no WHO ATC code and no name rule,
+raloxifene,raloxifene,5035,G03XC01,17,hormone,ATC G03: sex hormones and modulators of the genital system,https://www.cdc.gov/niosh/docs/2025-103/
+zinc sulfate,zinc sulfate,24424,A12CB01;B05XA18,17,pass,,
+adalimumab,adalimumab,,L04AB04,16,cytotoxic,ATC L04: immunosuppressants,https://www.cdc.gov/niosh/docs/2025-103/
+amiloride,amiloride,16231,C03DB01,16,pass,,
+amino acids,amino acids,,B05BA01,16,pass,,
+boric acid,boric acid,7628,S02AA03,16,antimicrobial,ATC S02A: otological anti-infectives,https://www.who.int/publications/i/item/9789241509763
+molnupiravir,molnupiravir,145996610,J05AB18,16,antimicrobial,ATC J05: antivirals for systemic use,https://www.who.int/publications/i/item/9789241509763
+mitomycin,mitomycin,5746,L01DC03,16,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+fosaprepitant,fosaprepitant,135413538,,16,unclassified,no WHO ATC code and no name rule,
+eslicarbazepine,eslicarbazepine,9881504,N03AF04,16,pass,,
+saxagliptin,saxagliptin,11243969,A10BH03,16,pass,,
+cyanocobalamin,cyanocobalamin,166596686,B03BA01,16,pass,,
+pheniramine,pheniramine,4761,D04AA16;R06AB05,16,pass,,
+sodium lactate,sodium lactate,23666456,A01AA01;A06AD13;A06AD17;A06AD21;A06AG01;A12CA01;A12CA02;A12CD01;B05CB01;B05CB02;B05CB04;B05XA02;B05XA03;B05XA08;B05XA09;G01AD01;S01AX10;V03AG05;V09FX04,16,antimicrobial,ATC G01: gynecological anti-infectives,https://www.who.int/publications/i/item/9789241509763
+methocarbamol,methocarbamol,4107,M03BA03,16,pass,,
+nateglinide,nateglinide,5311309,A10BX03,16,pass,,
+zonisamide,zonisamide,5734,N03AX15,16,pass,,
+liposomal amphotericin b,liposomal amphotericin b,44405442,,16,unclassified,no WHO ATC code and no name rule,
+triclosan,triclosan,5564,D08AE04;D09AA06,16,pass,,
+pyrantel pamoate,pyrantel pamoate,5281033,P02CC01,16,antimicrobial,ATC P02: anthelmintics,https://www.who.int/publications/i/item/9789241509763
+tirofiban,tirofiban,60947,B01AC17,16,pass,,
+decitabine,decitabine,451668,L01BC08,16,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+cefprozil,cefprozil,62977,J01DC10,16,antimicrobial,ATC J01: antibacterials for systemic use,https://www.who.int/publications/i/item/9789241509763
+dexmedetomidine,dexmedetomidine,5311068,N05CM18,16,pass,,
+deferasirox,deferasirox,214348,V03AC03,16,pass,,
+prulifloxacin,prulifloxacin,65947,J01MA17,16,antimicrobial,ATC J01: antibacterials for systemic use,https://www.who.int/publications/i/item/9789241509763
+carboprost,carboprost,5281075,G02AD04,16,hormone,ATC G02AD: prostaglandins (uterotonic),https://www.cdc.gov/niosh/docs/2025-103/
+pegylated interferon alpha 2b,pegylated interferon alpha 2b,,,16,biologic,name rule: biologic product,https://atcddd.fhi.no/atc_ddd_index/
+neostigmine,neostigmine,4456,N07AA01;S01EB06,15,pass,,
+l-alanyl-l-glutamine,l-alanyl-l-glutamine,123935,B05XB02,15,pass,,
+insulin aspart,insulin aspart,16132418,A10AB05;A10AD05,15,biologic,ATC A10A: insulins and analogues,https://atcddd.fhi.no/atc_ddd_index/
+ledipasvir,ledipasvir,67505836,,15,unclassified,no WHO ATC code and no name rule,
+ziprasidone,ziprasidone,60854,N05AE04,15,pass,,
+efavirenz,efavirenz,64139,J05AG03,15,antimicrobial,ATC J05: antivirals for systemic use,https://www.who.int/publications/i/item/9789241509763
+oxazepam,oxazepam,4616,N05BA04,15,controlled,ATC N05BA: benzodiazepine anxiolytics,https://dor.gov.in/narcotic-drugs-and-psychotropic-substances
+ticarcillin,ticarcillin,36921,J01CA13,15,antimicrobial,ATC J01: antibacterials for systemic use,https://www.who.int/publications/i/item/9789241509763
+thiopental sodium,thiopental sodium,23665410,N01AF03;N05CA19,15,controlled,"ATC N05CA: barbiturates, plain",https://dor.gov.in/narcotic-drugs-and-psychotropic-substances
+milnacipran,milnacipran,65833,N06AX17,15,pass,,
+ethionamide,ethionamide,2761171,J04AD03,15,antimicrobial,ATC J04: antimycobacterials,https://www.who.int/publications/i/item/9789241509763
+morphine,morphine,5288826,N02AA01,15,controlled,ATC N02A: opioids,https://dor.gov.in/narcotic-drugs-and-psychotropic-substances
+calamine,calamine,,,15,unclassified,no WHO ATC code and no name rule,
+fentanyl,fentanyl,3345,N01AH01;N02AB03,15,controlled,ATC N01AH: opioid anesthetics,https://dor.gov.in/narcotic-drugs-and-psychotropic-substances
+sirolimus,sirolimus,5284616,L01EG04;L04AH01;S01XA23,15,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+silver nano particles,silver nano particles,,,15,unclassified,no WHO ATC code and no name rule,
+dexketoprofen,dexketoprofen,667550,M01AE17;M02AA27,15,pass,,
+d-chiro inositol,d-chiro inositol,892,,15,unclassified,no WHO ATC code and no name rule,
+proparacaine,proparacaine,4935,S01HA04,15,pass,,
+roflumilast,roflumilast,449193,D05AX06;R03DX07,15,pass,,
+risedronate,risedronate,5245,M05BA07,15,pass,,
+armodafinil,armodafinil,9690109,N06BA13,14,controlled,ATC N06BA: centrally acting sympathomimetics,https://dor.gov.in/narcotic-drugs-and-psychotropic-substances
+allantoin,allantoin,204,,14,unclassified,no WHO ATC code and no name rule,
+insulin lispro,insulin lispro,16132438,A10AB04;A10AC04;A10AD04,14,biologic,ATC A10A: insulins and analogues,https://atcddd.fhi.no/atc_ddd_index/
+fluphenazine,fluphenazine,3372,N05AB02,14,pass,,
+fondaparinux,fondaparinux,5282448,B01AX05,14,pass,,
+ferric carboxymaltose,ferric carboxymaltose,,,14,unclassified,no WHO ATC code and no name rule,
+d-panthenol,d-panthenol,131204,A11HA30;D03AX03;S01XA12,14,pass,,
+ticlopidine,ticlopidine,5472,B01AC05,14,pass,,
+levodropropizine,levodropropizine,65859,R05DB27,14,pass,,
+silver nitrate,silver nitrate,24470,D08AL01,14,pass,,
+pefloxacin,pefloxacin,51081,J01MA03,14,antimicrobial,ATC J01: antibacterials for systemic use,https://www.who.int/publications/i/item/9789241509763
+cinacalcet,cinacalcet,156419,H05BX01,14,hormone,ATC H: systemic hormonal preparations (excl. sex hormones and insulins),https://atcddd.fhi.no/atc_ddd_index/
+axitinib,axitinib,6450551,L01EK01,14,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+ergotamine,ergotamine,8223,N02CA02,14,pass,,
+pentoxifylline,pentoxifylline,4740,C04AD03,14,pass,,
+phenoxyethanol,phenoxyethanol,31236,,14,unclassified,no WHO ATC code and no name rule,
+phytomenadione,phytomenadione,5284607,B02BA01,14,pass,,
+bethanechol,bethanechol,2370,N07AB02,14,pass,,
+zinc,zinc,23994,A12CB01;A12CB02;A12CB04;A16AX05;B05XA12;B05XA18,13,pass,,
+melphalan,melphalan,460612,L01AA03,13,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+calcium polystyrene sulphonate,calcium polystyrene sulfonate,,,13,unclassified,no WHO ATC code and no name rule,
+dexlansoprazole,dexlansoprazole,9578005,A02BC06,13,pass,,
+degarelix,degarelix,16136245,L02BX02,13,hormone,ATC L02: endocrine therapy (antineoplastic),https://www.cdc.gov/niosh/docs/2025-103/
+kojic acid,kojic acid,3840,,13,unclassified,no WHO ATC code and no name rule,
+ornithine,ornithine,6262,,13,unclassified,no WHO ATC code and no name rule,
+hydralazine,hydralazine,3637,C02DB02,13,pass,,
+dexibuprofen,dexibuprofen,39912,M01AE14,13,pass,,
+tazarotene,tazarotene,5381,D05AX05,13,pass,,
+ulinastatin,ulinastatin,,B02AB05,13,pass,,
+vinorelbine,vinorelbine,5311497,L01CA04,13,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+bosentan,bosentan,104865,C02KX01,13,pass,,
+isoflurane,isoflurane,3763,N01AB06,13,pass,,
+amantadine,amantadine,2130,N04BB01,13,pass,,
+dill oil,dill oil,,,13,unclassified,no WHO ATC code and no name rule,
+lactic acid,lactic acid,612,G01AD01,13,antimicrobial,ATC G01: gynecological anti-infectives,https://www.who.int/publications/i/item/9789241509763
+adenosine,adenosine,60961,C01EB10,13,pass,,
+somatostatin,somatostatin,16129706,H01CB01,12,hormone,ATC H: systemic hormonal preparations (excl. sex hormones and insulins),https://atcddd.fhi.no/atc_ddd_index/
+tenecteplase,tenecteplase,,B01AD11,12,biologic,ATC B01AD: enzymes (thrombolytics),https://atcddd.fhi.no/atc_ddd_index/
+bacitracin,bacitracin,10909430,D06AX05;J01XX10;R02AB04;S01AA32,12,antimicrobial,ATC D06: antibiotics and chemotherapeutics for dermatological use,https://www.who.int/publications/i/item/9789241509763
+pyridostigmine,pyridostigmine,4991,N07AA02,12,pass,,
+sisomicin,sisomicin,36119,J01GB08,12,antimicrobial,ATC J01: antibacterials for systemic use,https://www.who.int/publications/i/item/9789241509763
+lopinavir,lopinavir,92727,,12,antimicrobial,ATC (WHO combination entry) J05: antivirals for systemic use,https://www.who.int/publications/i/item/9789241509763
+cimetidine,cimetidine,2756,A02BA01,12,pass,,
+clofazimine,clofazimine,2794,J04BA01,12,antimicrobial,ATC J04: antimycobacterials,https://www.who.int/publications/i/item/9789241509763
+l-methyl folate calcium,l-methyl folate calcium,135398561,,12,unclassified,no WHO ATC code and no name rule,
+calcium citrate malate,calcium citrate malate,156596391,A12AA20,12,pass,,
+indacaterol,indacaterol,6918554,R03AC18,12,pass,,
+zinc carnosine,zinc carnosine,9817450,,12,unclassified,no WHO ATC code and no name rule,
+gemfibrozil,gemfibrozil,3463,C10AB04,12,pass,,
+desmopressin,desmopressin,5311065,H01BA02,12,hormone,ATC H: systemic hormonal preparations (excl. sex hormones and insulins),https://atcddd.fhi.no/atc_ddd_index/
+lapatinib,lapatinib,208908,L01EH01,12,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+anidulafungin,anidulafungin,166548,J02AX06,12,antimicrobial,ATC J02: antimycotics for systemic use,https://www.who.int/publications/i/item/9789241509763
+pamidronate,pamidronate,4674,M05BA03,12,pass,,
+centchroman,centchroman,35805,G03XC04,12,hormone,ATC G03: sex hormones and modulators of the genital system,https://www.cdc.gov/niosh/docs/2025-103/
+bifonazole,bifonazole,2378,D01AC10,12,antimicrobial,ATC D01: antifungals for dermatological use,https://www.who.int/publications/i/item/9789241509763
+homatropine,homatropine,5282593,S01FA05,12,pass,,
+cefditoren,cefditoren,9870843,J01DD16,12,antimicrobial,ATC J01: antibacterials for systemic use,https://www.who.int/publications/i/item/9789241509763
+zaleplon,zaleplon,5719,N05CF03,12,controlled,ATC N05CF: benzodiazepine-related hypnotics (Z-drugs),https://dor.gov.in/narcotic-drugs-and-psychotropic-substances
+tegaserod,tegaserod,135409453,A06AX06,11,pass,,
+valethamate,valethamate,5648,A03AX14,11,pass,,
+fennel oil,fennel oil,,,11,unclassified,no WHO ATC code and no name rule,
+pidotimod,pidotimod,65944,L03AX05,11,biologic,"ATC L03: immunostimulants (interferons, colony stimulating factors)",https://atcddd.fhi.no/atc_ddd_index/
+velpatasvir,velpatasvir,67683363,,11,unclassified,no WHO ATC code and no name rule,
+lysine,lysine,5962,B05XB03,11,pass,,
+hydrogen peroxide,hydrogen peroxide,784,A01AB02;D08AX01;D11AX25;S02AA06,11,antimicrobial,ATC A01AB: anti-infectives for local oral treatment,https://www.who.int/publications/i/item/9789241509763
+spiramycin,spiramycin,,J01FA02,11,antimicrobial,ATC J01: antibacterials for systemic use,https://www.who.int/publications/i/item/9789241509763
+tofisopam,tofisopam,5502,N05BA23,11,controlled,ATC N05BA: benzodiazepine anxiolytics,https://dor.gov.in/narcotic-drugs-and-psychotropic-substances
+nalbuphine,nalbuphine,5311304,N02AF02,11,controlled,ATC N02A: opioids,https://dor.gov.in/narcotic-drugs-and-psychotropic-substances
+deca peptide,deca peptide,,,11,unclassified,no WHO ATC code and no name rule,
+vitamin e,tocopherol,14986,A11HA03,11,pass,,
+fosphenytoin,fosphenytoin,56339,N03AB05,11,pass,,
+ibrutinib,ibrutinib,24821094,L01EL01,11,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+zinc acetate,zinc acetate,11192,A16AX05;G01AD02;S02AA10,11,antimicrobial,ATC G01: gynecological anti-infectives,https://www.who.int/publications/i/item/9789241509763
+lecithin,lecithin,16213884,,11,unclassified,no WHO ATC code and no name rule,
+univestin,univestin,,,11,unclassified,no WHO ATC code and no name rule,
+methylpolysiloxane,methylpolysiloxane,,,11,unclassified,no WHO ATC code and no name rule,
+dalteparin,dalteparin,,B01AB04,11,biologic,ATC B01AB: heparin group,https://atcddd.fhi.no/atc_ddd_index/
+cabazitaxel,cabazitaxel,9854073,L01CD04,11,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+lymecycline,lymecycline,54707177,J01AA04,11,antimicrobial,ATC J01: antibacterials for systemic use,https://www.who.int/publications/i/item/9789241509763
+bile constituents,bile constituents,,,11,unclassified,no WHO ATC code and no name rule,
+haemophilus type b conjugate vaccine,haemophilus type b conjugate vaccine,,,11,biologic,name rule: biologic product,https://atcddd.fhi.no/atc_ddd_index/
+interferon alpha 2b,interferon alpha 2b,,,11,biologic,name rule: biologic product,https://atcddd.fhi.no/atc_ddd_index/
+benzyl nicotinate,benzyl nicotinate,7191,,11,unclassified,no WHO ATC code and no name rule,
+ambrisentan,ambrisentan,6918493,C02KX02,11,pass,,
+atazanavir,atazanavir,148192,J05AE08,11,antimicrobial,ATC J05: antivirals for systemic use,https://www.who.int/publications/i/item/9789241509763
+methyl sulfonyl methane,methyl sulfonyl methane,6213,,11,unclassified,no WHO ATC code and no name rule,
+rocuronium,rocuronium,441290,M03AC09,11,pass,,
+sterile water,sterile water,,,10,unclassified,no WHO ATC code and no name rule,
+stanozolol,stanozolol,25249,A14AA02,10,hormone,ATC A14: anabolic agents for systemic use,https://atcddd.fhi.no/atc_ddd_index/
+baricitinib,baricitinib,44205240,L04AF02,10,cytotoxic,ATC L04: immunosuppressants,https://www.cdc.gov/niosh/docs/2025-103/
+fludarabine,fludarabine,657237,L01BB05,10,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+cycloserine,cycloserine,6234,J04AB01,10,antimicrobial,ATC J04: antimycobacterials,https://www.who.int/publications/i/item/9789241509763
+aprotinin,aprotinin,16130295,B02AB01,10,pass,,
+abacavir,abacavir,441300,J05AF06,10,antimicrobial,ATC J05: antivirals for systemic use,https://www.who.int/publications/i/item/9789241509763
+vitamin b3(nicotinic acid),vitamin b3(nicotinic acid),938,C04AC01;C10AD02,10,pass,,
+adrenochrome monosemicarbazone,adrenochrome monosemicarbazone,2557,B02BX02,10,pass,,
+zinc gluconate,zinc gluconate,443445,A12CB02,10,pass,,
+tianeptine,tianeptine,68870,N06AX14,10,pass,,
+buclizine,buclizine,6729,R06AE01,10,pass,,
+framycetin,framycetin,8378,A01AB08;A07AA01;B05CA09;D06AX04;D09AA01;J01GB05;R01AX08;R02AB01;S01AA03;S01AA07;S02AA07;S03AA01,10,antimicrobial,ATC A01AB: anti-infectives for local oral treatment,https://www.who.int/publications/i/item/9789241509763
+recombinant human epidermal growth factor,recombinant human epidermal growth factor,,,10,biologic,name rule: biologic product,https://atcddd.fhi.no/atc_ddd_index/
+riociguat,riociguat,11304743,C02KX05,10,pass,,
+pholcodine,pholcodine,5311356,R05DA08,10,controlled,ATC R05DA: opium alkaloids and derivatives (cough),https://dor.gov.in/narcotic-drugs-and-psychotropic-substances
+nevirapine,nevirapine,4463,J05AG01,10,antimicrobial,ATC J05: antivirals for systemic use,https://www.who.int/publications/i/item/9789241509763
+denosumab,denosumab,,M05BX04,10,biologic,name rule: biologic product,https://atcddd.fhi.no/atc_ddd_index/
+bivalirudin,bivalirudin,16129704,B01AE06,10,pass,,
+feracrylum,feracrylum,,,10,unclassified,no WHO ATC code and no name rule,
+human hepatitis b immunoglobulin,human hepatitis b immunoglobulin,,,10,biologic,name rule: biologic product,https://atcddd.fhi.no/atc_ddd_index/
+dimethyl fumarate,dimethyl fumarate,637568,L04AX07,10,cytotoxic,ATC L04: immunosuppressants,https://www.cdc.gov/niosh/docs/2025-103/
+quinapril,quinapril,54892,C09AA06,10,pass,,
+kanamycin,kanamycin,6032,A07AA08;J01GB04;S01AA24,10,antimicrobial,ATC A07A: intestinal anti-infectives,https://www.who.int/publications/i/item/9789241509763
+amylmetacresol,amylmetacresol,14759,,10,unclassified,no WHO ATC code and no name rule,
+vasopressin,vasopressin,,H01BA01,10,hormone,ATC H: systemic hormonal preparations (excl. sex hormones and insulins),https://atcddd.fhi.no/atc_ddd_index/
+diatrizoic acid,diatrizoic acid,2140,V08AA01,10,pass,,
+dipyridamole,dipyridamole,3108,B01AC07,10,pass,,
+oxybutynin,oxybutynin,4634,G04BD04,9,pass,,
+doxazosin,doxazosin,3157,C02CA04,9,pass,,
+aminophylline,aminophylline,9433,R03DA04;R03DA05,9,pass,,
+astemizole,astemizole,2247,R06AX11,9,pass,,
+didanosine,didanosine,135398739,J05AF02,9,antimicrobial,ATC J05: antivirals for systemic use,https://www.who.int/publications/i/item/9789241509763
+tenofovir alafenamide,tenofovir alafenamide,9574768,J05AF13,9,antimicrobial,ATC J05: antivirals for systemic use,https://www.who.int/publications/i/item/9789241509763
+milrinone,milrinone,4197,C01CE02,9,pass,,
+rebamipide,rebamipide,5042,A02BX14,9,pass,,
+rasagiline,rasagiline,3052776,N04BD02,9,pass,,
+naltrexone,naltrexone,5360515,N07BB04,9,pass,,
+cadexomer iodine,cadexomer iodine,,D03AX01,9,pass,,
+colchicine,colchicine,6167,M04AC01,9,pass,,
+buserelin,buserelin,50225,L02AE01,9,hormone,ATC L02: endocrine therapy (antineoplastic),https://www.cdc.gov/niosh/docs/2025-103/
+cyclandelate,cyclandelate,2893,C04AX01,9,pass,,
+alpha glycerylphosphorylcholine,alpha glycerylphosphorylcholine,,,9,unclassified,no WHO ATC code and no name rule,
+afatinib dimaleate,afatinib dimaleate,15606394,L01EB03,9,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+tulobuterol,tulobuterol,5606,R03AC11;R03CC11,9,pass,,
+zopiclone,zopiclone,5735,N05CF01,9,controlled,ATC N05CF: benzodiazepine-related hypnotics (Z-drugs),https://dor.gov.in/narcotic-drugs-and-psychotropic-substances
+pyridoxal-5-phosphate,pyridoxal-5-phosphate,1051,A11HA06,9,pass,,
+daptomycin,daptomycin,21585658,J01XX09,9,antimicrobial,ATC J01: antibacterials for systemic use,https://www.who.int/publications/i/item/9789241509763
+nadroparin,nadroparin,,B01AB06,9,biologic,ATC B01AB: heparin group,https://atcddd.fhi.no/atc_ddd_index/
+benzathine penicillin g,benzathine penicillin g,15232,J01CE08,9,antimicrobial,ATC J01: antibacterials for systemic use,https://www.who.int/publications/i/item/9789241509763
+polio vaccine,polio vaccine,,,9,biologic,name rule: biologic product,https://atcddd.fhi.no/atc_ddd_index/
+ephedrine,ephedrine,9294,C01CA26;R01AA03;R01AB05;R03CA02;S01FB02,9,pass,,
+conjugated estrogens,conjugated estrogens,45357473,G03CA57,9,hormone,ATC G03: sex hormones and modulators of the genital system,https://www.cdc.gov/niosh/docs/2025-103/
+"meningococcal vaccine (group a, c, y & w-135)","meningococcal vaccine (group a, c, y & w-135)",,,9,biologic,name rule: biologic product,https://atcddd.fhi.no/atc_ddd_index/
+clinidipine,clinidipine,,,9,unclassified,no WHO ATC code and no name rule,
+rimonabant,rimonabant,104850,A08AX01,9,pass,,
+hemocoagulase,hemocoagulase,,,9,biologic,name rule: enzyme (protein),https://atcddd.fhi.no/atc_ddd_index/
+calcium gluconate,calcium gluconate,9290,A12AA03;B05XA19;D11AX03,9,pass,,
+somatropin,somatropin,,H01AC01,9,hormone,ATC H: systemic hormonal preparations (excl. sex hormones and insulins),https://atcddd.fhi.no/atc_ddd_index/
+asenapine,asenapine,163091,N05AH05,9,pass,,
+varicella vaccine (live) attenuated,varicella vaccine (live) attenuated,,,8,biologic,name rule: biologic product,https://atcddd.fhi.no/atc_ddd_index/
+testosterone propionate,testosterone propionate,5995,G03BA03,8,hormone,ATC G03: sex hormones and modulators of the genital system,https://www.cdc.gov/niosh/docs/2025-103/
+noscapine,noscapine,275196,R05DA07,8,pass,,
+terfenadine,terfenadine,5405,R06AX12,8,pass,,
+efonidipine,efonidipine,119171,,8,unclassified,no WHO ATC code and no name rule,
+disodium edetate,disodium edetate,636371,,8,unclassified,no WHO ATC code and no name rule,
+cabozantinib,cabozantinib,25102847,L01EX07,8,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+idebenone,idebenone,3686,N06BX13,8,pass,,
+methyldopa,methyldopa,38853,C02AB01;C02AB02,8,pass,,
+colostrum,colostrum,,,8,unclassified,no WHO ATC code and no name rule,
+darunavir,darunavir,213039,J05AE10,8,antimicrobial,ATC J05: antivirals for systemic use,https://www.who.int/publications/i/item/9789241509763
+acamprosate,acamprosate,71158,N07BB03,8,pass,,
+insulin lispro protamine,insulin lispro protamine,16132438,A10AB04;A10AC04;A10AD04,8,biologic,ATC A10A: insulins and analogues,https://atcddd.fhi.no/atc_ddd_index/
+dapsone,dapsone,2955,D10AX05;J04BA02,8,antimicrobial,ATC J04: antimycobacterials,https://www.who.int/publications/i/item/9789241509763
+trospium,trospium,5284632,G04BD09,8,pass,,
+vitamin a,retinol,445354,A11CA01;D10AD02;R01AX02;S01XA02,8,pass,,
+hesperidin,hesperidin,10621,,8,unclassified,no WHO ATC code and no name rule,
+pepsin,pepsin,,A09AA03,8,biologic,ATC A09A: digestives incl. enzymes,https://atcddd.fhi.no/atc_ddd_index/
+selegiline,selegiline,26757,N04BD01,8,pass,,
+measles vaccine (live),measles vaccine (live),,,8,biologic,name rule: biologic product,https://atcddd.fhi.no/atc_ddd_index/
+sorafenib,sorafenib,216239,L01EX02,8,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+hyaluronidase,hyaluronidase,,B06AA03,8,biologic,name rule: biologic product,https://atcddd.fhi.no/atc_ddd_index/
+eribulin mesylate,eribulin mesylate,17755248,L01XX41,8,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+paradichlorobenzene,paradichlorobenzene,4685,,8,unclassified,no WHO ATC code and no name rule,
+amifostine,amifostine,2141,V03AF05,8,pass,,
+penicillamine,penicillamine,5852,M01CC01,7,pass,,
+agomelatine,agomelatine,82148,N06AX22,7,pass,,
+alfacalcidol,alfacalcidol,5282181,A11CC03,7,pass,,
+ozagrel,ozagrel,5282440,,7,unclassified,no WHO ATC code and no name rule,
+estriol,estriol,5756,G03CA04;G03CC06,7,hormone,ATC G03: sex hormones and modulators of the genital system,https://www.cdc.gov/niosh/docs/2025-103/
+pazopanib,pazopanib,10113978,L01EX03,7,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+parecoxib,parecoxib,119828,M01AH04,7,pass,,
+flutamide,flutamide,3397,L02BB01,7,hormone,ATC L02: endocrine therapy (antineoplastic),https://www.cdc.gov/niosh/docs/2025-103/
+bempedoic acid,bempedoic acid,10472693,C10AX15,7,pass,,
+vardenafil,vardenafil,135400189,G04BE09,7,pass,,
+electrolytes,electrolytes,,B05BB01,7,pass,,
+teriflunomide,teriflunomide,54684141,L04AK02,7,cytotoxic,ATC L04: immunosuppressants,https://www.cdc.gov/niosh/docs/2025-103/
+etanercept,etanercept,,L04AB01,7,cytotoxic,ATC L04: immunosuppressants,https://www.cdc.gov/niosh/docs/2025-103/
+triptorelin,triptorelin,25074470,L02AE04,7,hormone,ATC L02: endocrine therapy (antineoplastic),https://www.cdc.gov/niosh/docs/2025-103/
+n-butyl-2-cyanoacrylate,n-butyl-2-cyanoacrylate,23087,,7,unclassified,no WHO ATC code and no name rule,
+iron isomaltoside,iron isomaltoside,,,7,unclassified,no WHO ATC code and no name rule,
+lercanidipine,lercanidipine,65866,C08CA13,7,pass,,
+aloe vera,aloe vera,,,7,unclassified,no WHO ATC code and no name rule,
+cisatracurium,cisatracurium,62887,M03AC11,7,pass,,
+potassium iodide,potassium iodide,4875,R05CA02;S01XA04;V03AB21,7,pass,,
+ferrous bisglycinate,ferrous bisglycinate,9837124,B05CX03,7,pass,,
+reboxetine,reboxetine,127151,N06AX18,7,pass,,
+streptomycin,streptomycin,19649,A07AA04;J01GA01,7,antimicrobial,ATC A07A: intestinal anti-infectives,https://www.who.int/publications/i/item/9789241509763
+busulfan,busulfan,2478,L01AB01,7,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+euphorbia prostrata extract,euphorbia prostrata extract,,,7,unclassified,no WHO ATC code and no name rule,
+cefetamet,cefetamet,5487888,J01DD10,7,antimicrobial,ATC J01: antibacterials for systemic use,https://www.who.int/publications/i/item/9789241509763
+pyridoxamine dihydrochloride,pyridoxamine dihydrochloride,10664,,7,unclassified,no WHO ATC code and no name rule,
+capreomycin,capreomycin,3000502,J04AB30,7,antimicrobial,ATC J04: antimycobacterials,https://www.who.int/publications/i/item/9789241509763
+flucloxacillin sodium,flucloxacillin sodium,23667629,J01CF05,7,antimicrobial,ATC J01: antibacterials for systemic use,https://www.who.int/publications/i/item/9789241509763
+satranidazole,satranidazole,41841,P01AB08,7,antimicrobial,"ATC P01: antiprotozoals (incl. nitroimidazoles, antimalarials)",https://www.who.int/publications/i/item/9789241509763
+iguratimod,iguratimod,124246,,7,unclassified,no WHO ATC code and no name rule,
+prothionamide,prothionamide,666418,J04AD01,7,antimicrobial,ATC J04: antimycobacterials,https://www.who.int/publications/i/item/9789241509763
+freeze-dried live attenuated hepatitis a vaccine,freeze-dried live attenuated hepatitis a vaccine,,,7,biologic,name rule: biologic product,https://atcddd.fhi.no/atc_ddd_index/
+exemestane,exemestane,60198,L02BG06,7,hormone,ATC L02: endocrine therapy (antineoplastic),https://www.cdc.gov/niosh/docs/2025-103/
+piperazine,piperazine,4837,P02CB01,7,antimicrobial,ATC P02: anthelmintics,https://www.who.int/publications/i/item/9789241509763
+captopril,captopril,44093,C09AA01,7,pass,,
+s-adenosyl l-methoinine disulfate tosylate,s-adenosyl l-methoinine disulfate tosylate,,,7,unclassified,no WHO ATC code and no name rule,
+s-metoprolol succinate,s-metoprolol succinate,157716,,7,unclassified,no WHO ATC code and no name rule,
+salmonella typhi vaccine,salmonella typhi vaccine,,,7,biologic,name rule: biologic product,https://atcddd.fhi.no/atc_ddd_index/
+metamizole,metamizole,3111,N02BB02,7,pass,,
+menadione,menadione,4055,B02BA02,7,pass,,
+granulocyte colony stimulating factor,granulocyte colony stimulating factor,,,7,unclassified,no WHO ATC code and no name rule,
+chlorambucil,chlorambucil,2708,L01AA02,7,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+"rotavirus vaccine (live attenuated,oral)","rotavirus vaccine (live attenuated,oral)",,,7,biologic,name rule: biologic product,https://atcddd.fhi.no/atc_ddd_index/
+mercaptopurine,mercaptopurine,667490,L01BB02,7,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+tolnaftate,tolnaftate,5510,D01AE18,6,antimicrobial,ATC D01: antifungals for dermatological use,https://www.who.int/publications/i/item/9789241509763
+topotecan,topotecan,60700,L01CE01,6,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+eflornithine,eflornithine,3009,D11AX16;L01XX79;P01CX03,6,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+alcaftadine,alcaftadine,19371515,S01GX11,6,pass,,
+isopropamide,isopropamide,3775,A03AB09,6,pass,,
+bosutinib,bosutinib,5328940,L01EA04,6,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+alprostadil,alprostadil,5280723,C01EA01;G04BE01,6,pass,,
+almotriptan,almotriptan,123606,N02CC05,6,pass,,
+nitrendipine,nitrendipine,4507,C08CA08,6,pass,,
+ethylmorphine,ethylmorphine,5359271,R05DA01;S01XA06,6,controlled,ATC R05DA: opium alkaloids and derivatives (cough),https://dor.gov.in/narcotic-drugs-and-psychotropic-substances
+oxyphenbutazone,oxyphenbutazone,4641,M01AA03;M02AA04;S01BC02,6,pass,,
+octenidine,octenidine,51167,A01AB24;R02AA21,6,antimicrobial,ATC A01AB: anti-infectives for local oral treatment,https://www.who.int/publications/i/item/9789241509763
+suxamethonium,suxamethonium,5314,M03AB01,6,pass,,
+sodium feredetate,sodium feredetate,27461,B03AB03,6,pass,,
+carbazochrome,carbazochrome,2557,B02BX02,6,pass,,
+cariprazine,cariprazine,11154555,N05AX15,6,pass,,
+pentosan polysulfate sodium,pentosan polysulfate sodium,,C05BA04;G04BX15,6,pass,,
+safinamide,safinamide,131682,N04BD03,6,pass,,
+pimecrolimus,pimecrolimus,6509979,D11AH02,6,pass,,
+placenta extracts,placenta extracts,,,6,unclassified,no WHO ATC code and no name rule,
+pine bark extract,pine bark extract,,,6,unclassified,no WHO ATC code and no name rule,
+phenyl mercuric nitrate,phenyl mercuric nitrate,16683092,,6,unclassified,no WHO ATC code and no name rule,
+mephentermine,mephentermine,3677,C01CA11,6,pass,,
+reteplase,reteplase,,B01AD07,6,biologic,ATC B01AD: enzymes (thrombolytics),https://atcddd.fhi.no/atc_ddd_index/
+felodipine,felodipine,3333,C08CA02,6,pass,,
+protamine sulfate,protamine sulfate,,V03AB14,6,pass,,
+piroctone olamine,piroctone olamine,50258,,6,unclassified,no WHO ATC code and no name rule,
+pyritinol,pyritinol,14190,N06BX02,6,pass,,
+purified vi polysaccharide typhoid vaccine,purified vi polysaccharide typhoid vaccine,,,6,biologic,name rule: biologic product,https://atcddd.fhi.no/atc_ddd_index/
+succinyl choline chloride,succinyl choline chloride,5314,M03AB01,6,pass,,
+inactivated japanese encephalitis virus protein,inactivated japanese encephalitis virus protein,,,6,biologic,name rule: biologic product,https://atcddd.fhi.no/atc_ddd_index/
+policosanol,policosanol,,C10AX08,6,pass,,
+moclobemide,moclobemide,4235,N06AG02,6,pass,,
+crotamiton,crotamiton,2883,,6,unclassified,no WHO ATC code and no name rule,
+canagliflozin,canagliflozin,24812758,A10BK02,6,pass,,
+gamma benzene hexachloride,gamma benzene hexachloride,727,,6,unclassified,no WHO ATC code and no name rule,
+cefuroxime axetil,cefuroxime axetil,6321416,J01DC02;S01AA27,6,antimicrobial,ATC J01: antibacterials for systemic use,https://www.who.int/publications/i/item/9789241509763
+hydroxyethyl starch(hes),hydroxyethyl starch(hes),,,6,unclassified,no WHO ATC code and no name rule,
+tannic acid,tannic acid,16129778,,6,unclassified,no WHO ATC code and no name rule,
+iohexol,iohexol,3730,V08AB02,6,pass,,
+recombinant human erythropoietin beta,recombinant human erythropoietin beta,,,6,biologic,name rule: biologic product,https://atcddd.fhi.no/atc_ddd_index/
+mexiletine,mexiletine,4178,C01BB02,6,pass,,
+butenafine,butenafine,2484,D01AE23,6,antimicrobial,ATC D01: antifungals for dermatological use,https://www.who.int/publications/i/item/9789241509763
+stabilized oxychloro,stabilized oxychloro,,,6,unclassified,no WHO ATC code and no name rule,
+flurazepam,flurazepam,3393,N05CD01,6,controlled,ATC N05CD: benzodiazepine hypnotics,https://dor.gov.in/narcotic-drugs-and-psychotropic-substances
+desoximetasone,desoximetasone,5311067,D07AC03;D07XC02,6,pass,,
+dactinomycin,dactinomycin,457193,L01DA01,6,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+n-acetylcarnosine,n-acetylcarnosine,9903482,,6,unclassified,no WHO ATC code and no name rule,
+alogliptin,alogliptin,11450633,A10BH04,6,pass,,
+vitamin k,phytonadione,5284607,B02BA01,6,pass,,
+zinc bisglycinate,zinc bisglycinate,151910,B05CX03,6,pass,,
+naloxone,naloxone,5284596,A06AH04;V03AB15,6,pass,,
+daunorubicin,daunorubicin,30323,L01DB02,6,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+proguanil,proguanil,6178111,P01BB01,6,antimicrobial,"ATC P01: antiprotozoals (incl. nitroimidazoles, antimalarials)",https://www.who.int/publications/i/item/9789241509763
+nabumetone,nabumetone,4409,M01AX01,6,pass,,
+naftopidil,naftopidil,4418,,6,unclassified,no WHO ATC code and no name rule,
+lanthanum carbonate,lanthanum carbonate,168924,V03AE03,6,pass,,
+topiroxostat,topiroxostat,5288320,,6,unclassified,no WHO ATC code and no name rule,
+alpha-amylase,alpha-amylase,,,6,biologic,name rule: enzyme (protein),https://atcddd.fhi.no/atc_ddd_index/
+alginic acid,alginic acid,,A02BX13,6,pass,,
+urea,urea,1176,B05BC02;D02AE01,6,pass,,
+zolmitriptan,zolmitriptan,60857,N02CC03,6,pass,,
+troxerutin,troxerutin,5486699,C05CA04,6,pass,,
+zotepine,zotepine,5736,N05AX11,6,pass,,
+uniflexin,uniflexin,,,5,unclassified,no WHO ATC code and no name rule,
+insulin aspart protamine,insulin aspart protamine,16132418,A10AB05;A10AD05,5,biologic,ATC A10A: insulins and analogues,https://atcddd.fhi.no/atc_ddd_index/
+insulin degludec,insulin degludec,118984462,A10AE06,5,biologic,ATC A10A: insulins and analogues,https://atcddd.fhi.no/atc_ddd_index/
+l-carnitine l-tartrate,levocarnitine l-tartrate,57349413,,5,unclassified,no WHO ATC code and no name rule,
+triamterene,triamterene,5546,C03DB02,5,pass,,
+xantinol nicotinate,xantinol nicotinate,9912,C04AD02,5,pass,,
+flucytosine,flucytosine,3366,D01AE21;J02AX01,5,antimicrobial,ATC D01: antifungals for dermatological use,https://www.who.int/publications/i/item/9789241509763
+procarbazine,procarbazine,4915,L01XB01,5,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+remdesivir,remdesivir,121304016,J05AB16,5,antimicrobial,ATC J05: antivirals for systemic use,https://www.who.int/publications/i/item/9789241509763
+rasburicase,rasburicase,,V03AF07,5,biologic,name rule: enzyme (protein),https://atcddd.fhi.no/atc_ddd_index/
+mitoxantrone,mitoxantrone,4212,L01DB07,5,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+epinastine,epinastine,3241,R06AX24;S01GX10,5,pass,,
+nicergoline,nicergoline,34040,C04AE02,5,pass,,
+fenpiverinium,fenpiverinium,71490,A03AB21,5,pass,,
+evening primrose oil,evening primrose oil,,,5,unclassified,no WHO ATC code and no name rule,
+plerixafor,plerixafor,65015,L03AX16,5,biologic,"ATC L03: immunostimulants (interferons, colony stimulating factors)",https://atcddd.fhi.no/atc_ddd_index/
+phenazone,phenazone,2206,N02BB01;S02DA03,5,pass,,
+dinoprostone,dinoprostone,5280360,G02AD02,5,hormone,ATC G02AD: prostaglandins (uterotonic),https://www.cdc.gov/niosh/docs/2025-103/
+ruxolitinib,ruxolitinib,25126798,D11AH09;L01EJ01,5,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+methdilazine,methdilazine,14677,R06AD04,5,pass,,
+mesterolone,mesterolone,15020,G03BB01,5,hormone,ATC G03: sex hormones and modulators of the genital system,https://www.cdc.gov/niosh/docs/2025-103/
+glatiramer acetate,glatiramer acetate,,L03AX13,5,biologic,"ATC L03: immunostimulants (interferons, colony stimulating factors)",https://atcddd.fhi.no/atc_ddd_index/
+glycine,glycine,750,B05CX03,5,pass,,
+chlorocresol,chlorocresol,1732,,5,unclassified,no WHO ATC code and no name rule,
+romiplostim,romiplostim,,B02BX04,5,pass,,
+roxatidine,roxatidine,91276,A02BA06,5,pass,,
+clemastine,clemastine,26987,D04AA14;R06AA04,5,pass,,
+sotalol,sotalol,5253,C07AA07,5,pass,,
+carisoprodol,carisoprodol,2576,M03BA02,5,pass,,
+carmustine,carmustine,2578,L01AD01,5,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+caroverine,caroverine,65709,A03AX11,5,pass,,
+magnesium bisglycinate,magnesium bisglycinate,84645,B05CX03,5,pass,,
+magnesium sulphate,magnesium sulfate,24083,A06AD04;A12CC02;B05XA05;D11AX05;V04CC02,5,pass,,
+lomustine,lomustine,3950,L01AD02,5,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+beta-cyclodextrin,beta-cyclodextrin,444041,,5,unclassified,no WHO ATC code and no name rule,
+betaxolol,betaxolol,2369,C07AB05;S01ED02,5,pass,,
+astaxanthin,astaxanthin,5281224,,5,unclassified,no WHO ATC code and no name rule,
+tibolone,tibolone,444008,G03CX01,5,hormone,ATC G03: sex hormones and modulators of the genital system,https://www.cdc.gov/niosh/docs/2025-103/
+benzoic acid,benzoic acid,243,,5,unclassified,no WHO ATC code and no name rule,
+hyoscyamine,hyoscyamine,154417,A03BA03,5,pass,,
+levosimendan,levosimendan,3033825,C01CX08,5,pass,,
+balsalazide,balsalazide,54585,A07EC04,5,pass,,
+benazepril,benazepril,5362124,C09AA07,5,pass,,
+tetrabenazine,tetrabenazine,6018,N07XX06,5,pass,,
+octinoxate,octinoxate,5355130,D02BA02,5,pass,,
+nitrofurazone,nitrofurazone,5447130,B05CA03;D08AF01;D09AA03;P01CC02;S01AX04;S02AA02,5,antimicrobial,"ATC P01: antiprotozoals (incl. nitroimidazoles, antimalarials)",https://www.who.int/publications/i/item/9789241509763
+esmolol,esmolol,59768,C07AB09,5,pass,,
+equine rabies immunoglobulin,equine rabies immunoglobulin,,,5,biologic,name rule: biologic product,https://atcddd.fhi.no/atc_ddd_index/
+penfluridol,penfluridol,33630,N05AG03,5,pass,,
+papaverine,papaverine,4680,A03AD01;G04BE02,5,pass,,
+dolutegravir,dolutegravir,54726191,J05AJ03,5,antimicrobial,ATC J05: antivirals for systemic use,https://www.who.int/publications/i/item/9789241509763
+oxytocics and prostaglandin e1 e2 and products for cervical dilatation,oxytocics and prostaglandin e1 e2 and products for cervical dilatation,,,5,unclassified,no WHO ATC code and no name rule,
+otilonium bromide,otilonium bromide,72092,A03AB06,5,pass,,
+vinblastine,vinblastine,13342,L01CA01,5,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+zinc sulphate monohydrate,zinc sulfate monohydrate,62639,A12CB01;A12CB02;A12CB04;A16AX05;B05XA12;B05XA18,5,pass,,
+zaltoprofen,zaltoprofen,5720,,4,unclassified,no WHO ATC code and no name rule,
+rucaparib,rucaparib,9931954,L01XK03,4,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+sodium aminosalicylate,sodium aminosalicylate,16211148,J04AA01;J04AA02,4,antimicrobial,ATC J04: antimycobacterials,https://www.who.int/publications/i/item/9789241509763
+selexipag,selexipag,9913767,B01AC27,4,pass,,
+s-etodolac,s-etodolac,688461,,4,unclassified,no WHO ATC code and no name rule,
+pamabrom,pamabrom,11806,,4,unclassified,no WHO ATC code and no name rule,
+pancuronium,pancuronium,441289,M03AC01,4,pass,,
+pneumococcal polysaccharide vaccine,pneumococcal polysaccharide vaccine,,,4,biologic,name rule: biologic product,https://atcddd.fhi.no/atc_ddd_index/
+carbetocin,carbetocin,16681432,H01BB03,4,hormone,ATC H: systemic hormonal preparations (excl. sex hormones and insulins),https://atcddd.fhi.no/atc_ddd_index/
+avanafil,avanafil,9869929,G04BE10,4,pass,,
+dichlorobenzyl alcohol,dichlorobenzyl alcohol,15684,R02AA03,4,pass,,
+dihydralazine,dihydralazine,10230,C02DB01,4,pass,,
+omalizumab,omalizumab,,R03DX05,4,biologic,name rule: biologic product,https://atcddd.fhi.no/atc_ddd_index/
+hydroxocobalamin,hydroxocobalamin,44475014,B03BA03;V03AB33,4,pass,,
+calcium acetate,calcium acetate,6116,G01AD02;S02AA10;V03AE07,4,antimicrobial,ATC G01: gynecological anti-infectives,https://www.who.int/publications/i/item/9789241509763
+tegafur,tegafur,5386,L01BC03,4,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+sulfiram,sulfiram,7215,,4,unclassified,no WHO ATC code and no name rule,
+standard common krait venom (bangarus caeruleus),standard common krait venom (bangarus caeruleus),,,4,unclassified,no WHO ATC code and no name rule,
+ringer's lactate,ringer's lactate,6335487,,4,unclassified,no WHO ATC code and no name rule,
+ramosetron,ramosetron,108000,,4,unclassified,no WHO ATC code and no name rule,
+standard cobra venom (naja naja),standard cobra venom (naja naja),,,4,unclassified,no WHO ATC code and no name rule,
+potassium magnesium citrate,potassium magnesium citrate,10437763,A09AB04;A12BA30,4,biologic,ATC A09A: digestives incl. enzymes,https://atcddd.fhi.no/atc_ddd_index/
+idarubicin,idarubicin,42890,L01DB06,4,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+butorphanol,butorphanol,5361092,N02AF01,4,controlled,ATC N02A: opioids,https://dor.gov.in/narcotic-drugs-and-psychotropic-substances
+bacterial lysate,bacterial lysate,,,4,unclassified,no WHO ATC code and no name rule,
+nicotinic acid,nicotinic acid,938,C04AC01;C10AD02,4,pass,,
+dextran 40,dextran 40,,,4,unclassified,no WHO ATC code and no name rule,
+macitentan,macitentan,16004692,C02KX04,4,pass,,
+methimazole,methimazole,1349907,H03BB02,4,hormone,ATC H: systemic hormonal preparations (excl. sex hormones and insulins),https://atcddd.fhi.no/atc_ddd_index/
+chlormezanone,chlormezanone,2717,M03BB02,4,pass,,
+hydrotalcite,hydrotalcite,73415812,A02AD04,4,pass,,
+tiagabine,tiagabine,60648,N03AG06,4,pass,,
+thiotepa,thiotepa,5453,L01AC01,4,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+poliomyelitis virus type 1,poliomyelitis virus type 1,,,4,biologic,name rule: biologic product,https://atcddd.fhi.no/atc_ddd_index/
+poliomyelitis virus type 2,poliomyelitis virus type 2,,,4,biologic,name rule: biologic product,https://atcddd.fhi.no/atc_ddd_index/
+phenoxybenzamine,phenoxybenzamine,4768,C04AX02,4,pass,,
+podophyllum resin,podophyllum resin,11979494,,4,unclassified,no WHO ATC code and no name rule,
+pegylated interferon alpha 2a,pegylated interferon alpha 2a,,,4,biologic,name rule: biologic product,https://atcddd.fhi.no/atc_ddd_index/
+dulaglutide,dulaglutide,,A10BJ05,4,pass,,
+arsenic trioxide,arsenic trioxide,14888,L01XX27,4,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+econazole,econazole,3198,D01AC03;G01AF05,4,antimicrobial,ATC D01: antifungals for dermatological use,https://www.who.int/publications/i/item/9789241509763
+antithymocyte immunoglobulins,antithymocyte immunoglobulins,,,4,biologic,name rule: biologic product,https://atcddd.fhi.no/atc_ddd_index/
+parnaparin,parnaparin,,B01AB07,4,biologic,ATC B01AB: heparin group,https://atcddd.fhi.no/atc_ddd_index/
+uracil,uracil,1174,,4,unclassified,no WHO ATC code and no name rule,
+abemaciclib,abemaciclib,46220502,L01EF03,4,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+inositol nicotinate,inositol nicotinate,3720,C04AC03,4,pass,,
+lacidipine,lacidipine,5311217,C08CA09,4,pass,,
+alcohol,alcohol,702,D08AX08;V03AB16;V03AZ01,4,pass,,
+aliskiren,aliskiren,5493444,C09XA02,4,pass,,
+ammonium lactate,ammonium lactate,62358,B05XA04;G01AD01;G04BA01,4,antimicrobial,ATC G01: gynecological anti-infectives,https://www.who.int/publications/i/item/9789241509763
+l glutathione reduced,l glutathione reduced,,,4,unclassified,no WHO ATC code and no name rule,
+pegylated recombinant human erythropoietin,pegylated recombinant human erythropoietin,,,4,biologic,name rule: biologic product,https://atcddd.fhi.no/atc_ddd_index/
+halometasone,halometasone,9846332,D07AC12,4,pass,,
+quiniodochlor,quiniodochlor,2788,D08AH30;D09AA10;G01AC02;P01AA02;S02AA05,4,antimicrobial,ATC G01: gynecological anti-infectives,https://www.who.int/publications/i/item/9789241509763
+fibrinogen,fibrinogen,,,4,unclassified,no WHO ATC code and no name rule,
+fimasartan,fimasartan,9870652,C09CA10,4,pass,,
+fosinopril,fosinopril,9601226,C09AA09,4,pass,,
+galantamine,galantamine,9651,N06DA04,4,pass,,
+lycopene,lycopene,446925,,4,unclassified,no WHO ATC code and no name rule,
+mianserin,mianserin,4184,N06AX03,4,pass,,
+inactivated influenza vaccine (quadrivalent),inactivated influenza vaccine (quadrivalent),,,4,biologic,name rule: biologic product,https://atcddd.fhi.no/atc_ddd_index/
+bemiparin,bemiparin,,B01AB12,4,biologic,ATC B01AB: heparin group,https://atcddd.fhi.no/atc_ddd_index/
+insulin glulisine,insulin glulisine,168324398,A10AB06,4,biologic,ATC A10A: insulins and analogues,https://atcddd.fhi.no/atc_ddd_index/
+phenazopyridine,phenazopyridine,4756,G04BX06,4,pass,,
+diphenoxylate,diphenoxylate,13505,A07DA01,4,pass,,
+iopromide,iopromide,3736,V08AB05,4,pass,,
+benzoin,benzoin,8400,,4,unclassified,no WHO ATC code and no name rule,
+interferon beta-1a,interferon beta-1a,,L03AB07,4,biologic,"ATC L03: immunostimulants (interferons, colony stimulating factors)",https://atcddd.fhi.no/atc_ddd_index/
+acetic acid,acetic acid,176,G01AD02;S02AA10,4,antimicrobial,ATC G01: gynecological anti-infectives,https://www.who.int/publications/i/item/9789241509763
+zuclopenthixol,zuclopenthixol,5311507,N05AF05,4,pass,,
+colloidal bismuth subcitrate,colloidal bismuth subcitrate,10101269,A02BX05;A09AB04,4,biologic,ATC A09A: digestives incl. enzymes,https://atcddd.fhi.no/atc_ddd_index/
+etomidate,etomidate,667484,N01AX07,4,pass,,
+mumps virus vaccine,mumps virus vaccine,,,4,biologic,name rule: biologic product,https://atcddd.fhi.no/atc_ddd_index/
+monobenzone,monobenzone,7638,D11AX13,4,pass,,
+fluorescein,fluorescein,16850,S01JA01,4,pass,,
+praziquantel,praziquantel,4891,P02BA01,4,antimicrobial,ATC P02: anthelmintics,https://www.who.int/publications/i/item/9789241509763
+pravastatin,pravastatin,54687,C10AA03,4,pass,,
+eltrombopag,eltrombopag,135449332,B02BX05,4,pass,,
+diphtheria immune globulin,diphtheria immune globulin,,,3,unclassified,no WHO ATC code and no name rule,
+palbociclib,palbociclib,5330286,L01EF01,3,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+oxyfedrin,oxyfedrin,5489012,C01DX03,3,pass,,
+dimethindene,dimethindene,21855,D04AA13;R06AB03,3,pass,,
+estramustine,estramustine,259331,L01XX11,3,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+onabotulinumtoxina,onabotulinumtoxina,,,3,unclassified,no WHO ATC code and no name rule,
+dithranol,dithranol,2202,D05AC01,3,pass,,
+cetilistat,cetilistat,9952916,,3,unclassified,no WHO ATC code and no name rule,
+seratrodast,seratrodast,2449,R03DX06,3,pass,,
+selenium,selenium,6326970,D11AC03,3,pass,,
+celiprolol,celiprolol,2663,C07AB08,3,pass,,
+magnesium hydroxide,magnesium hydroxide,73981,A02AA04;G04BX01,3,pass,,
+semaglutide,semaglutide,56843331,A10BJ06,3,pass,,
+chromium picolinate,chromium picolinate,151932,,3,unclassified,no WHO ATC code and no name rule,
+rubella vaccine (live),rubella vaccine (live),,,3,biologic,name rule: biologic product,https://atcddd.fhi.no/atc_ddd_index/
+omega-3 fatty acid,omega-3 fatty acid,,,3,unclassified,no WHO ATC code and no name rule,
+nitroprusside,nitroprusside,,C02DD01,3,pass,,
+human gamma globulin,human gamma globulin,,,3,unclassified,no WHO ATC code and no name rule,
+carfilzomib,carfilzomib,11556711,L01XG02,3,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+human rabies immunoglobulin,human rabies immunoglobulin,,,3,biologic,name rule: biologic product,https://atcddd.fhi.no/atc_ddd_index/
+epsilon aminocaproic acid,epsilon aminocaproic acid,564,B02AA01,3,pass,,
+erdosteine,erdosteine,65632,R05CB15,3,pass,,
+norgestrel,norgestrel,4542,,3,hormone,ATC (WHO combination entry) G03: sex hormones and modulators of the genital system,https://www.cdc.gov/niosh/docs/2025-103/
+disopyramide,disopyramide,3114,C01BA03,3,pass,,
+calcium lactate,calcium lactate,13144,A12AA05;G01AD01,3,antimicrobial,ATC G01: gynecological anti-infectives,https://www.who.int/publications/i/item/9789241509763
+bezafibrate,bezafibrate,39042,C10AB02,3,pass,,
+sulfamethopyrazine,sulfamethopyrazine,9047,J01ED02,3,antimicrobial,ATC J01: antibacterials for systemic use,https://www.who.int/publications/i/item/9789241509763
+rosehip,rosehip,,,3,unclassified,no WHO ATC code and no name rule,
+climbazole,climbazole,37907,,3,unclassified,no WHO ATC code and no name rule,
+interferon alpha 2a,interferon alpha 2a,,,3,biologic,name rule: biologic product,https://atcddd.fhi.no/atc_ddd_index/
+piperaquine,piperaquine,122262,,3,unclassified,no WHO ATC code and no name rule,
+levomilnacipran,levomilnacipran,6917779,N06AX28,3,pass,,
+tetracaine,tetracaine,5411,C05AD02;D04AB06;N01BA03;S01HA03,3,pass,,
+invert sugar,invert sugar,21924868,C05BB03,3,pass,,
+iopamidol,iopamidol,65492,V08AB04,3,pass,,
+levonorgestrel (intrauterine delivery system),levonorgestrel (intrauterine delivery system),13109,G03AC03;G03AD01,3,hormone,ATC G03: sex hormones and modulators of the genital system,https://www.cdc.gov/niosh/docs/2025-103/
+thrombin,thrombin,,B02BC06;B02BD30,3,biologic,ATC B02BD: blood coagulation factors,https://atcddd.fhi.no/atc_ddd_index/
+besifloxacin,besifloxacin,10178705,S01AE08,3,antimicrobial,ATC S01A: ophthalmological anti-infectives,https://www.who.int/publications/i/item/9789241509763
+phenyramidol (fenyramidol),phenyramidol (fenyramidol),,M03BX30,3,pass,,
+tocilizumab,tocilizumab,,L04AC07,3,cytotoxic,ATC L04: immunosuppressants,https://www.cdc.gov/niosh/docs/2025-103/
+tioconazole,tioconazole,5482,D01AC07;G01AF08,3,antimicrobial,ATC D01: antifungals for dermatological use,https://www.who.int/publications/i/item/9789241509763
+bacillus calmette-guerin strain,bacillus calmette-guerin strain,,,3,biologic,name rule: live microorganism (probiotic),https://atcddd.fhi.no/atc_ddd_index/
+benzoxonium chloride,benzoxonium chloride,29563,A01AB14;D08AJ05,3,antimicrobial,ATC A01AB: anti-infectives for local oral treatment,https://www.who.int/publications/i/item/9789241509763
+benzonatate,benzonatate,7699,R05DB01,3,pass,,
+tiapride,tiapride,5467,N05AL03,3,pass,,
+haemophilus influenzae type b capsular polysaccharide,haemophilus influenzae type b capsular polysaccharide,,,3,unclassified,no WHO ATC code and no name rule,
+cetuximab,cetuximab,,L01FE01,3,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+goserelin acetate,goserelin acetate,16052011,L02AE03,3,hormone,ATC L02: endocrine therapy (antineoplastic),https://www.cdc.gov/niosh/docs/2025-103/
+glucagon,glucagon,16132283,H04AA01,3,hormone,ATC H: systemic hormonal preparations (excl. sex hormones and insulins),https://atcddd.fhi.no/atc_ddd_index/
+mephenesin,mephenesin,4059,M03BX06,3,pass,,
+methoxy polyethylene glycol-epoetin beta,methoxy polyethylene glycol-epoetin beta,,B03XA03,3,biologic,ATC B03XA: erythropoiesis stimulants,https://atcddd.fhi.no/atc_ddd_index/
+choline fenofibrate,choline fenofibrate,11350701,C10AB11,3,pass,,
+cholestyramine,cholestyramine,,,3,unclassified,no WHO ATC code and no name rule,
+copper sulphate,copper sulfate,24462,V03AB20,3,pass,,
+ranibizumab,ranibizumab,,S01LA04,3,biologic,name rule: biologic product,https://atcddd.fhi.no/atc_ddd_index/
+thiamine nitrate,thiamine nitrate,10762,A11DA01,3,pass,,
+calcium chloride,calcium chloride,5284359,A12AA07;B05XA07;G04BA03,3,pass,,
+live freeze dried lactic acid bacteria and bifidobacteria,live freeze dried lactic acid bacteria and bifidobacteria,,,3,biologic,name rule: live microorganism (probiotic),https://atcddd.fhi.no/atc_ddd_index/
+vericiguat,vericiguat,54674461,C01DX22,3,pass,,
+fructo oligosaccharide,fructo oligosaccharide,,,3,unclassified,no WHO ATC code and no name rule,
+sulpiride,sulpiride,5355,N05AL01,3,pass,,
+evogliptin,evogliptin,25022354,A10BH07,3,pass,,
+imiquimod,imiquimod,57469,D06BB10,3,antimicrobial,ATC D06: antibiotics and chemotherapeutics for dermatological use,https://www.who.int/publications/i/item/9789241509763
+exenatide,exenatide,45588096,A10BJ01,3,pass,,
+dacomitinib,dacomitinib,11511120,L01EB07,3,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+fenoverine,fenoverine,72098,A03AX05,3,pass,,
+etidronate,etidronate,3305,M05BA01,3,pass,,
+nefopam,nefopam,4450,N02BG06,3,pass,,
+netarsudil,netarsudil,66599893,S01EX05,3,pass,,
+psoralen,psoralen,6199,,3,unclassified,no WHO ATC code and no name rule,
+fludrocortisone,fludrocortisone,31378,H02AA02,3,hormone,ATC H: systemic hormonal preparations (excl. sex hormones and insulins),https://atcddd.fhi.no/atc_ddd_index/
+isoprenaline,isoproterenol,3779,C01CA02;R03AB02;R03CB01,3,pass,,
+trypan blue,trypan blue,6296,S01KX02,3,pass,,
+abciximab,abciximab,,B01AC13,3,biologic,name rule: biologic product,https://atcddd.fhi.no/atc_ddd_index/
+troxipide,troxipide,5597,A02BX11,3,pass,,
+adefovir,adefovir,60172,,3,unclassified,no WHO ATC code and no name rule,
+vigabatrin,vigabatrin,5665,N03AG04,3,pass,,
+vilanterol,vilanterol,10184665,,3,pass,,
+trimipramine,trimipramine,5584,N06AA06,3,pass,,
+amlexanox,amlexanox,2161,A01AD07;R03DX01,3,pass,,
+amodiaquine,amodiaquine,2165,P01BA06,3,antimicrobial,"ATC P01: antiprotozoals (incl. nitroimidazoles, antimalarials)",https://www.who.int/publications/i/item/9789241509763
+docusate,docusate,11339,A06AA02,3,pass,,
+lacto bacillus rhamnosus,lacto bacillus rhamnosus,,,3,biologic,name rule: live microorganism (probiotic),https://atcddd.fhi.no/atc_ddd_index/
+l-glutamate,l-glutamate,33032,,3,unclassified,no WHO ATC code and no name rule,
+indinavir,indinavir,5362440,J05AE02,3,antimicrobial,ATC J05: antivirals for systemic use,https://www.who.int/publications/i/item/9789241509763
+vitamin b2,riboflavin,493570,A11HA04;S01XA26,3,pass,,
+lactobacillus sporogenes,lactobacillus sporogenes,,,3,biologic,name rule: live microorganism (probiotic),https://atcddd.fhi.no/atc_ddd_index/
+vitamin d,vitamin d,,,2,unclassified,no WHO ATC code and no name rule,
+acrivastine,acrivastine,5284514,R06AX18,2,pass,,
+lanolin,lanolin,,,2,unclassified,no WHO ATC code and no name rule,
+lemborexant,lemborexant,56944144,N05CJ02,2,pass,,
+infliximab,infliximab,,L04AB02,2,cytotoxic,ATC L04: immunosuppressants,https://www.cdc.gov/niosh/docs/2025-103/
+l-isoleucine,l-isoleucine,6306,,2,unclassified,no WHO ATC code and no name rule,
+l-leucine,l-leucine,6106,,2,unclassified,no WHO ATC code and no name rule,
+lactase,lactase,,,2,biologic,name rule: enzyme (protein),https://atcddd.fhi.no/atc_ddd_index/
+amrinone,amrinone,3698,C01CE01,2,pass,,
+ixabepilone,ixabepilone,6445540,L01DC04,2,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+tolmetin,tolmetin,5509,M01AB03;M02AA21,2,pass,,
+tribasic calcium phosphate,tribasic calcium phosphate,,,2,unclassified,no WHO ATC code and no name rule,
+pegaspargase,pegaspargase,,L01XX24,2,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+dronedarone,dronedarone,208898,C01BD07,2,pass,,
+ado-trastuzumab emtansine,ado-trastuzumab emtansine,,,2,biologic,name rule: biologic product,https://atcddd.fhi.no/atc_ddd_index/
+adapting electrolyte solutions,adapting electrolyte solutions,,,2,unclassified,no WHO ATC code and no name rule,
+allium cepa,allium cepa,,,2,unclassified,no WHO ATC code and no name rule,
+aflapin,aflapin,,,2,unclassified,no WHO ATC code and no name rule,
+trientine hydrochloride,trientine hydrochloride,71433,A16AX12,2,pass,,
+trimethoprim combinations,trimethoprim combinations,,,2,unclassified,no WHO ATC code and no name rule,
+antacids with anti spasmodics,antacids with anti spasmodics,,,2,unclassified,no WHO ATC code and no name rule,
+apomorphine,apomorphine,6005,G04BE07;N04BC07,2,pass,,
+arformoterol,arformoterol,3083544,,2,unclassified,no WHO ATC code and no name rule,
+vi capsular polysaccharide of salmonella typhi,vi capsular polysaccharide of salmonella typhi,,,2,unclassified,no WHO ATC code and no name rule,
+durvalumab,durvalumab,,L01FF03,2,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+eletriptan,eletriptan,77993,N02CC06,2,pass,,
+itolizumab,itolizumab,,,2,biologic,name rule: biologic product,https://atcddd.fhi.no/atc_ddd_index/
+alteplase,alteplase,,B01AD02;S01XA13,2,biologic,ATC B01AD: enzymes (thrombolytics),https://atcddd.fhi.no/atc_ddd_index/
+xylitol,xylitol,6912,,2,unclassified,no WHO ATC code and no name rule,
+tetanus immunoglobulin,tetanus immunoglobulin,,J06BB02,2,biologic,ATC J06: immune sera and immunoglobulins,https://atcddd.fhi.no/atc_ddd_index/
+lubiprostone,lubiprostone,157920,A06AX03,2,pass,,
+lynestrenol,lynestrenol,5857,G03AC02;G03DC03,2,hormone,ATC G03: sex hormones and modulators of the genital system,https://www.cdc.gov/niosh/docs/2025-103/
+histamine dihydrochloride,histamine dihydrochloride,5818,L03AX14,2,biologic,"ATC L03: immunostimulants (interferons, colony stimulating factors)",https://atcddd.fhi.no/atc_ddd_index/
+lixisenatide,lixisenatide,90472060,A10BJ03,2,pass,,
+lorlatinib,lorlatinib,71731823,L01ED05,2,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+imidapril,imidapril,5464343,C09AA16,2,pass,,
+liraglutide,liraglutide,16134956,A10BJ02,2,pass,,
+minodronic acid,minodronic acid,130956,,2,unclassified,no WHO ATC code and no name rule,
+mizolastine,mizolastine,65906,R06AX25,2,pass,,
+ferric citrate,ferric citrate,61300,A09AB04;V03AE08,2,biologic,ATC A09A: digestives incl. enzymes,https://atcddd.fhi.no/atc_ddd_index/
+gamma linolenic acid,gamma linolenic acid,5280933,D11AX02,2,pass,,
+ganirelix,ganirelix,16130957,H01CC01,2,hormone,ATC H: systemic hormonal preparations (excl. sex hormones and insulins),https://atcddd.fhi.no/atc_ddd_index/
+conivaptan,conivaptan,151171,C03XA02,2,pass,,
+methylene blue,methylene blue,6099,V03AB17;V04CG05,2,pass,,
+fluvastatin,fluvastatin,1548972,C10AA04,2,pass,,
+fosfestrol,fosfestrol,3032325,L02AA04,2,hormone,ATC L02: endocrine therapy (antineoplastic),https://www.cdc.gov/niosh/docs/2025-103/
+eprosartan,eprosartan,5281037,C09CA02,2,pass,,
+nelfinavir,nelfinavir,64143,J05AE04,2,antimicrobial,ATC J05: antivirals for systemic use,https://www.who.int/publications/i/item/9789241509763
+demeclocycline,demeclocycline,54680690,D06AA01;J01AA01,2,antimicrobial,ATC D06: antibiotics and chemotherapeutics for dermatological use,https://www.who.int/publications/i/item/9789241509763
+desidustat,desidustat,75593290,,2,unclassified,no WHO ATC code and no name rule,
+extractum cepae-cepalin,extractum cepae-cepalin,,,2,unclassified,no WHO ATC code and no name rule,
+felbinac,felbinac,3332,M02AA08,2,pass,,
+fenfluramine,fenfluramine,3337,A08AA02;N03AX26,2,pass,,
+naratriptan,naratriptan,4440,N02CC02,2,pass,,
+daratumumab,daratumumab,,L01FC01,2,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+molgramostim,molgramostim,,L03AA03,2,biologic,"ATC L03: immunostimulants (interferons, colony stimulating factors)",https://atcddd.fhi.no/atc_ddd_index/
+mucopolysaccharide polysulfate,mucopolysaccharide polysulfate,,,2,unclassified,no WHO ATC code and no name rule,
+fingolimod,fingolimod,107970,L04AE01,2,cytotoxic,ATC L04: immunosuppressants,https://www.cdc.gov/niosh/docs/2025-103/
+flecainide,flecainide,3356,C01BC04,2,pass,,
+potassium sulphate,potassium sulfate,24507,A12BA30,2,pass,,
+telbivudine,telbivudine,159269,J05AF11,2,antimicrobial,ATC J05: antivirals for systemic use,https://www.who.int/publications/i/item/9789241509763
+temsirolimus,temsirolimus,6918289,L01EG01,2,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+testosterone phenylpropionate,testosterone phenylpropionate,14743,,2,hormone,name rule: hormone (name rule),https://atcddd.fhi.no/atc_ddd_index/
+tacalcitol,tacalcitol,5283734,D05AX04,2,pass,,
+tadalafil ip,tadalafil ip,110635,G04BE08,2,pass,,
+tafluprost,tafluprost,9868491,S01EE05,2,pass,,
+calcium lactobionate,calcium lactobionate,11954336,,2,unclassified,no WHO ATC code and no name rule,
+sugammadex,sugammadex,6918585,V03AB35,2,pass,,
+butyl alcohol,butyl alcohol,263,,2,unclassified,no WHO ATC code and no name rule,
+sodium perborate monohydrate,sodium perborate monohydrate,23695970,A01AB19,2,antimicrobial,ATC A01AB: anti-infectives for local oral treatment,https://www.who.int/publications/i/item/9789241509763
+sodium stibogluconate,sodium stibogluconate,16683012,P01CB02,2,antimicrobial,"ATC P01: antiprotozoals (incl. nitroimidazoles, antimalarials)",https://www.who.int/publications/i/item/9789241509763
+sodium sulphate,sodium sulfate,24436,A06AD13;A12CA02,2,pass,,
+sodium tauroglycocholate,sodium tauroglycocholate,23688469,,2,unclassified,no WHO ATC code and no name rule,
+reviparin,reviparin,,B01AB08,2,biologic,ATC B01AB: heparin group,https://atcddd.fhi.no/atc_ddd_index/
+rifabutin,rifabutin,135415564,J04AB04,2,antimicrobial,ATC J04: antimycobacterials,https://www.who.int/publications/i/item/9789241509763
+reserpine,reserpine,5770,C02AA02,2,pass,,
+retapamulin,retapamulin,6918462,D06AX13,2,antimicrobial,ATC D06: antibiotics and chemotherapeutics for dermatological use,https://www.who.int/publications/i/item/9789241509763
+clofarabine,clofarabine,119182,L01BB06,2,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+raltegravir,raltegravir,54671008,J05AJ01,2,antimicrobial,ATC J05: antivirals for systemic use,https://www.who.int/publications/i/item/9789241509763
+ramucirumab,ramucirumab,,L01FG02,2,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+pipecuronium bromide,pipecuronium bromide,65332,M03AC06,2,pass,,
+pethidine,pethidine,4058,N02AB02,2,controlled,ATC N02A: opioids,https://dor.gov.in/narcotic-drugs-and-psychotropic-substances
+hydroxyquinolines,hydroxyquinolines,23696930,,2,unclassified,no WHO ATC code and no name rule,
+benserazide,benserazide,2327,,2,unclassified,no WHO ATC code and no name rule,
+levobunolol,levobunolol,39468,S01ED03,2,pass,,
+levonadifloxacin,levonadifloxacin,9850038,J01MA24,2,antimicrobial,ATC J01: antibacterials for systemic use,https://www.who.int/publications/i/item/9789241509763
+tetrahydrozoline,tetrahydrozoline,5419,R01AA06;R01AB03;S01GA02,2,pass,,
+dexpanthenol,dexpanthenol,131204,A11HA30;D03AX03;S01XA12,2,pass,,
+dextrothyroxine,dextrothyroxine,8730,C10AX01,2,pass,,
+poractant alfa,poractant alfa,,,2,unclassified,no WHO ATC code and no name rule,
+niclosamide,niclosamide,4477,P02DA01,2,antimicrobial,ATC P02: anthelmintics,https://www.who.int/publications/i/item/9789241509763
+nilotinib,nilotinib,644241,L01EA03,2,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+nimorazole,nimorazole,23009,P01AB06,2,antimicrobial,"ATC P01: antiprotozoals (incl. nitroimidazoles, antimalarials)",https://www.who.int/publications/i/item/9789241509763
+nimotuzumab,nimotuzumab,,,2,biologic,name rule: biologic product,https://atcddd.fhi.no/atc_ddd_index/
+regorafenib,regorafenib,11167602,L01EX05,2,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+coral calcium,coral calcium,,,2,unclassified,no WHO ATC code and no name rule,
+corticotropin,corticotropin,16132265,H01AA01,2,hormone,ATC H: systemic hormonal preparations (excl. sex hormones and insulins),https://atcddd.fhi.no/atc_ddd_index/
+crizotinib,crizotinib,11626560,L01ED01,2,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+curcuma longa,curcuma longa,,,2,unclassified,no WHO ATC code and no name rule,
+rabies human monoclonal antibody (rdna),rabies human monoclonal antibody (rdna),,,2,unclassified,no WHO ATC code and no name rule,
+methylcellulose,methylcellulose,,A06AC06,2,pass,,
+methylcobalamin/mecobalamin,methylcobalamin/mecobalamin,10898559,B03BA05,2,pass,,
+chromium,chromium,23976,,2,unclassified,no WHO ATC code and no name rule,
+gramicidin,gramicidin,16130140,R02AB30,2,antimicrobial,ATC R02AB: antibiotics (throat preparations),https://www.who.int/publications/i/item/9789241509763
+mepacrine,mepacrine,237,P01AX05,2,antimicrobial,"ATC P01: antiprotozoals (incl. nitroimidazoles, antimalarials)",https://www.who.int/publications/i/item/9789241509763
+mepolizumab,mepolizumab,,R03DX09,2,biologic,name rule: biologic product,https://atcddd.fhi.no/atc_ddd_index/
+gimeracil,gimeracil,54679224,,2,unclassified,no WHO ATC code and no name rule,
+gonadotrophins including other ovulation stimulants,gonadotrophins including other ovulation stimulants,,,2,biologic,name rule: biologic product,https://atcddd.fhi.no/atc_ddd_index/
+cetyl alcohol,cetyl alcohol,2682,,2,unclassified,no WHO ATC code and no name rule,
+chlorpropamide,chlorpropamide,2727,A10BB02,2,pass,,
+gestodene,gestodene,3033968,,2,hormone,ATC (WHO combination entry) G03: sex hormones and modulators of the genital system,https://www.cdc.gov/niosh/docs/2025-103/
+sodium metabisulphite,sodium metabisulfite,656671,,2,unclassified,no WHO ATC code and no name rule,
+tolbutamide,tolbutamide,5505,A10BB03;V04CA01,2,pass,,
+tinzaparin,tinzaparin,,B01AB10,2,biologic,ATC B01AB: heparin group,https://atcddd.fhi.no/atc_ddd_index/
+arterolane,arterolane,10475633,,2,antimicrobial,"ATC (WHO combination entry) P01: antiprotozoals (incl. nitroimidazoles, antimalarials)",https://www.who.int/publications/i/item/9789241509763
+atezolizumab,atezolizumab,,L01FF05,2,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+atosiban,atosiban,5311010,G02CX01,2,pass,,
+thiamine(vitamin b12),thiamine(vitamin b12),,A11DA01,2,pass,,
+thymosin alpha,thymosin alpha,,,2,unclassified,no WHO ATC code and no name rule,
+beta carotene,beta carotene,5280489,A11CA02;D02BB01,2,pass,,
+thiamine mononitrate,thiamine mononitrate,10762,A11DA01,2,pass,,
+polycarbophil,polycarbophil,,A06AC08,2,pass,,
+polystyrene sulfonate,polystyrene sulfonate,,V03AE01,2,pass,,
+deferiprone,deferiprone,2972,V03AC02,2,pass,,
+dehydroemetine,dehydroemetine,21022,P01AX09,2,antimicrobial,"ATC P01: antiprotozoals (incl. nitroimidazoles, antimalarials)",https://www.who.int/publications/i/item/9789241509763
+pneumococcal polysaccharide conjugate vaccine,pneumococcal polysaccharide conjugate vaccine,,,2,biologic,name rule: biologic product,https://atcddd.fhi.no/atc_ddd_index/
+polidocanol,polidocanol,656641,C05BB02,2,pass,,
+oteracil,oteracil,4604,,2,unclassified,no WHO ATC code and no name rule,
+oxyphenonium,oxyphenonium,5749,A03AB03,2,pass,,
+entacapone,entacapone,5281081,N04BX02,2,pass,,
+orciprenaline,orciprenaline,4086,R03AB03;R03CB03,2,pass,,
+osimertinib,osimertinib,71496458,L01EB04,2,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+ofatumumab,ofatumumab,,L01FA02;L04AG12,2,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+olaparib,olaparib,23725625,L01XK01,2,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+ethacridine,ethacridine,2017,B05CA08;D08AA01,2,pass,,
+nivolumab,nivolumab,,L01FF01,2,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+penicillin v,penicillin v,6869,J01CE02,2,antimicrobial,ATC J01: antibacterials for systemic use,https://www.who.int/publications/i/item/9789241509763
+diazoxide,diazoxide,3019,C02DA01;V03AH01,2,pass,,
+eptacog alfa,eptacog alfa,,,2,unclassified,no WHO ATC code and no name rule,
+bacillus calmette-guerin,bacillus calmette-guerin,,,2,biologic,name rule: live microorganism (probiotic),https://atcddd.fhi.no/atc_ddd_index/
+magnesium carbonate,magnesium carbonate,11029,A02AA01;A06AD01,2,pass,,
+homotaurine,homotaurine,1646,,2,unclassified,no WHO ATC code and no name rule,
+"human papillomavirus quadrivalent (types 6, 11, 16, and 18) vaccine, recombinant","human papillomavirus quadrivalent (types 6, 11, 16, and 18) vaccine, recombinant",,,2,biologic,name rule: biologic product,https://atcddd.fhi.no/atc_ddd_index/
+calcium phosphate,calcium phosphate,24456,A12AA01,2,pass,,
+capmatinib,capmatinib,25145656,L01EP01,2,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+carbenicillin,carbenicillin,20824,J01CA03,2,antimicrobial,ATC J01: antibacterials for systemic use,https://www.who.int/publications/i/item/9789241509763
+sevoflurane,sevoflurane,5206,N01AB08,2,pass,,
+snake venom antiserum (polyvalent),snake venom antiserum (polyvalent),,J06AA03,2,biologic,ATC J06: immune sera and immunoglobulins,https://atcddd.fhi.no/atc_ddd_index/
+centbucridine,centbucridine,135328,,2,unclassified,no WHO ATC code and no name rule,
+cetalkonium chloride,cetalkonium chloride,31202,,2,unclassified,no WHO ATC code and no name rule,
+saquinavir,saquinavir,441243,J05AE01,2,antimicrobial,ATC J05: antivirals for systemic use,https://www.who.int/publications/i/item/9789241509763
+sargramostim,sargramostim,,L03AA09,2,biologic,"ATC L03: immunostimulants (interferons, colony stimulating factors)",https://atcddd.fhi.no/atc_ddd_index/
+saroglitazar,saroglitazar,60151560,,2,unclassified,no WHO ATC code and no name rule,
+chromium chloride,chromium chloride,23976,,2,unclassified,no WHO ATC code and no name rule,
+rutin,rutin,5280805,C05CA01,2,pass,,
+s-metoprolol tartrate,s-metoprolol tartrate,157716,,2,unclassified,no WHO ATC code and no name rule,
+iso amyl 2-cynoacrylate,iso amyl 2-cynoacrylate,,,2,unclassified,no WHO ATC code and no name rule,
+xipamide,xipamide,26618,C03BA10,1,pass,,
+"yellow fever virus (live, attenuated)","yellow fever virus (live, attenuated)",,,1,biologic,name rule: biologic product,https://atcddd.fhi.no/atc_ddd_index/
+zafirlukast,zafirlukast,5717,R03DC01,1,pass,,
+zileuton,zileuton,60490,,1,unclassified,no WHO ATC code and no name rule,
+zinc chloride,zinc chloride,5727,B05XA12,1,pass,,
+isopropyl alcohol,isopropyl alcohol,3776,D08AX05,1,pass,,
+almagate,almagate,71749,A02AD03,1,pass,,
+alpelisib,alpelisib,56649450,L01EM03,1,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+alpha-galactosidase,alpha-galactosidase,,,1,biologic,name rule: enzyme (protein),https://atcddd.fhi.no/atc_ddd_index/
+altretamine,altretamine,2123,L01XX03,1,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+amineptine,amineptine,34870,N06AA19,1,pass,,
+aminobenzoic acid,aminobenzoic acid,978,D02BA01,1,pass,,
+ursodeoxycholic acid/ursodiol,ursodeoxycholic acid/ursodiol,31401,A05AA02,1,pass,,
+vaccine,vaccine,,,1,biologic,name rule: biologic product,https://atcddd.fhi.no/atc_ddd_index/
+vandetanib,vandetanib,3081361,L01EX04,1,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+varenicline,varenicline,5310966,N07BA03;S01XA28,1,pass,,
+verteporfin,verteporfin,,S01LA01,1,pass,,
+inotuzumab ozogamacin,inotuzumab ozogamacin,,,1,biologic,name rule: biologic product,https://atcddd.fhi.no/atc_ddd_index/
+apraclonidine,apraclonidine,2216,S01EA03,1,pass,,
+ardeparin,ardeparin,,,1,unclassified,no WHO ATC code and no name rule,
+arginine,arginine,6322,B05XB01,1,pass,,
+trifluridine,trifluridine,6256,S01AD02,1,antimicrobial,ATC S01A: ophthalmological anti-infectives,https://www.who.int/publications/i/item/9789241509763
+trimebutine,trimebutine,5573,A03AA05,1,pass,,
+trithioparamethoxy phenylpropene,trithioparamethoxy phenylpropene,,,1,unclassified,no WHO ATC code and no name rule,
+triticum vulgare extract,triticum vulgare extract,,,1,unclassified,no WHO ATC code and no name rule,
+udenafil,udenafil,135413547,G04BE11,1,pass,,
+umeclidinium,umeclidinium,11519070,R03BB07,1,pass,,
+aflibercept,aflibercept,,L01XX44;S01LA05,1,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+acalabrutinib,acalabrutinib,71226662,L01EL02,1,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+abatacept,abatacept,,L04AA24,1,cytotoxic,ATC L04: immunosuppressants,https://www.cdc.gov/niosh/docs/2025-103/
+actarit,actarit,2018,,1,unclassified,no WHO ATC code and no name rule,
+saline,saline,5234,A12CA01;B05CB01;B05XA03;S01XA03,1,pass,,
+secukinumab,secukinumab,,L04AC10,1,cytotoxic,ATC L04: immunosuppressants,https://www.cdc.gov/niosh/docs/2025-103/
+selenium sulphide,selenium sulfide,24011,D01AE13,1,antimicrobial,ATC D01: antifungals for dermatological use,https://www.who.int/publications/i/item/9789241509763
+ceftibuten,ceftibuten,5282242,J01DD14,1,antimicrobial,ATC J01: antibacterials for systemic use,https://www.who.int/publications/i/item/9789241509763
+ceritinib,ceritinib,57379345,L01ED02,1,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+certoparin,certoparin,,,1,unclassified,no WHO ATC code and no name rule,
+sertindole,sertindole,60149,N05AE03,1,pass,,
+silver colloid,silver colloid,23954,D08AL30,1,pass,,
+sodium acid phosphate,sodium acid phosphate,23672064,,1,unclassified,no WHO ATC code and no name rule,
+sodium diatrizoate,sodium diatrizoate,24187255,V08AA01,1,pass,,
+sodium iodide,sodium iodide,5238,V09FX04,1,pass,,
+calcium pantothenate,calcium pantothenate,443753,A11HA31;D03AX04,1,pass,,
+camostat,camostat,2536,B02AB04,1,pass,,
+carbachol,carbachol,5831,N07AB01;S01EB02,1,pass,,
+cardioplegia,cardioplegia,,,1,unclassified,no WHO ATC code and no name rule,
+human adenovirus vector vaccine,human adenovirus vector vaccine,,,1,biologic,name rule: biologic product,https://atcddd.fhi.no/atc_ddd_index/
+"human papillomavirus bivalent (types 16 and 18) vaccine, recombinant","human papillomavirus bivalent (types 16 and 18) vaccine, recombinant",,,1,biologic,name rule: biologic product,https://atcddd.fhi.no/atc_ddd_index/
+human premix,human premix,,,1,unclassified,no WHO ATC code and no name rule,
+hydrochloride,hydrochloride,,,1,unclassified,no WHO ATC code and no name rule,
+hydroflumethiazide,hydroflumethiazide,3647,C03AA02,1,pass,,
+magnesium oxide,magnesium oxide,14792,A02AA02;A06AD02;A12CC10,1,pass,,
+mandelic acid,mandelic acid,1292,B05CA06;J01XX06,1,antimicrobial,ATC J01: antibacterials for systemic use,https://www.who.int/publications/i/item/9789241509763
+maraviroc,maraviroc,3002977,J05AX09,1,antimicrobial,ATC J05: antivirals for systemic use,https://www.who.int/publications/i/item/9789241509763
+mecetronium,mecetronium,31281,,1,unclassified,no WHO ATC code and no name rule,
+meglumine diatrizoate,meglumine diatrizoate,8566,,1,unclassified,no WHO ATC code and no name rule,
+menadione sodium bisulfite,menadione sodium bisulfite,23665888,,1,unclassified,no WHO ATC code and no name rule,
+gemigliptin,gemigliptin,11953153,A10BH06,1,pass,,
+casirivimab,casirivimab,,,1,biologic,ATC (WHO combination entry) J06: immune sera and immunoglobulins,https://atcddd.fhi.no/atc_ddd_index/
+chadox1 ncov-19 corona virus vaccine (recombinant),chadox1 ncov-19 corona virus vaccine (recombinant),,,1,biologic,name rule: biologic product,https://atcddd.fhi.no/atc_ddd_index/
+charcoal,charcoal,5462310,,1,unclassified,no WHO ATC code and no name rule,
+chloroform,chloroform,6212,N01AB02,1,pass,,
+chloroprocaine,chloroprocaine,8612,N01BA04;S01HA08,1,pass,,
+cholera vaccine (inactivated),cholera vaccine (inactivated),,,1,biologic,name rule: biologic product,https://atcddd.fhi.no/atc_ddd_index/
+ginkgo biloba extract (egb 761),ginkgo biloba extract (egb 761),,,1,unclassified,no WHO ATC code and no name rule,
+glycolic acid,glycolic acid,757,,1,unclassified,no WHO ATC code and no name rule,
+golimumab,golimumab,,L04AB06,1,cytotoxic,ATC L04: immunosuppressants,https://www.cdc.gov/niosh/docs/2025-103/
+gynaecological products,gynaecological products,,,1,unclassified,no WHO ATC code and no name rule,
+meningococcal (group a & c) polysaccharide vaccine,meningococcal (group a & c) polysaccharide vaccine,,,1,biologic,name rule: biologic product,https://atcddd.fhi.no/atc_ddd_index/
+messenger ribonucleic acid (mrna) (nucleoside modified),messenger ribonucleic acid (mrna) (nucleoside modified),,,1,unclassified,no WHO ATC code and no name rule,
+methionine,methionine,6137,V03AB26;V09IX13,1,pass,,
+copper,copper,23978,G02BA02;V03AB20,1,pass,,
+cranberry extract,cranberry extract,,,1,unclassified,no WHO ATC code and no name rule,
+ramelteon,ramelteon,208902,N05CH02,1,pass,,
+recombinant human luteinizing hormone,recombinant human luteinizing hormone,,,1,biologic,name rule: biologic product,https://atcddd.fhi.no/atc_ddd_index/
+recombinant human parathyroid hormone,recombinant human parathyroid hormone,,,1,biologic,name rule: biologic product,https://atcddd.fhi.no/atc_ddd_index/
+resveratrol,resveratrol,445154,,1,unclassified,no WHO ATC code and no name rule,
+cimetropium bromide,cimetropium bromide,20054870,A03BB05,1,pass,,
+cladribine,cladribine,20279,L01BB04;L04AA40,1,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+clebopride,clebopride,2780,A03FA06,1,pass,,
+revaprazan,revaprazan,204104,,1,unclassified,no WHO ATC code and no name rule,
+ribociclib,ribociclib,44631912,L01EF02,1,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+riluzole,riluzole,5070,N07XX02,1,pass,,
+ripasudil,ripasudil,9863672,S01EX07,1,pass,,
+sofalcone,sofalcone,5282219,,1,unclassified,no WHO ATC code and no name rule,
+sorbitol solution,sorbitol solution,453,,1,unclassified,no WHO ATC code and no name rule,
+stannous fluoride,stannous fluoride,24550,A01AA04,1,pass,,
+strontium chloride,strontium chloride,5362485,,1,unclassified,no WHO ATC code and no name rule,
+strontium ranelate,strontium ranelate,6918182,M05BX03,1,pass,,
+buphenine,buphenine,4567,C04AA02;G02CA02,1,pass,,
+calcium ascorbate,calcium ascorbate,54740489,A11GA01;G01AD03;S01XA15,1,antimicrobial,ATC G01: gynecological anti-infectives,https://www.who.int/publications/i/item/9789241509763
+sucroferric oxyhydroxide,sucroferric oxyhydroxide,91663255,V03AE05,1,pass,,
+sulphur,sulfur,5362487,D10AB02,1,pass,,
+tafamidis,tafamidis,11001318,N07XX08,1,pass,,
+propyl paraben,propyl paraben,7175,,1,unclassified,no WHO ATC code and no name rule,
+propyl thiouracil,propyl thiouracil,657298,H03BA02,1,hormone,ATC H: systemic hormonal preparations (excl. sex hormones and insulins),https://atcddd.fhi.no/atc_ddd_index/
+quinidine,quinidine,441074,C01BA01,1,pass,,
+clostridium botulinum type a toxin-haemagglutinin complex,clostridium botulinum type a toxin-haemagglutinin complex,,,1,biologic,name rule: live microorganism (probiotic),https://atcddd.fhi.no/atc_ddd_index/
+co-trimoxazole,co-trimoxazole,358641,J01EE01,1,antimicrobial,ATC J01: antibacterials for systemic use,https://www.who.int/publications/i/item/9789241509763
+cod liver oil,cod liver oil,,,1,unclassified,no WHO ATC code and no name rule,
+codergocrine mesylate,codergocrine mesylate,592735,C04AE01,1,pass,,
+colesevelam,colesevelam,,C10AC04,1,pass,,
+colfosceril palmitate,colfosceril palmitate,452110,R07AA01,1,pass,,
+garenoxacin,garenoxacin,124093,J01MA19,1,antimicrobial,ATC J01: antibacterials for systemic use,https://www.who.int/publications/i/item/9789241509763
+gastroprokinetics plain,gastroprokinetics plain,,,1,unclassified,no WHO ATC code and no name rule,
+gelatin solutions,gelatin solutions,,,1,unclassified,no WHO ATC code and no name rule,
+miltefosine,miltefosine,3599,P01CX04,1,antimicrobial,"ATC P01: antiprotozoals (incl. nitroimidazoles, antimalarials)",https://www.who.int/publications/i/item/9789241509763
+ferrous fumarate,ferrous fumarate,6433164,B03AA02;D05AX01,1,pass,,
+idoxuridine,idoxuridine,5905,D06BB01;J05AB02;S01AD01,1,antimicrobial,ATC D06: antibiotics and chemotherapeutics for dermatological use,https://www.who.int/publications/i/item/9789241509763
+imdevimab,imdevimab,,,1,biologic,name rule: biologic product,https://atcddd.fhi.no/atc_ddd_index/
+inactivated hepatitis a vaccine,inactivated hepatitis a vaccine,,,1,biologic,name rule: biologic product,https://atcddd.fhi.no/atc_ddd_index/
+live attenuated varicella-zoster virus,live attenuated varicella-zoster virus,,,1,biologic,name rule: biologic product,https://atcddd.fhi.no/atc_ddd_index/
+liver extract,liver extract,,,1,unclassified,no WHO ATC code and no name rule,
+liver fraction 2 derived from fresh liver 01,liver fraction 2 derived from fresh liver 01,,,1,unclassified,no WHO ATC code and no name rule,
+lobeglitazone sulfate,lobeglitazone sulfate,15951505,A10BG04,1,pass,,
+lorcaserin,lorcaserin,11658860,A08AA11,1,pass,,
+low dextrans ( 50000 daltons),low dextrans ( 50000 daltons),,,1,unclassified,no WHO ATC code and no name rule,
+luvistin,luvistin,,,1,unclassified,no WHO ATC code and no name rule,
+halothane,halothane,3562,N01AB01,1,pass,,
+borax,borax,16211214,S01AX07,1,antimicrobial,ATC S01A: ophthalmological anti-infectives,https://www.who.int/publications/i/item/9789241509763
+boswellia serrata,boswellia serrata,,,1,unclassified,no WHO ATC code and no name rule,
+tenoxicam,tenoxicam,54677971,M01AC02,1,pass,,
+terizidone,terizidone,65720,J04AK03,1,antimicrobial,ATC J04: antimycobacterials,https://www.who.int/publications/i/item/9789241509763
+terpin hydrate,terpin hydrate,17141,,1,unclassified,no WHO ATC code and no name rule,
+potassium hydrogen carbonate,potassium hydrogen carbonate,516893,A12BA04,1,pass,,
+pramoxine,pramoxine,4886,C05AD07;D04AB07,1,pass,,
+prednicarbate,prednicarbate,6714002,D07AC18,1,pass,,
+prenoxdiazine,prenoxdiazine,120508,R05DB18,1,pass,,
+procaine,procaine,4914,C05AD05;N01BA02;S01HA05,1,pass,,
+procaine penicillin g,procaine penicillin g,5903,J01CE09,1,antimicrobial,ATC J01: antibacterials for systemic use,https://www.who.int/publications/i/item/9789241509763
+daclizumab,daclizumab,,L04AC01,1,cytotoxic,ATC L04: immunosuppressants,https://www.cdc.gov/niosh/docs/2025-103/
+dalfampridine,dalfampridine,1727,N07XX07,1,pass,,
+finerenone,finerenone,60150535,C03DA05,1,pass,,
+flumazenil,flumazenil,3373,V03AB25,1,pass,,
+mono ammonium glycyrrhizinate,mono ammonium glycyrrhizinate,,,1,unclassified,no WHO ATC code and no name rule,
+monobasic sodium phosphate,monobasic sodium phosphate,23672064,,1,unclassified,no WHO ATC code and no name rule,
+nartograstim,nartograstim,101656010,,1,unclassified,no WHO ATC code and no name rule,
+etonogestrel,etonogestrel,6917715,G03AC08,1,hormone,ATC G03: sex hormones and modulators of the genital system,https://www.cdc.gov/niosh/docs/2025-103/
+propafenone,propafenone,4932,C01BC03,1,pass,,
+fenbendazole,fenbendazole,3334,P02CA06,1,antimicrobial,ATC P02: anthelmintics,https://www.who.int/publications/i/item/9789241509763
+natalizumab,natalizumab,,L04AG03,1,cytotoxic,ATC L04: immunosuppressants,https://www.cdc.gov/niosh/docs/2025-103/
+nattokinase,nattokinase,,,1,biologic,name rule: enzyme (protein),https://atcddd.fhi.no/atc_ddd_index/
+neisseria meningitidis group a,neisseria meningitidis group a,,,1,unclassified,no WHO ATC code and no name rule,
+neisseria meningitidis group c,neisseria meningitidis group c,,,1,unclassified,no WHO ATC code and no name rule,
+netupitant,netupitant,6451149,,1,unclassified,no WHO ATC code and no name rule,
+nirmatrelvir,nirmatrelvir,155903259,,1,antimicrobial,ATC (WHO combination entry) J05: antivirals for systemic use,https://www.who.int/publications/i/item/9789241509763
+dexamethasone intravitreal implant,dexamethasone intravitreal implant,,,1,unclassified,no WHO ATC code and no name rule,
+dextran 70,dextran 70,,,1,unclassified,no WHO ATC code and no name rule,
+di-iodohydroxyquinoline,di-iodohydroxyquinoline,3728,G01AC01,1,antimicrobial,ATC G01: gynecological anti-infectives,https://www.who.int/publications/i/item/9789241509763
+potassium glycerophosphate,potassium glycerophosphate,80278,,1,unclassified,no WHO ATC code and no name rule,
+tetrachlorodecaoxygen anion,tetrachlorodecaoxygen anion,,,1,unclassified,no WHO ATC code and no name rule,
+tetracosactide,tetracosactide,16129617,H01AA02,1,hormone,ATC H: systemic hormonal preparations (excl. sex hormones and insulins),https://atcddd.fhi.no/atc_ddd_index/
+basiliximab,basiliximab,,L04AC02,1,cytotoxic,ATC L04: immunosuppressants,https://www.cdc.gov/niosh/docs/2025-103/
+becaplermin,becaplermin,,A01AD08;D03AX06,1,pass,,
+belladonna dry extract,belladonna dry extract,,,1,unclassified,no WHO ATC code and no name rule,
+insulin detemir,insulin detemir,16137271,A10AE05,1,biologic,ATC A10A: insulins and analogues,https://atcddd.fhi.no/atc_ddd_index/
+iron hydroxide polymaltose,iron hydroxide polymaltose,,,1,unclassified,no WHO ATC code and no name rule,
+isavuconazole,isavuconazole,6918485,J02AC05,1,antimicrobial,ATC J02: antimycotics for systemic use,https://www.who.int/publications/i/item/9789241509763
+lenograstim,lenograstim,,L03AA10,1,biologic,"ATC L03: immunostimulants (interferons, colony stimulating factors)",https://atcddd.fhi.no/atc_ddd_index/
+light mineral oil,light mineral oil,,,1,unclassified,no WHO ATC code and no name rule,
+lipase,lipase,,,1,biologic,name rule: enzyme (protein),https://atcddd.fhi.no/atc_ddd_index/
+liposomal dithranol,liposomal dithranol,,,1,unclassified,no WHO ATC code and no name rule,
+ibutilide,ibutilide,60753,C01BD05,1,pass,,
+ichthyol pale,ichthyol pale,,,1,unclassified,no WHO ATC code and no name rule,
+peppermint powder,peppermint powder,,,1,unclassified,no WHO ATC code and no name rule,
+peptone,peptone,,,1,unclassified,no WHO ATC code and no name rule,
+pertuzumab,pertuzumab,,L01FD02,1,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+phenformin,phenformin,8249,A10BA01,1,pass,,
+phenindione,phenindione,4760,B01AA02,1,pass,,
+phenolphthalein,phenolphthalein,4764,A06AB04,1,pass,,
+phenylalanine,phenylalanine,6140,,1,unclassified,no WHO ATC code and no name rule,
+pinaverium bromide,pinaverium bromide,40703,A03AX04,1,pass,,
+pindolol,pindolol,4828,C07AA03,1,pass,,
+piribedil,piribedil,4850,N04BC08,1,pass,,
+pitofenone,pitofenone,121098,,1,pass,,
+pizotifen,pizotifen,27400,N02CX01,1,pass,,
+pneumococcal 13 valent conjugate vaccine,pneumococcal 13 valent conjugate vaccine,,,1,biologic,name rule: biologic product,https://atcddd.fhi.no/atc_ddd_index/
+polypodium leucotomos extract,polypodium leucotomos extract,,,1,unclassified,no WHO ATC code and no name rule,
+deferoxamine,deferoxamine,2973,V03AC01,1,pass,,
+benzthiazide,benzthiazide,2343,,1,unclassified,no WHO ATC code and no name rule,
+benzyl alcohol,benzyl alcohol,244,P03AX06,1,antimicrobial,ATC P03: ectoparasiticides,https://www.who.int/publications/i/item/9789241509763
+thioguanine,thioguanine,2723601,L01BB03,1,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+thiomersal,thiomersal,16684434,D08AK06,1,pass,,
+tipiracil,tipiracil,6323266,,1,unclassified,no WHO ATC code and no name rule,
+tiropramide,tiropramide,42262,A03AC05,1,pass,,
+avibactam,avibactam,9835049,,1,antimicrobial,name rule: beta-lactamase inhibitor (J01C combinations),https://atcddd.fhi.no/atc_ddd_index/
+bacampicillin,bacampicillin,441397,J01CA06,1,antimicrobial,ATC J01: antibacterials for systemic use,https://www.who.int/publications/i/item/9789241509763
+tocoferol,tocoferol,,,1,unclassified,no WHO ATC code and no name rule,
+tolfenamic acid,tolfenamic acid,610479,M01AG02,1,pass,,
+penicillin,penicillin,2349,,1,unclassified,no WHO ATC code and no name rule,
+diastase,diastase,71475145,A09AA01,1,biologic,ATC A09A: digestives incl. enzymes,https://atcddd.fhi.no/atc_ddd_index/
+dibasic sodium phosphate,dibasic sodium phosphate,24203,,1,unclassified,no WHO ATC code and no name rule,
+erenumab,erenumab,,N02CD01,1,biologic,name rule: biologic product,https://atcddd.fhi.no/atc_ddd_index/
+ergoloid mesylates,ergoloid mesylates,592735,C04AE01,1,pass,,
+nitric oxide,nitric oxide,145068,R07AX01,1,pass,,
+nizatidine,nizatidine,4513,A02BA04,1,pass,,
+norethisterone enanthate,norethisterone enanthate,229295,,1,unclassified,no WHO ATC code and no name rule,
+nystatin,nystatin,6433272,A07AA02;D01AA01;G01AA01,1,antimicrobial,ATC A07A: intestinal anti-infectives,https://www.who.int/publications/i/item/9789241509763
+olive oil,olive oil,,,1,unclassified,no WHO ATC code and no name rule,
+dibucaine,dibucaine,3025,C05AD04;D04AB02;N01BB06;S01HA06;S02DA04,1,pass,,
+diflorasone diacetate,diflorasone diacetate,71414,,1,unclassified,no WHO ATC code and no name rule,
+dimercaprol,dimercaprol,3080,V03AB09,1,pass,,
+dioctyl sodium sulfosuccinate,dioctyl sodium sulfosuccinate,517065,,1,unclassified,no WHO ATC code and no name rule,
+embramine,embramine,19105,,1,unclassified,no WHO ATC code and no name rule,
+enalaprilat,enalaprilat,5462501,,1,unclassified,no WHO ATC code and no name rule,
+endoxifen,endoxifen,10090750,,1,unclassified,no WHO ATC code and no name rule,
+enrofloxacin,enrofloxacin,71188,,1,unclassified,no WHO ATC code and no name rule,
+"oral corticosteroids, plain","oral corticosteroids, plain",,,1,unclassified,no WHO ATC code and no name rule,
+oxaprozin,oxaprozin,4614,M01AE12,1,pass,,
+docosahexanoic acid,docosahexanoic acid,445580,,1,unclassified,no WHO ATC code and no name rule,
+doxapram,doxapram,3156,R07AB01,1,pass,,
+doxifluridine,doxifluridine,18343,,1,unclassified,no WHO ATC code and no name rule,
+panitumumab,panitumumab,,L01FE02,1,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+papain,papain,,,1,biologic,name rule: enzyme (protein),https://atcddd.fhi.no/atc_ddd_index/
+pazufloxazin,pazufloxazin,,,1,unclassified,no WHO ATC code and no name rule,
+pegaptanib,pegaptanib,,S01LA03,1,pass,,
+pembrolizumab,pembrolizumab,,L01FF02,1,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+trabectedin,trabectedin,108150,L01CX01,1,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+trametinib,trametinib,11707110,L01EE01,1,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+tranylcypromine,tranylcypromine,5530,N06AF04,1,pass,,
+treosulfan,treosulfan,9882105,L01AB02,1,cytotoxic,ATC L01: antineoplastic agents,https://www.cdc.gov/niosh/docs/2025-103/
+triamcinolone hexacetonide,triamcinolone hexacetonide,21826,,1,unclassified,no WHO ATC code and no name rule,
+amtolmetin guacil,amtolmetin guacil,65655,,1,unclassified,no WHO ATC code and no name rule,
+kalmegh dry extract,kalmegh dry extract,,,1,unclassified,no WHO ATC code and no name rule,
+l-glutamine,l-glutamine,5961,A16AA03,1,pass,,
+lactobacillus brevis,lactobacillus brevis,,,1,biologic,name rule: live microorganism (probiotic),https://atcddd.fhi.no/atc_ddd_index/
+lactobacillus salivarius,lactobacillus salivarius,,,1,biologic,name rule: live microorganism (probiotic),https://atcddd.fhi.no/atc_ddd_index/
+lactose,lactose,6134,,1,unclassified,no WHO ATC code and no name rule,
+laropiprant,laropiprant,9867642,,1,unclassified,no WHO ATC code and no name rule,
+"whole virion, inactivated corona virus vaccine","whole virion, inactivated corona virus vaccine",,,1,biologic,name rule: biologic product,https://atcddd.fhi.no/atc_ddd_index/
+white mineral oil,white mineral oil,,,1,unclassified,no WHO ATC code and no name rule,
+vitamin b12,cyanocobalamin,166596686,B03BA01,1,pass,,

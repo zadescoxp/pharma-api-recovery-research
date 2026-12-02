@@ -1,0 +1,468 @@
+api_name_raw,api_name_clean,name_fixes,query_used,lookup_method,cid_choice,pubchem_cid,pubchem_title,molecular_formula,parent_cid,parent_title,atc_codes,atc_who_index,atc_pubchem_who,atc_who_combination,atc_query,lookup_status,note,n_ingredient_rows,n_products,pubchem_url,evidence_grade
+clavulanic acid,clavulanic acid,,clavulanic acid,direct,first_pass_cache,5280980,Clavulanic Acid,C8H9NO5,5280980,Clavulanic Acid,,,,,,needs_review,,8559,8559,https://pubchem.ncbi.nlm.nih.gov/compound/5280980,B
+serratiopeptidase,serratiopeptidase,,serratiopeptidase,direct,first_pass_cache,171666295,Serrapeptase,C46H40N8O8,171666296,Jlxnqwaxvykjeb-plngdyqasa-N,,,,,,needs_review,,1867,1867,https://pubchem.ncbi.nlm.nih.gov/compound/171666295,B
+lactobacillus,lactobacillus,,,,,,,,,,G01AX14,G01AX14,,,lactobacillus,atc_only,,1492,1492,,B
+levosalbutamol,levosalbutamol,,,,,,,,,,,,,,,unresolved,,1095,1095,,B
+trypsin,trypsin,,,,,,,,,,B06AA07;D03BA01,B06AA07;D03BA01,,,trypsin,atc_only,,1044,1044,,B
+bromelain,bromelain,,,,,,,,,,,,,,,unresolved,,1023,1023,,B
+tricholine citrate,tricholine citrate,,tricholine citrate,direct,first_pass_cache,11024,Tricholine citrate,C21H47N3O10,11024,Tricholine citrate,,,,,,needs_review,,923,923,https://pubchem.ncbi.nlm.nih.gov/compound/11024,B
+vitamin b6 (pyridoxine),vitamin b6 (pyridoxine),,,,,,,,,,A11HA02,A11HA02,,,pyridoxine,atc_only,,918,918,,B
+sucralfate,sucralfate,,,,,,,,,,A02BX02,A02BX02,,,sucralfate,atc_only,,822,822,,B
+simethicone,simethicone,,simethicone,direct,first_pass_cache,6433516,Simethicone,C6H18O4Si3,87479,Pentamethylmethoxydisiloxane,,,,,,needs_review,,778,778,https://pubchem.ncbi.nlm.nih.gov/compound/6433516,B
+ivermectin,ivermectin,,,,,,,,,,D11AX22;P02CF01,D11AX22;P02CF01,,,ivermectin,atc_only,,748,748,,B
+acebrophylline,acebrophylline,,acebrophylline,direct,first_pass_cache,176595,"(1,3-Dimethyl-2,6-dioxo-1,2,3,6-tetrahydro-7H-purin-7-yl)acetic acid--4-(((2-amino-3,5-dibromophenyl)methyl)amino)cyclohexan-1-ol (1/1)",C22H28Br2N6O5,176595,"(1,3-Dimethyl-2,6-dioxo-1,2,3,6-tetrahydro-7H-purin-7-yl)acetic acid--4-(((2-amino-3,5-dibromophenyl)methyl)amino)cyclohexan-1-ol (1/1)",,,,,,needs_review,,618,618,https://pubchem.ncbi.nlm.nih.gov/compound/176595,B
+carboxymethylcellulose,carboxymethylcellulose,,,,,,,,,,,,,,,unresolved,,440,440,,B
+lumefantrine,lumefantrine,,lumefantrine,direct,first_pass_cache,6437380,Lumefantrine,C30H32Cl3NO,6437380,Lumefantrine,,,,,,needs_review,,407,407,https://pubchem.ncbi.nlm.nih.gov/compound/6437380,B
+iron sucrose,iron sucrose,,,,,,,,,,,,,,,unresolved,,397,397,,B
+alpha-beta arteether,alpha-beta arteether,,,,,,,,,,,,,,,unresolved,,387,387,,B
+enoxaparin,enoxaparin,,,,,,,,,,B01AB05,B01AB05,,,enoxaparin,atc_only,,219,219,,B
+trypsin chymotrypsin,trypsin chymotrypsin,,,,,,,,,,,,,,,unresolved,,217,217,,B
+l-ornithine l-aspartate,l-ornithine l-aspartate,,l-ornithine l-aspartate,direct,first_pass_cache,10220941,Ornithine aspartate,C9H19N3O6,10220941,Ornithine aspartate,,,,,,needs_review,,208,208,https://pubchem.ncbi.nlm.nih.gov/compound/10220941,B
+imipenem,imipenem,,imipenem,direct,first_pass_cache,104838,Imipenem,C12H17N3O4S,104838,Imipenem,,,,J01DH51;J01DH56,,needs_review,,189,189,https://pubchem.ncbi.nlm.nih.gov/compound/104838,B
+cilastatin,cilastatin,,cilastatin,direct,first_pass_cache,6435415,Cilastatin,C16H26N2O5S,6435415,Cilastatin,,,,,,needs_review,,188,188,https://pubchem.ncbi.nlm.nih.gov/compound/6435415,B
+cetrimide,cetrimide,,,,,,,,,,D08AJ04;D11AC01,D08AJ04;D11AC01,,,cetrimide,atc_only,,182,182,,B
+pancreatin,pancreatin,,,,,,,,,,,,,,,unresolved,manual: enzyme mixture (biologic),181,181,,B
+linseed oil,linseed oil,,,,,,,,,,,,,,,unresolved,,174,174,,B
+recombinant human erythropoietin alfa,recombinant human erythropoietin alfa,,,,,,,,,,,,,,,unresolved,,173,173,,B
+colistimethate sodium,colistimethate sodium,,colistimethate sodium,direct,first_pass_cache,44585614,Colistimethate Sodium,C45H85N13O10,44585614,Colistimethate Sodium,,,,,,needs_review,,171,171,https://pubchem.ncbi.nlm.nih.gov/compound/44585614,B
+hydroxypropylmethylcellulose,hydroxypropylmethylcellulose,,hydroxypropylmethylcellulose,direct,first_pass_cache,57503849,Hydroxypropylmethylcellulose,C56H108O30,57503849,Hydroxypropylmethylcellulose,,,,,,needs_review,,165,165,https://pubchem.ncbi.nlm.nih.gov/compound/57503849,B
+human chorionic gonadotropin (hcg),human chorionic gonadotropin (hcg),,,,,,,,,,,,,,,unresolved,,158,158,,B
+dimethicone,dimeticone,spelling:dimethicone->dimeticone,,,,,,,,,P03AX05,P03AX05,,,dimeticone,atc_only,,154,154,,B
+liquid paraffin,liquid paraffin,,,,,,,,,,A06AA01,A06AA01,,,liquid paraffin,atc_only,manual: hydrocarbon mixture,154,154,,B
+levo-carnitine,levocarnitine,spelling:levo-carnitine->levocarnitine,,,,,,,,,A16AA01,A16AA01,,,levocarnitine,atc_only,,153,153,,B
+clidinium,clidinium,,clidinium,direct,first_pass_cache,2784,Clidinium,C22H26NO3+,2784,Clidinium,,,,A03CA02,,needs_review,,150,150,https://pubchem.ncbi.nlm.nih.gov/compound/2784,B
+sevelamer,sevelamer,,,,,,,,,,V03AE02,V03AE02,,,sevelamer,atc_only,,140,140,,B
+sodium hyaluronate,sodium hyaluronate,,,,,,,,,,,,,,,unresolved,,130,130,,B
+thiamine(vitamin b1),thiamine(vitamin b1),,,,,,,,,,A11DA01,A11DA01,,,thiamine,atc_only,,100,100,,B
+heparin,heparin,,,,,,,,,,B01AB01;C05BA03;S01XA14,B01AB01;C05BA03;S01XA14,,,heparin,atc_only,,98,98,,B
+lactic acid bacillus,lactic acid bacillus,,,,,,,,,,,,,,,unresolved,,94,94,,B
+mycophenolate mofetil,mycophenolate mofetil,,mycophenolate mofetil,direct,first_pass_cache,5281078,Mycophenolate Mofetil,C23H31NO7,5281078,Mycophenolate Mofetil,,,,,,needs_review,,83,83,https://pubchem.ncbi.nlm.nih.gov/compound/5281078,B
+menthol,menthol,,menthol,direct,first_pass_cache,1254,Menthol,C10H20O,1254,Menthol,,,,,,needs_review,,83,83,https://pubchem.ncbi.nlm.nih.gov/compound/1254,B
+menotrophin,menotrophin,,,,,,,,,,,,,,,unresolved,,83,83,,B
+etofylline,etofylline,,etofylline,direct,first_pass_cache,1892,Etofylline,C9H12N4O3,1892,Etofylline,,,,,,needs_review,,82,82,https://pubchem.ncbi.nlm.nih.gov/compound/1892,B
+polyethylene glycol,polyethylene glycol,,,,,,,,,,,,,,,unresolved,,80,80,,B
+ispaghula,ispaghula,,,,,,,,,,A06AC01,A06AC01,,,ispaghula,atc_only,,80,80,,B
+cerebroprotein hydrolysate,cerebroprotein hydrolysate,,,,,,,,,,,,,,,unresolved,,73,73,,B
+propylene glycol,propylene glycol,,propylene glycol,direct,first_pass_cache,1030,Propylene Glycol,C3H8O2,1030,Propylene Glycol,,,,,,needs_review,,72,72,https://pubchem.ncbi.nlm.nih.gov/compound/1030,B
+dehydroepiandrosterone (micronized),dehydroepiandrosterone (micronized),,,,,,,,,,,,,,,unresolved,,71,71,,B
+doxorubicin (plain),doxorubicin (plain),,,,,,,,,,L01DB01,L01DB01,,,doxorubicin,atc_only,,71,71,,B
+iron,iron,,iron,direct,first_pass_cache,23925,Iron,Fe,23925,Iron,,,,B03AE01;B03AE02;B03AE03;B03AE04,,needs_review,,67,67,https://pubchem.ncbi.nlm.nih.gov/compound/23925,B
+potassium clavulanate,potassium clavulanate,,potassium clavulanate,direct,first_pass_cache,23665591,Potassium Clavulanate,C8H8KNO5,5280980,Clavulanic Acid,,,,,,needs_review,,65,65,https://pubchem.ncbi.nlm.nih.gov/compound/23665591,B
+recombinant follicle stimulating hormone,recombinant follicle stimulating hormone,,,,,,,,,,,,,,,unresolved,,62,62,,B
+darbepoetin alfa,darbepoetin alfa,,,,,,,,,,B03XA02,B03XA02,,,darbepoetin alfa,atc_only,,59,59,,B
+alpha ketoanalogue,alpha ketoanalogue,,,,,,,,,,,,,,,unresolved,,58,58,,B
+trioxasalen,trioxasalen,,,,,,,,,,,,,,,unresolved,,58,58,,B
+taurine,taurine,,taurine,direct,first_pass_cache,1123,Taurine,C2H7NO3S,1123,Taurine,,,,,,needs_review,,57,57,https://pubchem.ncbi.nlm.nih.gov/compound/1123,B
+ginkgo biloba,ginkgo biloba,,,,,,,,,,,,,,,unresolved,,57,57,,B
+myo-inositol,myo-inositol,,myo-inositol,direct,first_pass_cache,892,An inositol,C6H12O6,892,An inositol,,,,,,needs_review,,56,56,https://pubchem.ncbi.nlm.nih.gov/compound/892,B
+polymyxin b,polymyxin b,,,,,,,,,,A07AA05;J01XB02;S01AA18;S02AA11;S03AA03,A07AA05;J01XB02;S01AA18;S02AA11;S03AA03,,,polymyxin b,atc_only,,56,56,,B
+metaxalone,metaxalone,,metaxalone,direct,first_pass_cache,15459,Metaxalone,C12H15NO3,15459,Metaxalone,,,,,,needs_review,,55,55,https://pubchem.ncbi.nlm.nih.gov/compound/15459,B
+oxychloro complex,oxychloro complex,,,,,,,,,,,,,,,unresolved,,54,54,,B
+sulphadoxine,sulfadoxine,sulph->sulf,sulfadoxine,direct,first_pass_cache,17134,Sulfadoxine,C12H14N4O4S,17134,Sulfadoxine,,,,,,needs_review,,53,53,https://pubchem.ncbi.nlm.nih.gov/compound/17134,B
+insulin isophane/nph,insulin isophane/nph,,insulin isophane,variant,first_pass_cache,24839622,Insulin human zinc [USP],C257H383N65O77S6Zn,24839623,CID 24839623,,,,,,needs_review,,52,52,https://pubchem.ncbi.nlm.nih.gov/compound/24839622,B
+tetanus toxoid,tetanus toxoid,,,,,,,,,,J07AM01,J07AM01,,,tetanus toxoid,atc_only,,49,49,,B
+l-methyl folate,l-methyl folate,,l-methyl folate,direct,first_pass_cache,135398561,L-Methylfolate,C20H25N7O6,135398561,L-Methylfolate,,,,,,needs_review,,48,48,https://pubchem.ncbi.nlm.nih.gov/compound/135398561,B
+capsaicin based rubefacients,capsaicin based rubefacients,,,,,,,,,,,,,,,unresolved,,45,45,,B
+clioquinol (iodochlorhydroxyquin),clioquinol (iodochlorhydroxyquin),,,,,,,,,,D08AH30;D09AA10;G01AC02;P01AA02;S02AA05,D08AH30;D09AA10;G01AC02;P01AA02;S02AA05,,,clioquinol,atc_only,,43,43,,B
+filgrastim,filgrastim,,,,,,,,,,L03AA02,L03AA02,,,filgrastim,atc_only,,41,41,,B
+albumin,albumin,,,,,,,,,,B05AA01,B05AA01,,,albumin,atc_only,,41,41,,B
+bevacizumab,bevacizumab,,,,,,,,,,L01FG01;S01LA08,L01FG01;S01LA08,,,bevacizumab,atc_only,,41,41,,B
+hyaluronic acid,hyaluronic acid,,,,,,,,,,D03AX05;M09AX01;R01AX09;S01KA01,D03AX05;M09AX01;R01AX09;S01KA01,,,hyaluronic acid,atc_only,,41,41,,B
+azelnidipine,azelnidipine,,azelnidipine,direct,first_pass_cache,65948,Azelnidipine,C33H34N4O6,65948,Azelnidipine,,,,,,needs_review,,40,40,https://pubchem.ncbi.nlm.nih.gov/compound/65948,B
+chondroitin,chondroitin,,,,,,,,,,M01AX25,M01AX25,,,chondroitin,atc_only,,40,40,,B
+coal tar,coal tar,,,,,,,,,,,,,,,unresolved,,39,39,,B
+rituximab,rituximab,,,,,,,,,,L01FA01,L01FA01,,,rituximab,atc_only,,39,39,,B
+saccharomyces boulardii,saccharomyces boulardii,,,,,,,,,,A07FA02,A07FA02,,,saccharomyces boulardii,atc_only,,38,38,,B
+lactobacillus acidophilus,lactobacillus acidophilus,,,,,,,,,,,,,,,unresolved,,38,38,,B
+hepatitis b vaccine (rdna),hepatitis b vaccine (rdna),,,,,,,,,,,,,,,unresolved,,36,36,,B
+calcium leucovorin,calcium leucovorin,,calcium leucovorin,direct,first_pass_cache,135403647,Leucovorin Calcium,C20H21CaN7O7,135403648,Leucovorin,,,,,,needs_review,,36,36,https://pubchem.ncbi.nlm.nih.gov/compound/135403647,B
+docosahexanoic acid(dha),docosahexanoic acid(dha),,docosahexanoic acid,variant,first_pass_cache,445580,Doconexent,C22H32O2,445580,Doconexent,,,,,,needs_review,,35,35,https://pubchem.ncbi.nlm.nih.gov/compound/445580,B
+human normal immunoglobulin,human normal immunoglobulin,,,,,,,,,,,,,,,unresolved,,33,33,,B
+diphtheria toxoid,diphtheria toxoid,,,,,,,,,,J07AF01,J07AF01,,,diphtheria toxoid,atc_only,,33,33,,B
+doxorubicin (liposomal),doxorubicin (liposomal),,,,,,,,,,L01DB01,L01DB01,,,doxorubicin,atc_only,,32,32,,B
+eicosapentaenoic acid,eicosapentaenoic acid,,eicosapentaenoic acid,direct,first_pass_cache,5282847,Eicosapentaenoic Acid,C20H30O2,5282847,Eicosapentaenoic Acid,,,,,,needs_review,,32,32,https://pubchem.ncbi.nlm.nih.gov/compound/5282847,B
+carbidopa,carbidopa,,carbidopa,direct,first_pass_cache,34359,Carbidopa,C10H14N2O4,34359,Carbidopa,,,,,,needs_review,,31,31,https://pubchem.ncbi.nlm.nih.gov/compound/34359,B
+insulin isophane,insulin isophane,,insulin isophane,direct,first_pass_cache,24839622,Insulin human zinc [USP],C257H383N65O77S6Zn,24839623,CID 24839623,,,,,,needs_review,,31,31,https://pubchem.ncbi.nlm.nih.gov/compound/24839622,B
+streptokinase,streptokinase,,,,,,,,,,B01AD01,B01AD01,,,streptokinase,atc_only,,31,31,,B
+epalrestat,epalrestat,,epalrestat,direct,first_pass_cache,1549120,Epalrestat,C15H13NO3S2,1549120,Epalrestat,,,,,,needs_review,,31,31,https://pubchem.ncbi.nlm.nih.gov/compound/1549120,B
+bepotastine,bepotastine,,bepotastine,direct,first_pass_cache,164522,Bepotastine,C21H25ClN2O3,164522,Bepotastine,,,,,,needs_review,,30,30,https://pubchem.ncbi.nlm.nih.gov/compound/164522,B
+trastuzumab,trastuzumab,,,,,,,,,,L01FD01,L01FD01,,,trastuzumab,atc_only,,30,30,,B
+asparaginase,asparaginase,,,,,,,,,,L01XX02,L01XX02,,,asparaginase,atc_only,,29,29,,B
+magnesium trisilicate,magnesium trisilicate,,magnesium trisilicate,direct,first_pass_cache,5311266,Magnesium Trisilicate,Mg2O8Si3,5311266,Magnesium Trisilicate,,,,,,needs_review,,28,28,https://pubchem.ncbi.nlm.nih.gov/compound/5311266,B
+methyl salicylate,methyl salicylate,,methyl salicylate,direct,first_pass_cache,4133,Methyl Salicylate,C8H8O3,4133,Methyl Salicylate,,,,,,needs_review,,27,27,https://pubchem.ncbi.nlm.nih.gov/compound/4133,B
+levocloperastine,levocloperastine,,levocloperastine,direct,first_pass_cache,688420,Levocloperastine,C20H24ClNO,688420,Levocloperastine,,,,,,needs_review,,27,27,https://pubchem.ncbi.nlm.nih.gov/compound/688420,B
+elemental iron,elemental iron,,,,,,,,,,,,,,,unresolved,,26,26,,B
+remogliflozin etabonate,remogliflozin etabonate,,remogliflozin etabonate,direct,first_pass_cache,9871420,Remogliflozin Etabonate,C26H38N2O9,9871420,Remogliflozin Etabonate,,,,,,needs_review,,26,26,https://pubchem.ncbi.nlm.nih.gov/compound/9871420,B
+bacillus clausii,bacillus clausii,,,,,,,,,,,,,,,unresolved,,26,26,,B
+inactivated influenza vaccine,inactivated influenza vaccine,,,,,,,,,,,,,,,unresolved,,26,26,,B
+aminexil,aminexil,,aminexil,direct,first_pass_cache,10197687,Aminexil,C4H6N4O,10197687,Aminexil,,,,,,needs_review,,26,26,https://pubchem.ncbi.nlm.nih.gov/compound/10197687,B
+l-arginine,l-arginine,,l-arginine,direct,first_pass_cache,6322,L-Arginine,C6H14N4O2,6322,L-Arginine,,,,,,needs_review,,23,23,https://pubchem.ncbi.nlm.nih.gov/compound/6322,B
+vitamin b,vitamin b,,,,,,,,,,,,,,,unresolved,"manual: vitamin B complex, not a single substance",23,23,,B
+urokinase,urokinase,,,,,,,,,,B01AD04,B01AD04,,,urokinase,atc_only,,23,23,,B
+choline,choline,,choline,direct,first_pass_cache,305,Choline,C5H14NO+,305,Choline,,,,,,needs_review,,22,22,https://pubchem.ncbi.nlm.nih.gov/compound/305,B
+sacubitril,sacubitril,,sacubitril,direct,first_pass_cache,9811834,Sacubitril,C24H29NO5,9811834,Sacubitril,,,,,,needs_review,,21,21,https://pubchem.ncbi.nlm.nih.gov/compound/9811834,B
+racemethionine,racemethionine,,racemethionine,direct,first_pass_cache,876,(+-)-Methionine,C5H11NO2S,876,(+-)-Methionine,,,,,,needs_review,,21,21,https://pubchem.ncbi.nlm.nih.gov/compound/876,B
+balofloxacin,balofloxacin,,balofloxacin,direct,first_pass_cache,65958,Balofloxacin,C20H24FN3O4,65958,Balofloxacin,,,,,,needs_review,,21,21,https://pubchem.ncbi.nlm.nih.gov/compound/65958,B
+"rabies vaccine, human","rabies vaccine, human",,,,,,,,,,,,,,,unresolved,,21,21,,B
+proanthocyanidin,proanthocyanidin,,proanthocyanidin,direct,first_pass_cache,108065,Proanthocyanidin,C31H28O12,108065,Proanthocyanidin,,,,,,needs_review,,20,20,https://pubchem.ncbi.nlm.nih.gov/compound/108065,B
+polyvinyl alcohol (including pvp),polyvinyl alcohol (including pvp),,,,,,,,,,,,,,,unresolved,,19,19,,B
+blonanserin,blonanserin,,blonanserin,direct,first_pass_cache,125564,Blonanserin,C23H30FN3,125564,Blonanserin,,,,,,needs_review,,18,18,https://pubchem.ncbi.nlm.nih.gov/compound/125564,B
+pegfilgrastim,pegfilgrastim,,,,,,,,,,L03AA13,L03AA13,,,pegfilgrastim,atc_only,,17,17,,B
+anti rh d immunoglobulin,anti rh d immunoglobulin,,,,,,,,,,,,,,,unresolved,,17,17,,B
+collagen peptide,collagen peptide,,,,,,,,,,,,,,,unresolved,,17,17,,B
+adalimumab,adalimumab,,,,,,,,,,L04AB04,L04AB04,,,adalimumab,atc_only,,16,16,,B
+amino acids,amino acids,,,,,,,,,,B05BA01,B05BA01,,,amino acids,atc_only,"manual: category, not a single substance",16,16,,B
+fosaprepitant,fosaprepitant,,fosaprepitant,direct,first_pass_cache,135413538,Fosaprepitant,C23H22F7N4O6P,135413538,Fosaprepitant,,,,,,needs_review,,16,16,https://pubchem.ncbi.nlm.nih.gov/compound/135413538,B
+liposomal amphotericin b,liposomal amphotericin b,,liposomal amphotericin b,direct,first_pass_cache,44405442,Liposomal Amphotericin B,C47H73NO17,44405442,Liposomal Amphotericin B,,,,,,needs_review,,16,16,https://pubchem.ncbi.nlm.nih.gov/compound/44405442,B
+pegylated interferon alpha 2b,pegylated interferon alpha 2b,,,,,,,,,,,,,,,unresolved,,16,16,,B
+ledipasvir,ledipasvir,,ledipasvir,direct,first_pass_cache,67505836,Ledipasvir,C49H54F2N8O6,67505836,Ledipasvir,,,,,,needs_review,,15,15,https://pubchem.ncbi.nlm.nih.gov/compound/67505836,B
+calamine,calamine,,,,,,,,,,,,,,,unresolved,,15,15,,B
+silver nano particles,silver nano particles,,,,,,,,,,,,,,,unresolved,,15,15,,B
+d-chiro inositol,d-chiro inositol,,d-chiro inositol,direct,first_pass_cache,892,An inositol,C6H12O6,892,An inositol,,,,,,needs_review,,15,15,https://pubchem.ncbi.nlm.nih.gov/compound/892,B
+allantoin,allantoin,,allantoin,direct,first_pass_cache,204,Allantoin,C4H6N4O3,204,Allantoin,,,,,,needs_review,,14,14,https://pubchem.ncbi.nlm.nih.gov/compound/204,B
+ferric carboxymaltose,ferric carboxymaltose,,,,,,,,,,,,,,,unresolved,,14,14,,B
+phenoxyethanol,phenoxyethanol,,phenoxyethanol,direct,first_pass_cache,31236,Phenoxyethanol,C8H10O2,31236,Phenoxyethanol,,,,,,needs_review,,14,14,https://pubchem.ncbi.nlm.nih.gov/compound/31236,B
+calcium polystyrene sulphonate,calcium polystyrene sulfonate,sulph->sulf,,,,,,,,,,,,,,unresolved,,13,13,,B
+kojic acid,kojic acid,,kojic acid,direct,first_pass_cache,3840,Kojic Acid,C6H6O4,3840,Kojic Acid,,,,,,needs_review,,13,13,https://pubchem.ncbi.nlm.nih.gov/compound/3840,B
+ornithine,ornithine,,ornithine,direct,first_pass_cache,6262,L-(-)-Ornithine,C5H12N2O2,6262,L-(-)-Ornithine,,,,,,needs_review,,13,13,https://pubchem.ncbi.nlm.nih.gov/compound/6262,B
+ulinastatin,ulinastatin,,,,,,,,,,B02AB05,B02AB05,,,ulinastatin,atc_only,,13,13,,B
+dill oil,dill oil,,,,,,,,,,,,,,,unresolved,,13,13,,B
+tenecteplase,tenecteplase,,,,,,,,,,B01AD11,B01AD11,,,tenecteplase,atc_only,,12,12,,B
+lopinavir,lopinavir,,lopinavir,direct,first_pass_cache,92727,Lopinavir,C37H48N4O5,92727,Lopinavir,,,,J05AR10,,needs_review,,12,12,https://pubchem.ncbi.nlm.nih.gov/compound/92727,B
+l-methyl folate calcium,l-methyl folate calcium,,l-methyl folate,variant,first_pass_cache,135398561,L-Methylfolate,C20H25N7O6,135398561,L-Methylfolate,,,,,,needs_review,,12,12,https://pubchem.ncbi.nlm.nih.gov/compound/135398561,B
+zinc carnosine,zinc carnosine,,zinc carnosine,direct,first_pass_cache,9817450,Polaprezinc,C9H12N4O3Zn,439224,Carnosine,,,,,,needs_review,,12,12,https://pubchem.ncbi.nlm.nih.gov/compound/9817450,B
+fennel oil,fennel oil,,,,,,,,,,,,,,,unresolved,,11,11,,B
+velpatasvir,velpatasvir,,velpatasvir,direct,first_pass_cache,67683363,Velpatasvir,C49H54N8O8,67683363,Velpatasvir,,,,,,needs_review,,11,11,https://pubchem.ncbi.nlm.nih.gov/compound/67683363,B
+spiramycin,spiramycin,,,,,,,,,,J01FA02,J01FA02,,J01RA04,spiramycin,atc_only,,11,11,,B
+deca peptide,deca peptide,,,,,,,,,,,,,,,unresolved,,11,11,,B
+lecithin,lecithin,,lecithin,direct,first_pass_cache,16213884,Lecithin,C42H80NO8P,5313188,"2-[[(2R)-3-hexadecanoyloxy-2-[(9E,12E)-octadeca-9,12-dienoyl]oxypropoxy]-hydroxyphosphoryl]oxyethyl-trimethylazanium",,,,,,needs_review,,11,11,https://pubchem.ncbi.nlm.nih.gov/compound/16213884,B
+univestin,univestin,,,,,,,,,,,,,,,unresolved,,11,11,,B
+methylpolysiloxane,methylpolysiloxane,,,,,,,,,,,,,,,unresolved,,11,11,,B
+dalteparin,dalteparin,,,,,,,,,,B01AB04,B01AB04,,,dalteparin,atc_only,,11,11,,B
+bile constituents,bile constituents,,,,,,,,,,,,,,,unresolved,,11,11,,B
+haemophilus type b conjugate vaccine,haemophilus type b conjugate vaccine,,,,,,,,,,,,,,,unresolved,,11,11,,B
+interferon alpha 2b,interferon alpha 2b,,,,,,,,,,,,,,,unresolved,,11,11,,B
+benzyl nicotinate,benzyl nicotinate,,benzyl nicotinate,direct,first_pass_cache,7191,Benzyl Nicotinate,C13H11NO2,7191,Benzyl Nicotinate,,,,,,needs_review,,11,11,https://pubchem.ncbi.nlm.nih.gov/compound/7191,B
+methyl sulfonyl methane,methyl sulfonyl methane,,methyl sulfonyl methane,direct,first_pass_cache,6213,Dimethyl Sulfone,C2H6O2S,6213,Dimethyl Sulfone,,,,,,needs_review,,11,11,https://pubchem.ncbi.nlm.nih.gov/compound/6213,B
+sterile water,sterile water,,,,,,,,,,,,,,,unresolved,manual: solvent,10,10,,B
+recombinant human epidermal growth factor,recombinant human epidermal growth factor,,,,,,,,,,,,,,,unresolved,,10,10,,B
+denosumab,denosumab,,,,,,,,,,M05BX04,M05BX04,,,denosumab,atc_only,,10,10,,B
+feracrylum,feracrylum,,,,,,,,,,,,,,,unresolved,,10,10,,B
+human hepatitis b immunoglobulin,human hepatitis b immunoglobulin,,,,,,,,,,,,,,,unresolved,,10,10,,B
+amylmetacresol,amylmetacresol,,amylmetacresol,direct,first_pass_cache,14759,Amylmetacresol,C12H18O,14759,Amylmetacresol,,,,,,needs_review,,10,10,https://pubchem.ncbi.nlm.nih.gov/compound/14759,B
+vasopressin,vasopressin,,,,,,,,,,H01BA01,H01BA01,,,vasopressin,atc_only,,10,10,,B
+cadexomer iodine,cadexomer iodine,,,,,,,,,,D03AX01,D03AX01,,,cadexomer iodine,atc_only,,9,9,,B
+alpha glycerylphosphorylcholine,alpha glycerylphosphorylcholine,,,,,,,,,,,,,,,unresolved,,9,9,,B
+nadroparin,nadroparin,,,,,,,,,,B01AB06,B01AB06,,,nadroparin,atc_only,,9,9,,B
+polio vaccine,polio vaccine,,,,,,,,,,,,,,,unresolved,,9,9,,B
+"meningococcal vaccine (group a, c, y & w-135)","meningococcal vaccine (group a, c, y & w-135)",,,,,,,,,,,,,,,unresolved,,9,9,,B
+clinidipine,clinidipine,,,,,,,,,,,,,,,unresolved,,9,9,,B
+hemocoagulase,hemocoagulase,,,,,,,,,,,,,,,unresolved,,9,9,,B
+somatropin,somatropin,,,,,,,,,,H01AC01,H01AC01,,,somatropin,atc_only,,9,9,,B
+varicella vaccine (live) attenuated,varicella vaccine (live) attenuated,,,,,,,,,,,,,,,unresolved,,8,8,,B
+efonidipine,efonidipine,,efonidipine,direct,first_pass_cache,119171,Efonidipine,C34H38N3O7P,119171,Efonidipine,,,,,,needs_review,,8,8,https://pubchem.ncbi.nlm.nih.gov/compound/119171,B
+disodium edetate,disodium edetate,,disodium edetate,direct,first_pass_cache,636371,Edetate Disodium,C10H18N2Na2O10,6049,Ethylenediaminetetraacetic Acid,,,,,,needs_review,,8,8,https://pubchem.ncbi.nlm.nih.gov/compound/636371,B
+colostrum,colostrum,,,,,,,,,,,,,,,unresolved,,8,8,,B
+hesperidin,hesperidin,,hesperidin,direct,first_pass_cache,10621,Hesperidin,C28H34O15,10621,Hesperidin,,,,,,needs_review,,8,8,https://pubchem.ncbi.nlm.nih.gov/compound/10621,B
+pepsin,pepsin,,,,,,,,,,A09AA03,A09AA03,,A09AC01,pepsin,atc_only,,8,8,,B
+measles vaccine (live),measles vaccine (live),,,,,,,,,,,,,,,unresolved,,8,8,,B
+hyaluronidase,hyaluronidase,,,,,,,,,,B06AA03,B06AA03,,,hyaluronidase,atc_only,,8,8,,B
+paradichlorobenzene,paradichlorobenzene,,paradichlorobenzene,direct,first_pass_cache,4685,"1,4-Dichlorobenzene",C6H4Cl2,4685,"1,4-Dichlorobenzene",,,,,,needs_review,,8,8,https://pubchem.ncbi.nlm.nih.gov/compound/4685,B
+ozagrel,ozagrel,,ozagrel,direct,first_pass_cache,5282440,Ozagrel,C13H12N2O2,5282440,Ozagrel,,,,,,needs_review,,7,7,https://pubchem.ncbi.nlm.nih.gov/compound/5282440,B
+electrolytes,electrolytes,,,,,,,,,,B05BB01,B05BB01,,,electrolytes,atc_only,,7,7,,B
+etanercept,etanercept,,,,,,,,,,L04AB01,L04AB01,,,etanercept,atc_only,,7,7,,B
+n-butyl-2-cyanoacrylate,n-butyl-2-cyanoacrylate,,n-butyl-2-cyanoacrylate,direct,first_pass_cache,23087,Butyl cyanoacrylate,C8H11NO2,23087,Butyl cyanoacrylate,,,,,,needs_review,,7,7,https://pubchem.ncbi.nlm.nih.gov/compound/23087,B
+iron isomaltoside,iron isomaltoside,,,,,,,,,,,,,,,unresolved,,7,7,,B
+aloe vera,aloe vera,,,,,,,,,,,,,,,unresolved,,7,7,,B
+euphorbia prostrata extract,euphorbia prostrata extract,,,,,,,,,,,,,,,unresolved,,7,7,,B
+pyridoxamine dihydrochloride,pyridoxamine dihydrochloride,,pyridoxamine dihydrochloride,direct,first_pass_cache,10664,"Pyridoxamine, dihydrochloride",C8H14Cl2N2O2,1052,Pyridoxamine,,,,,,needs_review,,7,7,https://pubchem.ncbi.nlm.nih.gov/compound/10664,B
+iguratimod,iguratimod,,iguratimod,direct,first_pass_cache,124246,Iguratimod,C17H14N2O6S,124246,Iguratimod,,,,,,needs_review,,7,7,https://pubchem.ncbi.nlm.nih.gov/compound/124246,B
+freeze-dried live attenuated hepatitis a vaccine,freeze-dried live attenuated hepatitis a vaccine,,,,,,,,,,,,,,,unresolved,,7,7,,B
+s-adenosyl l-methoinine disulfate tosylate,s-adenosyl l-methoinine disulfate tosylate,,,,,,,,,,,,,,,unresolved,,7,7,,B
+s-metoprolol succinate,s-metoprolol succinate,,s-metoprolol,variant,first_pass_cache,157716,(S)-Metoprolol,C15H25NO3,157716,(S)-Metoprolol,,,,,,needs_review,,7,7,https://pubchem.ncbi.nlm.nih.gov/compound/157716,B
+salmonella typhi vaccine,salmonella typhi vaccine,,,,,,,,,,,,,,,unresolved,,7,7,,B
+granulocyte colony stimulating factor,granulocyte colony stimulating factor,,,,,,,,,,,,,,,unresolved,,7,7,,B
+"rotavirus vaccine (live attenuated,oral)","rotavirus vaccine (live attenuated,oral)",,,,,,,,,,,,,,,unresolved,,7,7,,B
+pentosan polysulfate sodium,pentosan polysulfate sodium,,,,,,,,,,C05BA04;G04BX15,C05BA04;G04BX15,,,pentosan polysulfate sodium,atc_only,,6,6,,B
+placenta extracts,placenta extracts,,,,,,,,,,,,,,,unresolved,,6,6,,B
+pine bark extract,pine bark extract,,,,,,,,,,,,,,,unresolved,,6,6,,B
+phenyl mercuric nitrate,phenyl mercuric nitrate,,phenyl mercuric nitrate,direct,first_pass_cache,16683092,Nitrooxy(phenyl)mercury;phenylmercury;hydrate,C12H12Hg2NO4,16683092,Nitrooxy(phenyl)mercury;phenylmercury;hydrate,,,,,,needs_review,,6,6,https://pubchem.ncbi.nlm.nih.gov/compound/16683092,B
+reteplase,reteplase,,,,,,,,,,B01AD07,B01AD07,,,reteplase,atc_only,,6,6,,B
+protamine sulfate,protamine sulfate,,,,,,,,,,V03AB14,V03AB14,,,protamine,atc_only,,6,6,,B
+piroctone olamine,piroctone olamine,,piroctone olamine,direct,first_pass_cache,50258,Piroctone Olamine,C16H30N2O3,50259,Piroctone,,,,,,needs_review,,6,6,https://pubchem.ncbi.nlm.nih.gov/compound/50258,B
+purified vi polysaccharide typhoid vaccine,purified vi polysaccharide typhoid vaccine,,,,,,,,,,,,,,,unresolved,,6,6,,B
+inactivated japanese encephalitis virus protein,inactivated japanese encephalitis virus protein,,,,,,,,,,,,,,,unresolved,,6,6,,B
+policosanol,policosanol,,,,,,,,,,C10AX08,C10AX08,,,policosanol,atc_only,,6,6,,B
+crotamiton,crotamiton,,crotamiton,direct,first_pass_cache,2883,Crotamiton,C13H17NO,2883,Crotamiton,,,,,,needs_review,,6,6,https://pubchem.ncbi.nlm.nih.gov/compound/2883,B
+gamma benzene hexachloride,gamma benzene hexachloride,,gamma benzene hexachloride,direct,first_pass_cache,727,Hexachlorocyclohexane,C6H6Cl6,727,Hexachlorocyclohexane,,,,,,needs_review,,6,6,https://pubchem.ncbi.nlm.nih.gov/compound/727,B
+hydroxyethyl starch(hes),hydroxyethyl starch(hes),,,,,,,,,,,,,,,unresolved,,6,6,,B
+tannic acid,tannic acid,,tannic acid,direct,first_pass_cache,16129778,Tannic Acid,C76H52O46,16129778,Tannic Acid,,,,,,needs_review,,6,6,https://pubchem.ncbi.nlm.nih.gov/compound/16129778,B
+recombinant human erythropoietin beta,recombinant human erythropoietin beta,,,,,,,,,,,,,,,unresolved,,6,6,,B
+stabilized oxychloro,stabilized oxychloro,,,,,,,,,,,,,,,unresolved,,6,6,,B
+n-acetylcarnosine,n-acetylcarnosine,,n-acetylcarnosine,direct,first_pass_cache,9903482,N-Acetyl-L-carnosine,C11H16N4O4,9903482,N-Acetyl-L-carnosine,,,,,,needs_review,,6,6,https://pubchem.ncbi.nlm.nih.gov/compound/9903482,B
+naftopidil,naftopidil,,naftopidil,direct,first_pass_cache,4418,Naftopidil,C24H28N2O3,4418,Naftopidil,,,,,,needs_review,,6,6,https://pubchem.ncbi.nlm.nih.gov/compound/4418,B
+topiroxostat,topiroxostat,,topiroxostat,direct,first_pass_cache,5288320,Topiroxostat,C13H8N6,5288320,Topiroxostat,,,,,,needs_review,,6,6,https://pubchem.ncbi.nlm.nih.gov/compound/5288320,B
+alpha-amylase,alpha-amylase,,,,,,,,,,,,,,,unresolved,,6,6,,B
+alginic acid,alginic acid,,,,,,,,,,A02BX13,A02BX13,,,alginic acid,atc_only,,6,6,,B
+uniflexin,uniflexin,,,,,,,,,,,,,,,unresolved,,5,5,,B
+l-carnitine l-tartrate,levocarnitine l-tartrate,spelling:l-carnitine->levocarnitine,l-carnitine l-tartrate,variant,first_pass_cache,57349413,Levocarnitine tartrate,C18H36N2O12,57349413,Levocarnitine tartrate,,,,,,needs_review,,5,5,https://pubchem.ncbi.nlm.nih.gov/compound/57349413,B
+rasburicase,rasburicase,,,,,,,,,,V03AF07,V03AF07,,,rasburicase,atc_only,,5,5,,B
+evening primrose oil,evening primrose oil,,,,,,,,,,,,,,,unresolved,,5,5,,B
+glatiramer acetate,glatiramer acetate,,,,,,,,,,L03AX13,L03AX13,,,glatiramer acetate,atc_only,,5,5,,B
+chlorocresol,chlorocresol,,chlorocresol,direct,first_pass_cache,1732,4-Chloro-3-methylphenol,C7H7ClO,1732,4-Chloro-3-methylphenol,,,,,,needs_review,,5,5,https://pubchem.ncbi.nlm.nih.gov/compound/1732,B
+romiplostim,romiplostim,,,,,,,,,,B02BX04,B02BX04,,,romiplostim,atc_only,,5,5,,B
+beta-cyclodextrin,beta-cyclodextrin,,beta-cyclodextrin,direct,first_pass_cache,444041,beta-Cyclodextrin,C42H70O35,444041,beta-Cyclodextrin,,,,,,needs_review,,5,5,https://pubchem.ncbi.nlm.nih.gov/compound/444041,B
+astaxanthin,astaxanthin,,astaxanthin,direct,first_pass_cache,5281224,Astaxanthin,C40H52O4,5281224,Astaxanthin,,,,,,needs_review,,5,5,https://pubchem.ncbi.nlm.nih.gov/compound/5281224,B
+benzoic acid,benzoic acid,,benzoic acid,direct,first_pass_cache,243,Benzoic Acid,C7H6O2,243,Benzoic Acid,,,,,,needs_review,,5,5,https://pubchem.ncbi.nlm.nih.gov/compound/243,B
+equine rabies immunoglobulin,equine rabies immunoglobulin,,,,,,,,,,,,,,,unresolved,,5,5,,B
+oxytocics and prostaglandin e1 e2 and products for cervical dilatation,oxytocics and prostaglandin e1 e2 and products for cervical dilatation,,,,,,,,,,,,,,,unresolved,,5,5,,B
+zaltoprofen,zaltoprofen,,zaltoprofen,direct,first_pass_cache,5720,Zaltoprofen,C17H14O3S,5720,Zaltoprofen,,,,,,needs_review,,4,4,https://pubchem.ncbi.nlm.nih.gov/compound/5720,B
+s-etodolac,s-etodolac,,s-etodolac,direct,first_pass_cache,688461,(+)-Etodolac,C17H21NO3,688461,(+)-Etodolac,,,,,,needs_review,,4,4,https://pubchem.ncbi.nlm.nih.gov/compound/688461,B
+pamabrom,pamabrom,,pamabrom,direct,first_pass_cache,11806,Pamabrom,C11H18BrN5O3,11806,Pamabrom,,,,,,needs_review,,4,4,https://pubchem.ncbi.nlm.nih.gov/compound/11806,B
+pneumococcal polysaccharide vaccine,pneumococcal polysaccharide vaccine,,,,,,,,,,,,,,,unresolved,,4,4,,B
+omalizumab,omalizumab,,,,,,,,,,R03DX05,R03DX05,,,omalizumab,atc_only,,4,4,,B
+sulfiram,sulfiram,,sulfiram,direct,first_pass_cache,7215,Sulfiram,C10H20N2S3,7215,Sulfiram,,,,,,needs_review,,4,4,https://pubchem.ncbi.nlm.nih.gov/compound/7215,B
+standard common krait venom (bangarus caeruleus),standard common krait venom (bangarus caeruleus),,,,,,,,,,,,,,,unresolved,,4,4,,B
+ringer's lactate,ringer's lactate,,ringer's lactate,direct,first_pass_cache,6335487,Ringer's lactate,C3H6CaCl4KNa2O3,6335487,Ringer's lactate,,,,,,needs_review,,4,4,https://pubchem.ncbi.nlm.nih.gov/compound/6335487,B
+ramosetron,ramosetron,,ramosetron,direct,first_pass_cache,108000,Ramosetron,C17H17N3O,108000,Ramosetron,,,,,,needs_review,,4,4,https://pubchem.ncbi.nlm.nih.gov/compound/108000,B
+standard cobra venom (naja naja),standard cobra venom (naja naja),,,,,,,,,,,,,,,unresolved,,4,4,,B
+bacterial lysate,bacterial lysate,,,,,,,,,,,,,,,unresolved,,4,4,,B
+dextran 40,dextran 40,,,,,,,,,,,,,,,unresolved,,4,4,,B
+poliomyelitis virus type 1,poliomyelitis virus type 1,,,,,,,,,,,,,,,unresolved,,4,4,,B
+poliomyelitis virus type 2,poliomyelitis virus type 2,,,,,,,,,,,,,,,unresolved,,4,4,,B
+podophyllum resin,podophyllum resin,,podophyllum resin,direct,first_pass_cache,11979494,Podophyllum (resin),C88H92O34,11979494,Podophyllum (resin),,,,,,needs_review,,4,4,https://pubchem.ncbi.nlm.nih.gov/compound/11979494,B
+pegylated interferon alpha 2a,pegylated interferon alpha 2a,,,,,,,,,,,,,,,unresolved,,4,4,,B
+dulaglutide,dulaglutide,,,,,,,,,,A10BJ05,A10BJ05,,,dulaglutide,atc_only,,4,4,,B
+antithymocyte immunoglobulins,antithymocyte immunoglobulins,,,,,,,,,,,,,,,unresolved,,4,4,,B
+parnaparin,parnaparin,,,,,,,,,,B01AB07,B01AB07,,,parnaparin,atc_only,,4,4,,B
+uracil,uracil,,uracil,direct,first_pass_cache,1174,Uracil,C4H4N2O2,1174,Uracil,,,,,,needs_review,,4,4,https://pubchem.ncbi.nlm.nih.gov/compound/1174,B
+l glutathione reduced,l glutathione reduced,,,,,,,,,,,,,,,unresolved,,4,4,,B
+pegylated recombinant human erythropoietin,pegylated recombinant human erythropoietin,,,,,,,,,,,,,,,unresolved,,4,4,,B
+fibrinogen,fibrinogen,,,,,,,,,,,,,,,unresolved,,4,4,,B
+lycopene,lycopene,,lycopene,direct,first_pass_cache,446925,Lycopene,C40H56,446925,Lycopene,,,,,,needs_review,,4,4,https://pubchem.ncbi.nlm.nih.gov/compound/446925,B
+inactivated influenza vaccine (quadrivalent),inactivated influenza vaccine (quadrivalent),,,,,,,,,,,,,,,unresolved,,4,4,,B
+bemiparin,bemiparin,,,,,,,,,,B01AB12,B01AB12,,,bemiparin,atc_only,,4,4,,B
+benzoin,benzoin,,benzoin,direct,first_pass_cache,8400,Benzoin,C14H12O2,8400,Benzoin,,,,,,needs_review,,4,4,https://pubchem.ncbi.nlm.nih.gov/compound/8400,B
+interferon beta-1a,interferon beta-1a,,,,,,,,,,L03AB07,L03AB07,,,interferon beta-1a,atc_only,,4,4,,B
+mumps virus vaccine,mumps virus vaccine,,,,,,,,,,,,,,,unresolved,,4,4,,B
+diphtheria immune globulin,diphtheria immune globulin,,,,,,,,,,,,,,,unresolved,,3,3,,B
+onabotulinumtoxina,onabotulinumtoxina,,,,,,,,,,,,,,,unresolved,,3,3,,B
+cetilistat,cetilistat,,cetilistat,direct,first_pass_cache,9952916,Cetilistat,C25H39NO3,9952916,Cetilistat,,,,,,needs_review,,3,3,https://pubchem.ncbi.nlm.nih.gov/compound/9952916,B
+chromium picolinate,chromium picolinate,,chromium picolinate,direct,first_pass_cache,151932,Chromium(III) picolinate,C18H12CrN3O6,1018,Picolinic acid,,,,,,needs_review,,3,3,https://pubchem.ncbi.nlm.nih.gov/compound/151932,B
+rubella vaccine (live),rubella vaccine (live),,,,,,,,,,,,,,,unresolved,,3,3,,B
+omega-3 fatty acid,omega-3 fatty acid,,,,,,,,,,,,,,,unresolved,,3,3,,B
+nitroprusside,nitroprusside,,,,,,,,,,C02DD01,C02DD01,,,nitroprusside,atc_only,,3,3,,B
+human gamma globulin,human gamma globulin,,,,,,,,,,,,,,,unresolved,,3,3,,B
+human rabies immunoglobulin,human rabies immunoglobulin,,,,,,,,,,,,,,,unresolved,,3,3,,B
+norgestrel,norgestrel,,norgestrel,direct,first_pass_cache,4542,Norgestrel,C21H28O2,4542,Norgestrel,,,,G03AA06;G03FA10;G03FB01,,needs_review,,3,3,https://pubchem.ncbi.nlm.nih.gov/compound/4542,B
+rosehip,rosehip,,,,,,,,,,,,,,,unresolved,,3,3,,B
+climbazole,climbazole,,climbazole,direct,first_pass_cache,37907,Climbazole,C15H17ClN2O2,37907,Climbazole,,,,,,needs_review,,3,3,https://pubchem.ncbi.nlm.nih.gov/compound/37907,B
+interferon alpha 2a,interferon alpha 2a,,,,,,,,,,,,,,,unresolved,,3,3,,B
+piperaquine,piperaquine,,piperaquine,direct,first_pass_cache,122262,Piperaquine,C29H32Cl2N6,122262,Piperaquine,,,,,,needs_review,,3,3,https://pubchem.ncbi.nlm.nih.gov/compound/122262,B
+thrombin,thrombin,,,,,,,,,,B02BC06;B02BD30,B02BC06;B02BD30,,,thrombin,atc_only,,3,3,,B
+phenyramidol (fenyramidol),phenyramidol (fenyramidol),,,,,,,,,,M03BX30,M03BX30,,,fenyramidol,atc_only,,3,3,,B
+tocilizumab,tocilizumab,,,,,,,,,,L04AC07,L04AC07,,,tocilizumab,atc_only,,3,3,,B
+bacillus calmette-guerin strain,bacillus calmette-guerin strain,,,,,,,,,,,,,,,unresolved,,3,3,,B
+haemophilus influenzae type b capsular polysaccharide,haemophilus influenzae type b capsular polysaccharide,,,,,,,,,,,,,,,unresolved,,3,3,,B
+cetuximab,cetuximab,,,,,,,,,,L01FE01,L01FE01,,,cetuximab,atc_only,,3,3,,B
+methoxy polyethylene glycol-epoetin beta,methoxy polyethylene glycol-epoetin beta,,,,,,,,,,B03XA03,B03XA03,,,methoxy polyethylene glycol-epoetin beta,atc_only,,3,3,,B
+cholestyramine,cholestyramine,,,,,,,,,,,,,,,unresolved,,3,3,,B
+ranibizumab,ranibizumab,,,,,,,,,,S01LA04,S01LA04,,,ranibizumab,atc_only,,3,3,,B
+live freeze dried lactic acid bacteria and bifidobacteria,live freeze dried lactic acid bacteria and bifidobacteria,,,,,,,,,,,,,,,unresolved,,3,3,,B
+fructo oligosaccharide,fructo oligosaccharide,,,,,,,,,,,,,,,unresolved,,3,3,,B
+psoralen,psoralen,,psoralen,direct,first_pass_cache,6199,Psoralen,C11H6O3,6199,Psoralen,,,,,,needs_review,,3,3,https://pubchem.ncbi.nlm.nih.gov/compound/6199,B
+abciximab,abciximab,,,,,,,,,,B01AC13,B01AC13,,,abciximab,atc_only,,3,3,,B
+adefovir,adefovir,,adefovir,direct,first_pass_cache,60172,Adefovir,C8H12N5O4P,60172,Adefovir,,,,,,needs_review,,3,3,https://pubchem.ncbi.nlm.nih.gov/compound/60172,B
+vilanterol,vilanterol,,vilanterol,direct,first_pass_cache,10184665,Vilanterol,C24H33Cl2NO5,10184665,Vilanterol,,,,R03AK10;R03AL03;R03AL08,,needs_review,,3,3,https://pubchem.ncbi.nlm.nih.gov/compound/10184665,B
+lacto bacillus rhamnosus,lacto bacillus rhamnosus,,,,,,,,,,,,,,,unresolved,,3,3,,B
+l-glutamate,l-glutamate,,l-glutamate,direct,first_pass_cache,33032,L-Glutamic Acid,C5H9NO4,33032,L-Glutamic Acid,,,,,,needs_review,,3,3,https://pubchem.ncbi.nlm.nih.gov/compound/33032,B
+lactobacillus sporogenes,lactobacillus sporogenes,,,,,,,,,,,,,,,unresolved,,3,3,,B
+vitamin d,vitamin d,,,,,,,,,,,,,,,unresolved,,2,2,,B
+lanolin,lanolin,,,,,,,,,,,,,,,unresolved,,2,2,,B
+infliximab,infliximab,,,,,,,,,,L04AB02,L04AB02,,,infliximab,atc_only,,2,2,,B
+l-isoleucine,l-isoleucine,,l-isoleucine,direct,first_pass_cache,6306,L-Isoleucine,C6H13NO2,6306,L-Isoleucine,,,,,,needs_review,,2,2,https://pubchem.ncbi.nlm.nih.gov/compound/6306,B
+l-leucine,l-leucine,,l-leucine,direct,first_pass_cache,6106,L-Leucine,C6H13NO2,6106,L-Leucine,,,,,,needs_review,,2,2,https://pubchem.ncbi.nlm.nih.gov/compound/6106,B
+lactase,lactase,,,,,,,,,,,,,,,unresolved,,2,2,,B
+tribasic calcium phosphate,tribasic calcium phosphate,,,,,,,,,,,,,,,unresolved,,2,2,,B
+pegaspargase,pegaspargase,,,,,,,,,,L01XX24,L01XX24,,,pegaspargase,atc_only,,2,2,,B
+ado-trastuzumab emtansine,ado-trastuzumab emtansine,,,,,,,,,,,,,,,unresolved,,2,2,,B
+adapting electrolyte solutions,adapting electrolyte solutions,,,,,,,,,,,,,,,unresolved,,2,2,,B
+allium cepa,allium cepa,,,,,,,,,,,,,,,unresolved,,2,2,,B
+aflapin,aflapin,,,,,,,,,,,,,,,unresolved,,2,2,,B
+trimethoprim combinations,trimethoprim combinations,,,,,,,,,,,,,,,unresolved,,2,2,,B
+antacids with anti spasmodics,antacids with anti spasmodics,,,,,,,,,,,,,,,unresolved,,2,2,,B
+arformoterol,arformoterol,,arformoterol,direct,first_pass_cache,3083544,Arformoterol,C19H24N2O4,3083544,Arformoterol,,,,,,needs_review,,2,2,https://pubchem.ncbi.nlm.nih.gov/compound/3083544,B
+vi capsular polysaccharide of salmonella typhi,vi capsular polysaccharide of salmonella typhi,,,,,,,,,,,,,,,unresolved,,2,2,,B
+durvalumab,durvalumab,,,,,,,,,,L01FF03,L01FF03,,,durvalumab,atc_only,,2,2,,B
+itolizumab,itolizumab,,,,,,,,,,,,,,,unresolved,,2,2,,B
+alteplase,alteplase,,,,,,,,,,B01AD02;S01XA13,B01AD02;S01XA13,,,alteplase,atc_only,,2,2,,B
+xylitol,xylitol,,xylitol,direct,first_pass_cache,6912,"(2S,4R)-Pentane-1,2,3,4,5-Pentol",C5H12O5,6912,"(2S,4R)-Pentane-1,2,3,4,5-Pentol",,,,,,needs_review,,2,2,https://pubchem.ncbi.nlm.nih.gov/compound/6912,B
+tetanus immunoglobulin,tetanus immunoglobulin,,,,,,,,,,J06BB02,J06BB02,,,tetanus immunoglobulin,atc_only,,2,2,,B
+minodronic acid,minodronic acid,,minodronic acid,direct,first_pass_cache,130956,Minodronic Acid,C9H12N2O7P2,130956,Minodronic Acid,,,,,,needs_review,,2,2,https://pubchem.ncbi.nlm.nih.gov/compound/130956,B
+desidustat,desidustat,,desidustat,direct,first_pass_cache,75593290,Desidustat,C16H16N2O6,75593290,Desidustat,,,,,,needs_review,,2,2,https://pubchem.ncbi.nlm.nih.gov/compound/75593290,B
+extractum cepae-cepalin,extractum cepae-cepalin,,,,,,,,,,,,,,,unresolved,,2,2,,B
+daratumumab,daratumumab,,,,,,,,,,L01FC01,L01FC01,,,daratumumab,atc_only,,2,2,,B
+molgramostim,molgramostim,,,,,,,,,,L03AA03,L03AA03,,,molgramostim,atc_only,,2,2,,B
+mucopolysaccharide polysulfate,mucopolysaccharide polysulfate,,,,,,,,,,,,,,,unresolved,,2,2,,B
+testosterone phenylpropionate,testosterone phenylpropionate,,testosterone phenylpropionate,direct,first_pass_cache,14743,Testosterone phenylpropionate,C28H36O3,14743,Testosterone phenylpropionate,,,,,,needs_review,,2,2,https://pubchem.ncbi.nlm.nih.gov/compound/14743,B
+calcium lactobionate,calcium lactobionate,,calcium lactobionate,direct,first_pass_cache,11954336,Calcium Lactobionate,C24H46CaO26,7314,Lactobionic Acid,,,,,,needs_review,,2,2,https://pubchem.ncbi.nlm.nih.gov/compound/11954336,B
+butyl alcohol,butyl alcohol,,butyl alcohol,direct,first_pass_cache,263,1-Butanol,C4H10O,263,1-Butanol,,,,,,needs_review,,2,2,https://pubchem.ncbi.nlm.nih.gov/compound/263,B
+sodium tauroglycocholate,sodium tauroglycocholate,,sodium tauroglycocholate,direct,first_pass_cache,23688469,Sodium tauroglycocholate,C28H47N2NaO8S,119420,Tauroglycocholic acid,,,,,,needs_review,,2,2,https://pubchem.ncbi.nlm.nih.gov/compound/23688469,B
+reviparin,reviparin,,,,,,,,,,B01AB08,B01AB08,,,reviparin,atc_only,,2,2,,B
+ramucirumab,ramucirumab,,,,,,,,,,L01FG02,L01FG02,,,ramucirumab,atc_only,,2,2,,B
+hydroxyquinolines,hydroxyquinolines,,hydroxyquinolines,direct,first_pass_cache,23696930,Unii-98F8Y85B6W,C10H7INNaO7S,11043,Ferron,,,,,,needs_review,,2,2,https://pubchem.ncbi.nlm.nih.gov/compound/23696930,B
+benserazide,benserazide,,benserazide,direct,first_pass_cache,2327,Benserazide,C10H15N3O5,2327,Benserazide,,,,,,needs_review,,2,2,https://pubchem.ncbi.nlm.nih.gov/compound/2327,B
+poractant alfa,poractant alfa,,,,,,,,,,,,,,,unresolved,,2,2,,B
+nimotuzumab,nimotuzumab,,,,,,,,,,,,,,,unresolved,,2,2,,B
+coral calcium,coral calcium,,,,,,,,,,,,,,,unresolved,manual: natural calcium source of unspecified composition,2,2,,B
+curcuma longa,curcuma longa,,,,,,,,,,,,,,,unresolved,,2,2,,B
+rabies human monoclonal antibody (rdna),rabies human monoclonal antibody (rdna),,,,,,,,,,,,,,,unresolved,,2,2,,B
+methylcellulose,methylcellulose,,,,,,,,,,A06AC06,A06AC06,,,methylcellulose,atc_only,,2,2,,B
+chromium,chromium,,chromium,direct,first_pass_cache,23976,Chromium,Cr,23976,Chromium,,,,,,needs_review,,2,2,https://pubchem.ncbi.nlm.nih.gov/compound/23976,B
+mepolizumab,mepolizumab,,,,,,,,,,R03DX09,R03DX09,,,mepolizumab,atc_only,,2,2,,B
+gimeracil,gimeracil,,gimeracil,direct,first_pass_cache,54679224,Gimeracil,C5H4ClNO2,54679224,Gimeracil,,,,,,needs_review,,2,2,https://pubchem.ncbi.nlm.nih.gov/compound/54679224,B
+gonadotrophins including other ovulation stimulants,gonadotrophins including other ovulation stimulants,,,,,,,,,,,,,,,unresolved,,2,2,,B
+cetyl alcohol,cetyl alcohol,,cetyl alcohol,direct,first_pass_cache,2682,Cetyl Alcohol,C16H34O,2682,Cetyl Alcohol,,,,,,needs_review,,2,2,https://pubchem.ncbi.nlm.nih.gov/compound/2682,B
+gestodene,gestodene,,gestodene,direct,first_pass_cache,3033968,Gestodene,C21H26O2,3033968,Gestodene,,,,G03AA10;G03AB06,,needs_review,,2,2,https://pubchem.ncbi.nlm.nih.gov/compound/3033968,B
+sodium metabisulphite,sodium metabisulfite,sulph->sulf,sodium metabisulfite,direct,first_pass_cache,656671,Sodium Pyrosulfite,Na2O5S2,656671,Sodium Pyrosulfite,,,,,,needs_review,,2,2,https://pubchem.ncbi.nlm.nih.gov/compound/656671,B
+tinzaparin,tinzaparin,,,,,,,,,,B01AB10,B01AB10,,,tinzaparin,atc_only,,2,2,,B
+arterolane,arterolane,,arterolane,direct,first_pass_cache,10475633,Arterolane,C22H36N2O4,10475633,Arterolane,,,,P01BX02,,needs_review,,2,2,https://pubchem.ncbi.nlm.nih.gov/compound/10475633,B
+atezolizumab,atezolizumab,,,,,,,,,,L01FF05,L01FF05,,,atezolizumab,atc_only,,2,2,,B
+thiamine(vitamin b12),thiamine(vitamin b12),,,,,,,,,,A11DA01,A11DA01,,,thiamine,atc_only,,2,2,,B
+thymosin alpha,thymosin alpha,,,,,,,,,,,,,,,unresolved,,2,2,,B
+polycarbophil,polycarbophil,,,,,,,,,,A06AC08,A06AC08,,,polycarbophil,atc_only,,2,2,,B
+polystyrene sulfonate,polystyrene sulfonate,,,,,,,,,,V03AE01,V03AE01,,,polystyrene sulfonate,atc_only,,2,2,,B
+pneumococcal polysaccharide conjugate vaccine,pneumococcal polysaccharide conjugate vaccine,,,,,,,,,,,,,,,unresolved,,2,2,,B
+oteracil,oteracil,,oteracil,direct,first_pass_cache,4604,Oteracil,C4H3N3O4,4604,Oteracil,,,,,,needs_review,,2,2,https://pubchem.ncbi.nlm.nih.gov/compound/4604,B
+ofatumumab,ofatumumab,,,,,,,,,,L01FA02;L04AG12,L01FA02;L04AG12,,,ofatumumab,atc_only,,2,2,,B
+nivolumab,nivolumab,,,,,,,,,,L01FF01,L01FF01,,L01FY02,nivolumab,atc_only,,2,2,,B
+eptacog alfa,eptacog alfa,,,,,,,,,,,,,,,unresolved,,2,2,,B
+bacillus calmette-guerin,bacillus calmette-guerin,,,,,,,,,,,,,,,unresolved,,2,2,,B
+homotaurine,homotaurine,,homotaurine,direct,first_pass_cache,1646,Tramiprosate,C3H9NO3S,1646,Tramiprosate,,,,,,needs_review,,2,2,https://pubchem.ncbi.nlm.nih.gov/compound/1646,B
+"human papillomavirus quadrivalent (types 6, 11, 16, and 18) vaccine, recombinant","human papillomavirus quadrivalent (types 6, 11, 16, and 18) vaccine, recombinant",,,,,,,,,,,,,,,unresolved,,2,2,,B
+snake venom antiserum (polyvalent),snake venom antiserum (polyvalent),,,,,,,,,,J06AA03,J06AA03,,,snake venom antiserum,atc_only,,2,2,,B
+centbucridine,centbucridine,,centbucridine,direct,first_pass_cache,135328,Centbucridine,C17H22N2,135328,Centbucridine,,,,,,needs_review,,2,2,https://pubchem.ncbi.nlm.nih.gov/compound/135328,B
+cetalkonium chloride,cetalkonium chloride,,cetalkonium chloride,direct,first_pass_cache,31202,Benzylhexadecyldimethylammonium chloride,C25H46ClN,31203,Cetalkonium,,,,,,needs_review,,2,2,https://pubchem.ncbi.nlm.nih.gov/compound/31202,B
+sargramostim,sargramostim,,,,,,,,,,L03AA09,L03AA09,,,sargramostim,atc_only,,2,2,,B
+saroglitazar,saroglitazar,,saroglitazar,direct,first_pass_cache,60151560,Saroglitazar,C25H29NO4S,60151560,Saroglitazar,,,,,,needs_review,,2,2,https://pubchem.ncbi.nlm.nih.gov/compound/60151560,B
+chromium chloride,chromium chloride,,chromium,variant,first_pass_cache,23976,Chromium,Cr,23976,Chromium,,,,,,needs_review,,2,2,https://pubchem.ncbi.nlm.nih.gov/compound/23976,B
+s-metoprolol tartrate,s-metoprolol tartrate,,s-metoprolol,variant,first_pass_cache,157716,(S)-Metoprolol,C15H25NO3,157716,(S)-Metoprolol,,,,,,needs_review,,2,2,https://pubchem.ncbi.nlm.nih.gov/compound/157716,B
+iso amyl 2-cynoacrylate,iso amyl 2-cynoacrylate,,,,,,,,,,,,,,,unresolved,,2,2,,B
+"yellow fever virus (live, attenuated)","yellow fever virus (live, attenuated)",,,,,,,,,,,,,,,unresolved,,1,1,,B
+zileuton,zileuton,,zileuton,direct,first_pass_cache,60490,Zileuton,C11H12N2O2S,60490,Zileuton,,,,,,needs_review,,1,1,https://pubchem.ncbi.nlm.nih.gov/compound/60490,B
+alpha-galactosidase,alpha-galactosidase,,,,,,,,,,,,,,,unresolved,,1,1,,B
+vaccine,vaccine,,,,,,,,,,,,,,,unresolved,,1,1,,B
+verteporfin,verteporfin,,,,,,,,,,S01LA01,S01LA01,,,verteporfin,atc_only,,1,1,,B
+inotuzumab ozogamacin,inotuzumab ozogamacin,,,,,,,,,,,,,,,unresolved,,1,1,,B
+ardeparin,ardeparin,,,,,,,,,,,,,,,unresolved,,1,1,,B
+trithioparamethoxy phenylpropene,trithioparamethoxy phenylpropene,,,,,,,,,,,,,,,unresolved,,1,1,,B
+triticum vulgare extract,triticum vulgare extract,,,,,,,,,,,,,,,unresolved,,1,1,,B
+aflibercept,aflibercept,,,,,,,,,,L01XX44;S01LA05,L01XX44;S01LA05,,,aflibercept,atc_only,,1,1,,B
+abatacept,abatacept,,,,,,,,,,L04AA24,L04AA24,,,abatacept,atc_only,,1,1,,B
+actarit,actarit,,actarit,direct,first_pass_cache,2018,Actarit,C10H11NO3,2018,Actarit,,,,,,needs_review,,1,1,https://pubchem.ncbi.nlm.nih.gov/compound/2018,B
+secukinumab,secukinumab,,,,,,,,,,L04AC10,L04AC10,,,secukinumab,atc_only,,1,1,,B
+certoparin,certoparin,,,,,,,,,,,,,,,unresolved,,1,1,,B
+sodium acid phosphate,sodium acid phosphate,,sodium acid phosphate,direct,first_pass_cache,23672064,Monosodium phosphate,H2NaO4P,23672064,Monosodium phosphate,,,,,,needs_review,,1,1,https://pubchem.ncbi.nlm.nih.gov/compound/23672064,B
+cardioplegia,cardioplegia,,,,,,,,,,,,,,,unresolved,,1,1,,B
+human adenovirus vector vaccine,human adenovirus vector vaccine,,,,,,,,,,,,,,,unresolved,,1,1,,B
+"human papillomavirus bivalent (types 16 and 18) vaccine, recombinant","human papillomavirus bivalent (types 16 and 18) vaccine, recombinant",,,,,,,,,,,,,,,unresolved,,1,1,,B
+human premix,human premix,,,,,,,,,,,,,,,unresolved,,1,1,,B
+hydrochloride,hydrochloride,,,,,,,,,,,,,,,unresolved,,1,1,,B
+mecetronium,mecetronium,,mecetronium,direct,first_pass_cache,31281,Mecetronium,C20H44N+,31281,Mecetronium,,,,,,needs_review,,1,1,https://pubchem.ncbi.nlm.nih.gov/compound/31281,B
+meglumine diatrizoate,meglumine diatrizoate,,meglumine diatrizoate,direct,first_pass_cache,8566,Meglumine Diatrizoate,C18H26I3N3O9,8566,Meglumine Diatrizoate,,,,,,needs_review,,1,1,https://pubchem.ncbi.nlm.nih.gov/compound/8566,B
+menadione sodium bisulfite,menadione sodium bisulfite,,menadione sodium bisulfite,direct,first_pass_cache,23665888,Menadione Sodium Bisulfite,C11H9NaO5S,8536,"1,2,3,4-Tetrahydro-2-methyl-1,4-dioxo-2-naphthalenesulfonic acid",,,,,,needs_review,,1,1,https://pubchem.ncbi.nlm.nih.gov/compound/23665888,B
+casirivimab,casirivimab,,,,,,,,,,,,,J06BD07,,unresolved,,1,1,,B
+chadox1 ncov-19 corona virus vaccine (recombinant),chadox1 ncov-19 corona virus vaccine (recombinant),,,,,,,,,,,,,,,unresolved,,1,1,,B
+charcoal,charcoal,,charcoal,direct,first_pass_cache,5462310,Carbon,C,5462310,Carbon,,,,,,needs_review,,1,1,https://pubchem.ncbi.nlm.nih.gov/compound/5462310,B
+cholera vaccine (inactivated),cholera vaccine (inactivated),,,,,,,,,,,,,,,unresolved,,1,1,,B
+ginkgo biloba extract (egb 761),ginkgo biloba extract (egb 761),,,,,,,,,,,,,,,unresolved,,1,1,,B
+glycolic acid,glycolic acid,,glycolic acid,direct,first_pass_cache,757,Glycolic Acid,C2H4O3,757,Glycolic Acid,,,,,,needs_review,,1,1,https://pubchem.ncbi.nlm.nih.gov/compound/757,B
+golimumab,golimumab,,,,,,,,,,L04AB06,L04AB06,,,golimumab,atc_only,,1,1,,B
+gynaecological products,gynaecological products,,,,,,,,,,,,,,,unresolved,,1,1,,B
+meningococcal (group a & c) polysaccharide vaccine,meningococcal (group a & c) polysaccharide vaccine,,,,,,,,,,,,,,,unresolved,,1,1,,B
+messenger ribonucleic acid (mrna) (nucleoside modified),messenger ribonucleic acid (mrna) (nucleoside modified),,,,,,,,,,,,,,,unresolved,,1,1,,B
+cranberry extract,cranberry extract,,,,,,,,,,,,,,,unresolved,,1,1,,B
+recombinant human luteinizing hormone,recombinant human luteinizing hormone,,,,,,,,,,,,,,,unresolved,,1,1,,B
+recombinant human parathyroid hormone,recombinant human parathyroid hormone,,,,,,,,,,,,,,,unresolved,,1,1,,B
+resveratrol,resveratrol,,resveratrol,direct,first_pass_cache,445154,Resveratrol,C14H12O3,445154,Resveratrol,,,,,,needs_review,,1,1,https://pubchem.ncbi.nlm.nih.gov/compound/445154,B
+revaprazan,revaprazan,,revaprazan,direct,first_pass_cache,204104,Revaprazan,C22H23FN4,204104,Revaprazan,,,,,,needs_review,,1,1,https://pubchem.ncbi.nlm.nih.gov/compound/204104,B
+sofalcone,sofalcone,,sofalcone,direct,first_pass_cache,5282219,Sofalcone,C27H30O6,5282219,Sofalcone,,,,,,needs_review,,1,1,https://pubchem.ncbi.nlm.nih.gov/compound/5282219,B
+sorbitol solution,sorbitol solution,,sorbitol solution,direct,first_pass_cache,453,Hexitol,C6H14O6,453,Hexitol,,,,,,needs_review,,1,1,https://pubchem.ncbi.nlm.nih.gov/compound/453,B
+strontium chloride,strontium chloride,,strontium chloride,direct,first_pass_cache,5362485,Strontium Chloride,Cl2Sr,5362485,Strontium Chloride,,,,,,needs_review,,1,1,https://pubchem.ncbi.nlm.nih.gov/compound/5362485,B
+propyl paraben,propyl paraben,,propyl paraben,direct,first_pass_cache,7175,Propylparaben,C10H12O3,7175,Propylparaben,,,,,,needs_review,,1,1,https://pubchem.ncbi.nlm.nih.gov/compound/7175,B
+clostridium botulinum type a toxin-haemagglutinin complex,clostridium botulinum type a toxin-haemagglutinin complex,,,,,,,,,,,,,,,unresolved,,1,1,,B
+cod liver oil,cod liver oil,,,,,,,,,,,,,,,unresolved,,1,1,,B
+colesevelam,colesevelam,,,,,,,,,,C10AC04,C10AC04,,,colesevelam,atc_only,,1,1,,B
+gastroprokinetics plain,gastroprokinetics plain,,,,,,,,,,,,,,,unresolved,,1,1,,B
+gelatin solutions,gelatin solutions,,,,,,,,,,,,,,,unresolved,,1,1,,B
+imdevimab,imdevimab,,,,,,,,,,,,,,,unresolved,,1,1,,B
+inactivated hepatitis a vaccine,inactivated hepatitis a vaccine,,,,,,,,,,,,,,,unresolved,,1,1,,B
+live attenuated varicella-zoster virus,live attenuated varicella-zoster virus,,,,,,,,,,,,,,,unresolved,,1,1,,B
+liver extract,liver extract,,,,,,,,,,,,,,,unresolved,,1,1,,B
+liver fraction 2 derived from fresh liver 01,liver fraction 2 derived from fresh liver 01,,,,,,,,,,,,,,,unresolved,,1,1,,B
+low dextrans ( 50000 daltons),low dextrans ( 50000 daltons),,,,,,,,,,,,,,,unresolved,,1,1,,B
+luvistin,luvistin,,,,,,,,,,,,,,,unresolved,,1,1,,B
+boswellia serrata,boswellia serrata,,,,,,,,,,,,,,,unresolved,,1,1,,B
+terpin hydrate,terpin hydrate,,terpin hydrate,direct,first_pass_cache,17141,4-(2-Hydroxypropan-2-yl)-1-methylcyclohexan-1-ol--water (1/1),C10H22O3,6651,Terpin,,,,,,needs_review,,1,1,https://pubchem.ncbi.nlm.nih.gov/compound/17141,B
+daclizumab,daclizumab,,,,,,,,,,L04AC01,L04AC01,,,daclizumab,atc_only,,1,1,,B
+mono ammonium glycyrrhizinate,mono ammonium glycyrrhizinate,,,,,,,,,,,,,,,unresolved,,1,1,,B
+monobasic sodium phosphate,monobasic sodium phosphate,,monobasic sodium phosphate,direct,first_pass_cache,23672064,Monosodium phosphate,H2NaO4P,23672064,Monosodium phosphate,,,,,,needs_review,,1,1,https://pubchem.ncbi.nlm.nih.gov/compound/23672064,B
+nartograstim,nartograstim,,nartograstim,direct,first_pass_cache,101656010,Nartograstim,C30H49N9O10S,101656010,Nartograstim,,,,,,needs_review,,1,1,https://pubchem.ncbi.nlm.nih.gov/compound/101656010,B
+natalizumab,natalizumab,,,,,,,,,,L04AG03,L04AG03,,,natalizumab,atc_only,,1,1,,B
+nattokinase,nattokinase,,,,,,,,,,,,,,,unresolved,,1,1,,B
+neisseria meningitidis group a,neisseria meningitidis group a,,,,,,,,,,,,,,,unresolved,,1,1,,B
+neisseria meningitidis group c,neisseria meningitidis group c,,,,,,,,,,,,,,,unresolved,,1,1,,B
+netupitant,netupitant,,netupitant,direct,first_pass_cache,6451149,Netupitant,C30H32F6N4O,6451149,Netupitant,,,,,,needs_review,,1,1,https://pubchem.ncbi.nlm.nih.gov/compound/6451149,B
+nirmatrelvir,nirmatrelvir,,nirmatrelvir,direct,first_pass_cache,155903259,Nirmatrelvir,C23H32F3N5O4,155903259,Nirmatrelvir,,,,J05AE30,,needs_review,,1,1,https://pubchem.ncbi.nlm.nih.gov/compound/155903259,B
+dexamethasone intravitreal implant,dexamethasone intravitreal implant,,,,,,,,,,,,,,,unresolved,,1,1,,B
+dextran 70,dextran 70,,,,,,,,,,,,,,,unresolved,,1,1,,B
+potassium glycerophosphate,potassium glycerophosphate,,potassium glycerophosphate,direct,first_pass_cache,80278,Potassium glycerophosphate,C3H7K2O6P,754,Glyceryl 1-phosphate,,,,,,needs_review,,1,1,https://pubchem.ncbi.nlm.nih.gov/compound/80278,B
+tetrachlorodecaoxygen anion,tetrachlorodecaoxygen anion,,,,,,,,,,,,,,,unresolved,,1,1,,B
+basiliximab,basiliximab,,,,,,,,,,L04AC02,L04AC02,,,basiliximab,atc_only,,1,1,,B
+becaplermin,becaplermin,,,,,,,,,,A01AD08;D03AX06,A01AD08;D03AX06,,,becaplermin,atc_only,,1,1,,B
+belladonna dry extract,belladonna dry extract,,,,,,,,,,,,,,,unresolved,,1,1,,B
+iron hydroxide polymaltose,iron hydroxide polymaltose,,,,,,,,,,,,,,,unresolved,,1,1,,B
+lenograstim,lenograstim,,,,,,,,,,L03AA10,L03AA10,,,lenograstim,atc_only,,1,1,,B
+light mineral oil,light mineral oil,,,,,,,,,,,,,,,unresolved,,1,1,,B
+lipase,lipase,,,,,,,,,,,,,,,unresolved,,1,1,,B
+liposomal dithranol,liposomal dithranol,,,,,,,,,,,,,,,unresolved,,1,1,,B
+ichthyol pale,ichthyol pale,,,,,,,,,,,,,,,unresolved,,1,1,,B
+peppermint powder,peppermint powder,,,,,,,,,,,,,,,unresolved,,1,1,,B
+peptone,peptone,,,,,,,,,,,,,,,unresolved,,1,1,,B
+pertuzumab,pertuzumab,,,,,,,,,,L01FD02,L01FD02,,L01FY01,pertuzumab,atc_only,,1,1,,B
+phenylalanine,phenylalanine,,phenylalanine,direct,first_pass_cache,6140,L-Phenylalanine,C9H11NO2,6140,L-Phenylalanine,,,,,,needs_review,,1,1,https://pubchem.ncbi.nlm.nih.gov/compound/6140,B
+pitofenone,pitofenone,,pitofenone,direct,first_pass_cache,121098,Pitofenone,C22H25NO4,121098,Pitofenone,,,,A03DA02,,needs_review,,1,1,https://pubchem.ncbi.nlm.nih.gov/compound/121098,B
+pneumococcal 13 valent conjugate vaccine,pneumococcal 13 valent conjugate vaccine,,,,,,,,,,,,,,,unresolved,,1,1,,B
+polypodium leucotomos extract,polypodium leucotomos extract,,,,,,,,,,,,,,,unresolved,,1,1,,B
+benzthiazide,benzthiazide,,benzthiazide,direct,first_pass_cache,2343,Benzthiazide,C15H14ClN3O4S3,2343,Benzthiazide,,,,,,needs_review,,1,1,https://pubchem.ncbi.nlm.nih.gov/compound/2343,B
+tipiracil,tipiracil,,tipiracil,direct,first_pass_cache,6323266,Tipiracil,C9H11ClN4O2,6323266,Tipiracil,,,,,,needs_review,,1,1,https://pubchem.ncbi.nlm.nih.gov/compound/6323266,B
+avibactam,avibactam,,avibactam,direct,first_pass_cache,9835049,Avibactam,C7H11N3O6S,9835049,Avibactam,,,,,,needs_review,,1,1,https://pubchem.ncbi.nlm.nih.gov/compound/9835049,B
+tocoferol,tocoferol,,,,,,,,,,,,,,,unresolved,,1,1,,B
+penicillin,penicillin,,penicillin,direct,first_pass_cache,2349,Penicillins,C16H18N2O4S,2349,Penicillins,,,,,,needs_review,,1,1,https://pubchem.ncbi.nlm.nih.gov/compound/2349,B
+dibasic sodium phosphate,dibasic sodium phosphate,,dibasic sodium phosphate,direct,first_pass_cache,24203,"Sodium Phosphate, Dibasic",HNa2O4P,24203,"Sodium Phosphate, Dibasic",,,,,,needs_review,,1,1,https://pubchem.ncbi.nlm.nih.gov/compound/24203,B
+erenumab,erenumab,,,,,,,,,,N02CD01,N02CD01,,,erenumab,atc_only,,1,1,,B
+norethisterone enanthate,norethisterone enanthate,,norethisterone enanthate,direct,first_pass_cache,229295,Norethisterone enanthate,C27H38O3,229295,Norethisterone enanthate,,,,,,needs_review,,1,1,https://pubchem.ncbi.nlm.nih.gov/compound/229295,B
+olive oil,olive oil,,,,,,,,,,,,,,,unresolved,,1,1,,B
+diflorasone diacetate,diflorasone diacetate,,diflorasone diacetate,direct,first_pass_cache,71414,Diflorasone Diacetate,C26H32F2O7,71414,Diflorasone Diacetate,,,,,,needs_review,,1,1,https://pubchem.ncbi.nlm.nih.gov/compound/71414,B
+dioctyl sodium sulfosuccinate,dioctyl sodium sulfosuccinate,,dioctyl sodium sulfosuccinate,direct,first_pass_cache,517065,Dioctyl Sodium Sulfosuccinate,C20H37NaO7S,15426,"Butanedioic acid, sulfo-, 1,4-dioctyl ester",,,,,,needs_review,,1,1,https://pubchem.ncbi.nlm.nih.gov/compound/517065,B
+embramine,embramine,,embramine,direct,first_pass_cache,19105,Embramine,C18H22BrNO,19105,Embramine,,,,,,needs_review,,1,1,https://pubchem.ncbi.nlm.nih.gov/compound/19105,B
+enalaprilat,enalaprilat,,enalaprilat,direct,first_pass_cache,5462501,Enalaprilat,C18H24N2O5,5462501,Enalaprilat,,,,,,needs_review,,1,1,https://pubchem.ncbi.nlm.nih.gov/compound/5462501,B
+endoxifen,endoxifen,,endoxifen,direct,first_pass_cache,10090750,Endoxifen,C25H27NO2,10090750,Endoxifen,,,,,,needs_review,,1,1,https://pubchem.ncbi.nlm.nih.gov/compound/10090750,B
+enrofloxacin,enrofloxacin,,enrofloxacin,direct,first_pass_cache,71188,Enrofloxacin,C19H22FN3O3,71188,Enrofloxacin,,,,,,needs_review,,1,1,https://pubchem.ncbi.nlm.nih.gov/compound/71188,B
+"oral corticosteroids, plain","oral corticosteroids, plain",,,,,,,,,,,,,,,unresolved,,1,1,,B
+docosahexanoic acid,docosahexanoic acid,,docosahexanoic acid,direct,first_pass_cache,445580,Doconexent,C22H32O2,445580,Doconexent,,,,,,needs_review,,1,1,https://pubchem.ncbi.nlm.nih.gov/compound/445580,B
+doxifluridine,doxifluridine,,doxifluridine,direct,first_pass_cache,18343,Doxifluridine,C9H11FN2O5,18343,Doxifluridine,,,,,,needs_review,,1,1,https://pubchem.ncbi.nlm.nih.gov/compound/18343,B
+panitumumab,panitumumab,,,,,,,,,,L01FE02,L01FE02,,,panitumumab,atc_only,,1,1,,B
+papain,papain,,,,,,,,,,,,,,,unresolved,,1,1,,B
+pazufloxazin,pazufloxazin,,,,,,,,,,,,,,,unresolved,,1,1,,B
+pegaptanib,pegaptanib,,,,,,,,,,S01LA03,S01LA03,,,pegaptanib,atc_only,,1,1,,B
+pembrolizumab,pembrolizumab,,,,,,,,,,L01FF02,L01FF02,,,pembrolizumab,atc_only,,1,1,,B
+triamcinolone hexacetonide,triamcinolone hexacetonide,,triamcinolone hexacetonide,direct,first_pass_cache,21826,Triamcinolone Hexacetonide,C30H41FO7,21826,Triamcinolone Hexacetonide,,,,,,needs_review,,1,1,https://pubchem.ncbi.nlm.nih.gov/compound/21826,B
+amtolmetin guacil,amtolmetin guacil,,amtolmetin guacil,direct,first_pass_cache,65655,Amtolmetin Guacil,C24H24N2O5,65655,Amtolmetin Guacil,,,,,,needs_review,,1,1,https://pubchem.ncbi.nlm.nih.gov/compound/65655,B
+kalmegh dry extract,kalmegh dry extract,,,,,,,,,,,,,,,unresolved,,1,1,,B
+lactobacillus brevis,lactobacillus brevis,,,,,,,,,,,,,,,unresolved,,1,1,,B
+lactobacillus salivarius,lactobacillus salivarius,,,,,,,,,,,,,,,unresolved,,1,1,,B
+lactose,lactose,,lactose,direct,first_pass_cache,6134,beta-Lactose,C12H22O11,6134,beta-Lactose,,,,,,needs_review,,1,1,https://pubchem.ncbi.nlm.nih.gov/compound/6134,B
+laropiprant,laropiprant,,laropiprant,direct,first_pass_cache,9867642,Laropiprant,C21H19ClFNO4S,9867642,Laropiprant,,,,,,needs_review,,1,1,https://pubchem.ncbi.nlm.nih.gov/compound/9867642,B
+"whole virion, inactivated corona virus vaccine","whole virion, inactivated corona virus vaccine",,,,,,,,,,,,,,,unresolved,,1,1,,B
+white mineral oil,white mineral oil,,,,,,,,,,,,,,,unresolved,manual: hydrocarbon mixture,1,1,,B

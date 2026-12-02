@@ -1,0 +1,31 @@
+{
+  "products": 253973,
+  "passed": 135698,
+  "passed_pct": 53.43,
+  "primary_reason_counts": {
+    "passed": 135698,
+    "antimicrobial": 84455,
+    "hormone": 10130,
+    "unclassified_ingredient": 7575,
+    "controlled": 6900,
+    "biologic": 5699,
+    "cytotoxic": 3516
+  },
+  "primary_reason_pct": {
+    "passed": 53.43,
+    "antimicrobial": 33.25,
+    "hormone": 3.99,
+    "unclassified_ingredient": 2.98,
+    "controlled": 2.72,
+    "biologic": 2.24,
+    "cytotoxic": 1.38
+  },
+  "products_containing_class": {
+    "biologic": 5699,
+    "cytotoxic": 3517,
+    "controlled": 6900,
+    "antimicrobial": 84666,
+    "hormone": 10941
+  },
+  "note": "Primary reason priority: biologic > cytotoxic > controlled > antimicrobial > hormone; 'unclassified_ingredient' = no ATC and no name rule (precautionary fail)."
+}

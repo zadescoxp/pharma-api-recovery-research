@@ -1,0 +1,11522 @@
+{
+"10090750": {
+"atc": [],
+"formula": "C25H27NO2",
+"parent_cid": 10090750,
+"title": "Endoxifen"
+},
+"10096344": {
+"atc": [
+"A10BH05"
+],
+"formula": "C25H28N8O2",
+"parent_cid": 10096344,
+"title": "Linagliptin"
+},
+"10100": {
+"atc": [
+"N02AC04"
+],
+"formula": "C22H29NO2",
+"parent_cid": 10100,
+"title": "Propoxyphene"
+},
+"10101269": {
+"atc": [
+"A02BX05"
+],
+"formula": "C12H10BiK3O14",
+"parent_cid": 311,
+"title": "Bismuth Subcitrate"
+},
+"10112": {
+"atc": [
+"A02AC01",
+"A12AA04"
+],
+"formula": "CCaO3",
+"parent_cid": 767,
+"title": "Calcium Carbonate"
+},
+"10113978": {
+"atc": [
+"L01EX03"
+],
+"formula": "C21H23N7O2S",
+"parent_cid": 10113978,
+"title": "Pazopanib"
+},
+"101656010": {
+"atc": [],
+"formula": "C30H49N9O10S",
+"parent_cid": 101656010,
+"title": "Nartograstim"
+},
+"10176082": {
+"atc": [
+"A02AB01"
+],
+"formula": "AlH3O3",
+"parent_cid": null,
+"title": "Aluminum Hydroxide"
+},
+"10178705": {
+"atc": [
+"S01AE08"
+],
+"formula": "C19H21ClFN3O3",
+"parent_cid": 10178705,
+"title": "Besifloxacin"
+},
+"1018": {
+"atc": [],
+"formula": "C6H5NO2",
+"parent_cid": 1018,
+"title": "Picolinic acid"
+},
+"10182969": {
+"atc": [
+"B01AF02"
+],
+"formula": "C25H25N5O4",
+"parent_cid": 10182969,
+"title": "Apixaban"
+},
+"10184653": {
+"atc": [
+"L01EB03"
+],
+"formula": "C24H25ClFN5O3",
+"parent_cid": 10184653,
+"title": "Afatinib"
+},
+"10184665": {
+"atc": [],
+"formula": "C24H33Cl2NO5",
+"parent_cid": 10184665,
+"title": "Vilanterol"
+},
+"10197687": {
+"atc": [],
+"formula": "C4H6N4O",
+"parent_cid": 10197687,
+"title": "Aminexil"
+},
+"10220941": {
+"atc": [],
+"formula": "C9H19N3O6",
+"parent_cid": null,
+"title": "Ornithine aspartate"
+},
+"10230": {
+"atc": [
+"C02DB01"
+],
+"formula": "C8H10N6",
+"parent_cid": 10230,
+"title": "Dihydralazine"
+},
+"10297": {
+"atc": [
+"R01BA01"
+],
+"formula": "C9H13NO",
+"parent_cid": 10297,
+"title": "Phenylpropanolamine"
+},
+"1030": {
+"atc": [],
+"formula": "C3H8O2",
+"parent_cid": 1030,
+"title": "Propylene Glycol"
+},
+"10437763": {
+"atc": [],
+"formula": "C12H10K4MgO14",
+"parent_cid": 311,
+"title": "Potassium magnesium citrate (4:1:2)"
+},
+"1046": {
+"atc": [
+"J04AK01"
+],
+"formula": "C5H5N3O",
+"parent_cid": 1046,
+"title": "Pyrazinamide"
+},
+"10472693": {
+"atc": [
+"C10AX15"
+],
+"formula": "C19H36O5",
+"parent_cid": 10472693,
+"title": "Bempedoic Acid"
+},
+"104741": {
+"atc": [
+"L02BA03"
+],
+"formula": "C32H47F5O3S",
+"parent_cid": 104741,
+"title": "Fulvestrant"
+},
+"10475633": {
+"atc": [],
+"formula": "C22H36N2O4",
+"parent_cid": 10475633,
+"title": "Arterolane"
+},
+"104838": {
+"atc": [],
+"formula": "C12H17N3O4S",
+"parent_cid": 104838,
+"title": "Imipenem"
+},
+"104850": {
+"atc": [
+"A08AX01"
+],
+"formula": "C22H21Cl3N4O",
+"parent_cid": 104850,
+"title": "Rimonabant"
+},
+"104865": {
+"atc": [
+"C02KX01"
+],
+"formula": "C27H29N5O6S",
+"parent_cid": 104865,
+"title": "Bosentan"
+},
+"1051": {
+"atc": [
+"A11HA06"
+],
+"formula": "C8H10NO6P",
+"parent_cid": 1051,
+"title": "Pyridoxal 5'-phosphate"
+},
+"1052": {
+"atc": [],
+"formula": "C8H12N2O2",
+"parent_cid": 1052,
+"title": "Pyridoxamine"
+},
+"10621": {
+"atc": [],
+"formula": "C28H34O15",
+"parent_cid": 10621,
+"title": "Hesperidin"
+},
+"10660": {
+"atc": [
+"R06AA11"
+],
+"formula": "C24H28ClN5O3",
+"parent_cid": null,
+"title": "Dimenhydrinate"
+},
+"10664": {
+"atc": [],
+"formula": "C8H14Cl2N2O2",
+"parent_cid": 1052,
+"title": "Pyridoxamine, dihydrochloride"
+},
+"10690": {
+"atc": [],
+"formula": "C6H12O7",
+"parent_cid": 10690,
+"title": "Gluconic Acid"
+},
+"10762": {
+"atc": [],
+"formula": "C12H17N5O4S",
+"parent_cid": 1130,
+"title": "Thiamine Nitrate"
+},
+"107751": {
+"atc": [
+"A07XA04"
+],
+"formula": "C21H23NO4S",
+"parent_cid": 107751,
+"title": "Racecadotril"
+},
+"107807": {
+"atc": [
+"C09AA04"
+],
+"formula": "C19H32N2O5",
+"parent_cid": 107807,
+"title": "Perindopril"
+},
+"107970": {
+"atc": [
+"L04AE01"
+],
+"formula": "C19H33NO2",
+"parent_cid": 107970,
+"title": "Fingolimod"
+},
+"108000": {
+"atc": [],
+"formula": "C17H17N3O",
+"parent_cid": 108000,
+"title": "Ramosetron"
+},
+"108065": {
+"atc": [],
+"formula": "C31H28O12",
+"parent_cid": 108065,
+"title": "Proanthocyanidin"
+},
+"108150": {
+"atc": [
+"L01CX01"
+],
+"formula": "C39H43N3O11S",
+"parent_cid": 108150,
+"title": "Trabectedin"
+},
+"10855299": {
+"atc": [],
+"formula": "C62H90N13O14P",
+"parent_cid": 10855299,
+"title": "[(2R,3S,4R,5S)-5-(5,6-dimethylbenzimidazol-1-yl)-4-hydroxy-2-(hydroxymethyl)oxolan-3-yl] 1-[3-[(1R,2R,3R,5Z,7S,10Z,12S,13S,17S,18S,19R)-2,13,18-tris(2-amino-2-oxoethyl)-7,12,17-tris(3-amino-3-oxopropyl)-3,5,8,8,13,15,18,19-octamethyl-1,2,7,12,17,23-hexahydrocorrin-3-yl]propanoylamino]propan-2-yl hydrogen phosphate"
+},
+"10861069": {
+"atc": [],
+"formula": "C18H22O5S",
+"parent_cid": 10861069,
+"title": "sulfuric acid [(13S)-13-methyl-17-oxo-7,8,9,11,12,14,15,16-octahydro-6H-cyclopenta[a]phenanthren-3-yl] ester"
+},
+"10898559": {
+"atc": [],
+"formula": "C63H91CoN13O14P",
+"parent_cid": 10855299,
+"title": "CID 10898559"
+},
+"10909430": {
+"atc": [
+"D06AX05",
+"J01XX10",
+"R02AB04",
+"S01AA32"
+],
+"formula": "C66H103N17O16S",
+"parent_cid": 10909430,
+"title": "Bacitracin"
+},
+"11001318": {
+"atc": [
+"N07XX08"
+],
+"formula": "C14H7Cl2NO3",
+"parent_cid": 11001318,
+"title": "Tafamidis"
+},
+"11024": {
+"atc": [],
+"formula": "C21H47N3O10",
+"parent_cid": null,
+"title": "Tricholine citrate"
+},
+"11029": {
+"atc": [
+"A02AA01",
+"A06AD01"
+],
+"formula": "CMgO3",
+"parent_cid": 767,
+"title": "Magnesium Carbonate"
+},
+"11043": {
+"atc": [],
+"formula": "C9H6INO4S",
+"parent_cid": 11043,
+"title": "Ferron"
+},
+"110635": {
+"atc": [
+"G04BE08"
+],
+"formula": "C22H19N3O4",
+"parent_cid": 110635,
+"title": "Tadalafil"
+},
+"11125": {
+"atc": [],
+"formula": "CLi2O3",
+"parent_cid": 767,
+"title": "Lithium Carbonate"
+},
+"11154555": {
+"atc": [],
+"formula": "C21H32Cl2N4O",
+"parent_cid": 11154555,
+"title": "Cariprazine"
+},
+"11167602": {
+"atc": [
+"L01EX05"
+],
+"formula": "C21H15ClF4N4O3",
+"parent_cid": 11167602,
+"title": "Regorafenib"
+},
+"11192": {
+"atc": [
+"A16AX05"
+],
+"formula": "C4H6O4Zn",
+"parent_cid": 176,
+"title": "Zinc Acetate"
+},
+"1123": {
+"atc": [],
+"formula": "C2H7NO3S",
+"parent_cid": 1123,
+"title": "Taurine"
+},
+"11243969": {
+"atc": [
+"A10BH03"
+],
+"formula": "C18H25N3O2",
+"parent_cid": 11243969,
+"title": "Saxagliptin"
+},
+"1130": {
+"atc": [
+"A11DA01"
+],
+"formula": "C12H17N4OS+",
+"parent_cid": 1130,
+"title": "Thiamine"
+},
+"11304743": {
+"atc": [
+"C02KX05"
+],
+"formula": "C20H19FN8O2",
+"parent_cid": 11304743,
+"title": "Riociguat"
+},
+"11333": {
+"atc": [
+"A06AD11"
+],
+"formula": "C12H22O11",
+"parent_cid": 11333,
+"title": "Lactulose"
+},
+"11339": {
+"atc": [],
+"formula": "C20H38O7S",
+"parent_cid": 11339,
+"title": "Docusate"
+},
+"11350701": {
+"atc": [
+"C10AB11"
+],
+"formula": "C22H28ClNO5",
+"parent_cid": 64929,
+"title": "Choline Fenofibrate"
+},
+"11354606": {
+"atc": [
+"L01XX41"
+],
+"formula": "C40H59NO11",
+"parent_cid": 11354606,
+"title": "Eribulin"
+},
+"11367": {
+"atc": [
+"P01AC01"
+],
+"formula": "C9H9Cl2NO2",
+"parent_cid": 11367,
+"title": "Diloxanide"
+},
+"11450633": {
+"atc": [
+"A10BH04"
+],
+"formula": "C18H21N5O2",
+"parent_cid": 11450633,
+"title": "Alogliptin"
+},
+"115087": {
+"atc": [],
+"formula": "C18H22Cl2N2O2",
+"parent_cid": 3033,
+"title": "Diclofenac Diethylamine"
+},
+"11511120": {
+"atc": [
+"L01EB07"
+],
+"formula": "C24H25ClFN5O2",
+"parent_cid": 11511120,
+"title": "Dacomitinib"
+},
+"11519070": {
+"atc": [],
+"formula": "C29H34NO2+",
+"parent_cid": 11519070,
+"title": "Umeclidinium"
+},
+"115198": {
+"atc": [
+"A05BA09"
+],
+"formula": "C13H18N2O6",
+"parent_cid": null,
+"title": "Metadoxine"
+},
+"115237": {
+"atc": [
+"N05AX13"
+],
+"formula": "C23H27FN4O3",
+"parent_cid": 115237,
+"title": "Paliperidone"
+},
+"11556711": {
+"atc": [
+"L01XG02"
+],
+"formula": "C40H57N5O7",
+"parent_cid": 11556711,
+"title": "Carfilzomib"
+},
+"11561674": {
+"atc": [
+"L04AA32"
+],
+"formula": "C22H24N2O7S",
+"parent_cid": 11561674,
+"title": "Apremilast"
+},
+"11626560": {
+"atc": [
+"L01ED01"
+],
+"formula": "C21H22Cl2FN5O",
+"parent_cid": 11626560,
+"title": "Crizotinib"
+},
+"11658860": {
+"atc": [
+"A08AA11"
+],
+"formula": "C11H14ClN",
+"parent_cid": 11658860,
+"title": "Lorcaserin"
+},
+"11693": {
+"atc": [
+"A03AB02",
+"R03BB06"
+],
+"formula": "C19H28BrNO3",
+"parent_cid": 3494,
+"title": "Glycopyrrolate"
+},
+"11707110": {
+"atc": [
+"L01EE01"
+],
+"formula": "C26H23FIN5O4",
+"parent_cid": 11707110,
+"title": "Trametinib"
+},
+"1174": {
+"atc": [],
+"formula": "C4H4N2O2",
+"parent_cid": 1174,
+"title": "Uracil"
+},
+"1176": {
+"atc": [
+"B05BC02",
+"D02AE01"
+],
+"formula": "CH4N2O",
+"parent_cid": 1176,
+"title": "Urea"
+},
+"11779629": {
+"atc": [
+"C04AA01"
+],
+"formula": "C18H23NO3",
+"parent_cid": 11779629,
+"title": "Isoxsuprine"
+},
+"11806": {
+"atc": [],
+"formula": "C11H18BrN5O3",
+"parent_cid": null,
+"title": "Pamabrom"
+},
+"118984375": {
+"atc": [
+"A10AB01",
+"A10AC01",
+"A10AD01",
+"A10AE01",
+"A10AF01"
+],
+"formula": "C257H383N65O77S6",
+"parent_cid": 118984375,
+"title": "Insulin Human"
+},
+"118984454": {
+"atc": [
+"A10AE04"
+],
+"formula": "C267H404N72O78S6",
+"parent_cid": 118984454,
+"title": "Insulin Glargine"
+},
+"118984462": {
+"atc": [
+"A10AE06"
+],
+"formula": "C274H411N65O81S6",
+"parent_cid": 118984462,
+"title": "Insulin Degludec"
+},
+"119171": {
+"atc": [],
+"formula": "C34H38N3O7P",
+"parent_cid": 119171,
+"title": "Efonidipine"
+},
+"119182": {
+"atc": [
+"L01BB06"
+],
+"formula": "C10H11ClFN5O3",
+"parent_cid": 119182,
+"title": "Clofarabine"
+},
+"119420": {
+"atc": [],
+"formula": "C28H48N2O8S",
+"parent_cid": 119420,
+"title": "Tauroglycocholic acid"
+},
+"11949646": {
+"atc": [
+"A10BK03"
+],
+"formula": "C23H27ClO7",
+"parent_cid": 11949646,
+"title": "Empagliflozin"
+},
+"11949652": {
+"atc": [
+"A10BH08"
+],
+"formula": "C22H30N6OS",
+"parent_cid": 11949652,
+"title": "Teneligliptin"
+},
+"11953153": {
+"atc": [
+"A10BH06"
+],
+"formula": "C18H19F8N5O2",
+"parent_cid": 11953153,
+"title": "Gemigliptin"
+},
+"11954336": {
+"atc": [],
+"formula": "C24H46CaO26",
+"parent_cid": 7314,
+"title": "Calcium Lactobionate"
+},
+"119570": {
+"atc": [
+"N04BC05"
+],
+"formula": "C10H17N3S",
+"parent_cid": 119570,
+"title": "Pramipexole"
+},
+"119584": {
+"atc": [
+"A03FA09"
+],
+"formula": "C21H25ClFN3O3",
+"parent_cid": 119584,
+"title": "Mosapride"
+},
+"119607": {
+"atc": [
+"M01AH03"
+],
+"formula": "C16H14N2O3S",
+"parent_cid": 119607,
+"title": "Valdecoxib"
+},
+"11979494": {
+"atc": [],
+"formula": "C88H92O34",
+"parent_cid": null,
+"title": "Podophyllum (resin)"
+},
+"119828": {
+"atc": [
+"M01AH04"
+],
+"formula": "C19H18N2O4S",
+"parent_cid": 119828,
+"title": "Parecoxib"
+},
+"12035": {
+"atc": [
+"R05CB01",
+"S01XA08",
+"V03AB23"
+],
+"formula": "C5H9NO3S",
+"parent_cid": 12035,
+"title": "N-Acetyl-L-Cysteine"
+},
+"120508": {
+"atc": [
+"R05DB18"
+],
+"formula": "C23H27N3O",
+"parent_cid": 120508,
+"title": "Prenoxdiazine"
+},
+"121098": {
+"atc": [],
+"formula": "C22H25NO4",
+"parent_cid": 121098,
+"title": "Pitofenone"
+},
+"121304016": {
+"atc": [
+"J05AB16"
+],
+"formula": "C27H35N6O8P",
+"parent_cid": 121304016,
+"title": "Remdesivir"
+},
+"122262": {
+"atc": [],
+"formula": "C29H32Cl2N6",
+"parent_cid": 122262,
+"title": "Piperaquine"
+},
+"122706784": {
+"atc": [
+"A02AD02"
+],
+"formula": "Al5H33Mg10O40S2",
+"parent_cid": null,
+"title": "Magaldrate"
+},
+"123596": {
+"atc": [],
+"formula": "C30H35N7O4S",
+"parent_cid": 5291,
+"title": "Imatinib Mesylate"
+},
+"123600": {
+"atc": [],
+"formula": "C13H21NO3",
+"parent_cid": 123600,
+"title": "(-)-Salbutamol"
+},
+"123606": {
+"atc": [
+"N02CC05"
+],
+"formula": "C17H25N3O2S",
+"parent_cid": 123606,
+"title": "Almotriptan"
+},
+"123619": {
+"atc": [
+"M01AH05"
+],
+"formula": "C18H15ClN2O2S",
+"parent_cid": 123619,
+"title": "Etoricoxib"
+},
+"123630": {
+"atc": [
+"J01CG02"
+],
+"formula": "C10H12N4O5S",
+"parent_cid": 123630,
+"title": "Tazobactam"
+},
+"123631": {
+"atc": [
+"L01EB01"
+],
+"formula": "C22H24ClFN4O3",
+"parent_cid": 123631,
+"title": "Gefitinib"
+},
+"123935": {
+"atc": [
+"B05XB02"
+],
+"formula": "C8H15N3O4",
+"parent_cid": 123935,
+"title": "L-Alanyl-L-Glutamine"
+},
+"124087": {
+"atc": [
+"R06AX27"
+],
+"formula": "C19H19ClN2",
+"parent_cid": 124087,
+"title": "Desloratadine"
+},
+"124093": {
+"atc": [
+"J01MA19"
+],
+"formula": "C23H20F2N2O4",
+"parent_cid": 124093,
+"title": "Garenoxacin"
+},
+"124246": {
+"atc": [],
+"formula": "C17H14N2O6S",
+"parent_cid": 124246,
+"title": "Iguratimod"
+},
+"124886": {
+"atc": [
+"V03AB32"
+],
+"formula": "C10H17N3O6S",
+"parent_cid": 124886,
+"title": "Glutathione"
+},
+"125017": {
+"atc": [
+"N06AX23"
+],
+"formula": "C16H25NO2",
+"parent_cid": 125017,
+"title": "Desvenlafaxine"
+},
+"1254": {
+"atc": [],
+"formula": "C10H20O",
+"parent_cid": 1254,
+"title": "Menthol"
+},
+"12555": {
+"atc": [
+"A01AD02",
+"G02CC03",
+"M01AX07",
+"M02AA05",
+"R02AX03"
+],
+"formula": "C19H23N3O",
+"parent_cid": 12555,
+"title": "Benzydamine"
+},
+"125564": {
+"atc": [],
+"formula": "C23H30FN3",
+"parent_cid": 125564,
+"title": "Blonanserin"
+},
+"12560": {
+"atc": [
+"D10AF02",
+"J01FA01",
+"S01AA17"
+],
+"formula": "C37H67NO13",
+"parent_cid": 12560,
+"title": "Erythromycin"
+},
+"126941": {
+"atc": [
+"L01BA01",
+"L04AX03"
+],
+"formula": "C20H22N8O5",
+"parent_cid": 126941,
+"title": "Methotrexate"
+},
+"127151": {
+"atc": [
+"N06AX18"
+],
+"formula": "C19H23NO3",
+"parent_cid": 127151,
+"title": "Reboxetine"
+},
+"1292": {
+"atc": [
+"B05CA06",
+"J01XX06"
+],
+"formula": "C8H8O3",
+"parent_cid": 1292,
+"title": "Mandelic Acid"
+},
+"129211": {
+"atc": [
+"G04CA02"
+],
+"formula": "C20H28N2O5S",
+"parent_cid": 129211,
+"title": "Tamsulosin"
+},
+"129900244": {
+"atc": [],
+"formula": "C62H91N13O14P+",
+"parent_cid": 129900244,
+"title": "[(2R,3S,4R,5S)-5-(5,6-dimethyl-3H-benzimidazol-1-ium-1-yl)-4-hydroxy-2-(hydroxymethyl)oxolan-3-yl] [(2R)-1-[3-[(1R,2R,3R,5Z,7S,10Z,12S,13S,14Z,17S,18S,19R)-2,13,18-tris(2-amino-2-oxoethyl)-7,12,17-tris(3-amino-3-oxopropyl)-3,5,8,8,13,15,18,19-octamethyl-1,2,7,12,17,23-hexahydrocorrin-3-yl]propanoylamino]propan-2-yl] hydrogen phosphate"
+},
+"130313": {
+"atc": [
+"J01CG01"
+],
+"formula": "C8H11NO5S",
+"parent_cid": 130313,
+"title": "Sulbactam"
+},
+"130881": {
+"atc": [
+"C09CA08"
+],
+"formula": "C29H30N6O6",
+"parent_cid": 130881,
+"title": "Olmesartan Medoxomil"
+},
+"130904": {
+"atc": [],
+"formula": "C30H37NO4",
+"parent_cid": 130904,
+"title": "Ulipristal Acetate"
+},
+"130956": {
+"atc": [],
+"formula": "C9H12N2O7P2",
+"parent_cid": 130956,
+"title": "Minodronic Acid"
+},
+"13109": {
+"atc": [
+"G03AC03",
+"G03AD01"
+],
+"formula": "C21H28O2",
+"parent_cid": 13109,
+"title": "Levonorgestrel"
+},
+"131204": {
+"atc": [
+"A11HA30",
+"D03AX03",
+"S01XA12"
+],
+"formula": "C9H19NO4",
+"parent_cid": 131204,
+"title": "Dexpanthenol"
+},
+"13136": {
+"atc": [
+"A12AA13"
+],
+"formula": "C12H10Ca3O14",
+"parent_cid": 311,
+"title": "Tricalcium Citrate"
+},
+"13144": {
+"atc": [
+"A12AA05"
+],
+"formula": "C6H10CaO6",
+"parent_cid": 612,
+"title": "Calcium Lactate"
+},
+"131682": {
+"atc": [
+"N04BD03"
+],
+"formula": "C17H19FN2O2",
+"parent_cid": 131682,
+"title": "Safinamide"
+},
+"132999": {
+"atc": [
+"C01EB17"
+],
+"formula": "C27H36N2O5",
+"parent_cid": 132999,
+"title": "Ivabradine"
+},
+"133017": {
+"atc": [
+"R06AX28"
+],
+"formula": "C26H26ClN3",
+"parent_cid": 133017,
+"title": "Rupatadine"
+},
+"133065662": {
+"atc": [
+"J01XA02"
+],
+"formula": "C88H97Cl2N9O33",
+"parent_cid": 133065662,
+"title": "Teicoplanin"
+},
+"13342": {
+"atc": [
+"L01CA01"
+],
+"formula": "C46H58N4O9",
+"parent_cid": 13342,
+"title": "Vinblastine"
+},
+"134018": {
+"atc": [
+"M04AA03"
+],
+"formula": "C16H16N2O3S",
+"parent_cid": 134018,
+"title": "Febuxostat"
+},
+"134780": {
+"atc": [
+"L04AX06"
+],
+"formula": "C13H11N3O4",
+"parent_cid": 134780,
+"title": "Pomalidomide"
+},
+"1349907": {
+"atc": [
+"H03BB02"
+],
+"formula": "C4H6N2S",
+"parent_cid": 1349907,
+"title": "Methimazole"
+},
+"13505": {
+"atc": [
+"A07DA01"
+],
+"formula": "C30H32N2O2",
+"parent_cid": 13505,
+"title": "Diphenoxylate"
+},
+"135328": {
+"atc": [],
+"formula": "C17H22N2",
+"parent_cid": 135328,
+"title": "Centbucridine"
+},
+"135398508": {
+"atc": [
+"J05AF10"
+],
+"formula": "C12H15N5O3",
+"parent_cid": 135398508,
+"title": "Entecavir"
+},
+"135398513": {
+"atc": [
+"D06BB03",
+"J05AB01",
+"S01AD03"
+],
+"formula": "C8H11N5O3",
+"parent_cid": 135398513,
+"title": "Acyclovir"
+},
+"135398561": {
+"atc": [],
+"formula": "C20H25N7O6",
+"parent_cid": 135398561,
+"title": "L-Methylfolate"
+},
+"135398658": {
+"atc": [
+"B03BB01",
+"V04CX02"
+],
+"formula": "C19H19N7O6",
+"parent_cid": 135398658,
+"title": "Folic Acid"
+},
+"135398735": {
+"atc": [
+"J04AB02"
+],
+"formula": "C43H58N4O12",
+"parent_cid": 135398735,
+"title": "Rifampicin"
+},
+"135398737": {
+"atc": [
+"N05AH02"
+],
+"formula": "C18H19ClN4",
+"parent_cid": 135398737,
+"title": "Clozapine"
+},
+"135398738": {
+"atc": [
+"L01AX04"
+],
+"formula": "C6H10N6O",
+"parent_cid": 135398738,
+"title": "Dacarbazine"
+},
+"135398739": {
+"atc": [
+"J05AF02"
+],
+"formula": "C10H12N4O3",
+"parent_cid": 135398739,
+"title": "Didanosine"
+},
+"135398740": {
+"atc": [
+"J05AB06",
+"S01AD09"
+],
+"formula": "C9H13N5O4",
+"parent_cid": 135398740,
+"title": "Ganciclovir"
+},
+"135398742": {
+"atc": [
+"J05AB11"
+],
+"formula": "C13H20N6O4",
+"parent_cid": 135398742,
+"title": "Valacyclovir"
+},
+"135398744": {
+"atc": [
+"G04BE03"
+],
+"formula": "C22H30N6O4S",
+"parent_cid": 135398744,
+"title": "Sildenafil"
+},
+"135398745": {
+"atc": [
+"N05AH03"
+],
+"formula": "C17H20N4S",
+"parent_cid": 135398745,
+"title": "Olanzapine"
+},
+"135398747": {
+"atc": [
+"V03AB04"
+],
+"formula": "C7H9N2O+",
+"parent_cid": 135398747,
+"title": "Pralidoxime"
+},
+"135400189": {
+"atc": [
+"G04BE09"
+],
+"formula": "C23H32N6O4S",
+"parent_cid": 135400189,
+"title": "Vardenafil"
+},
+"135401907": {
+"atc": [
+"M04AA01"
+],
+"formula": "C5H4N4O",
+"parent_cid": 135401907,
+"title": "Allopurinol"
+},
+"135403647": {
+"atc": [],
+"formula": "C20H21CaN7O7",
+"parent_cid": 135403648,
+"title": "Leucovorin Calcium"
+},
+"135403648": {
+"atc": [],
+"formula": "C20H23N7O7",
+"parent_cid": 135403648,
+"title": "Leucovorin"
+},
+"135409453": {
+"atc": [
+"A06AX06"
+],
+"formula": "C16H23N5O",
+"parent_cid": 135409453,
+"title": "Tegaserod"
+},
+"135409642": {
+"atc": [
+"C09CA09"
+],
+"formula": "C30H24N4O8",
+"parent_cid": 135409642,
+"title": "Azilsartan Medoxomil"
+},
+"135410875": {
+"atc": [
+"L01BA04"
+],
+"formula": "C20H21N5O6",
+"parent_cid": 135410875,
+"title": "Pemetrexed"
+},
+"135413535": {
+"atc": [
+"J05AB14"
+],
+"formula": "C14H22N6O5",
+"parent_cid": 135413535,
+"title": "Valganciclovir"
+},
+"135413536": {
+"atc": [
+"A04AD12"
+],
+"formula": "C23H21F7N4O3",
+"parent_cid": 135413536,
+"title": "Aprepitant"
+},
+"135413538": {
+"atc": [],
+"formula": "C23H22F7N4O6P",
+"parent_cid": 135413538,
+"title": "Fosaprepitant"
+},
+"135413547": {
+"atc": [
+"G04BE11"
+],
+"formula": "C25H36N6O4S",
+"parent_cid": 135413547,
+"title": "Udenafil"
+},
+"135415564": {
+"atc": [],
+"formula": "C46H62N4O11",
+"parent_cid": 135415564,
+"title": "Rifabutin"
+},
+"135423438": {
+"atc": [],
+"formula": "C31H33N5O4",
+"parent_cid": 135423438,
+"title": "Nintedanib"
+},
+"135449332": {
+"atc": [],
+"formula": "C25H22N4O4",
+"parent_cid": 135449332,
+"title": "Chembl461101"
+},
+"135565674": {
+"atc": [
+"B01AE07"
+],
+"formula": "C34H41N7O5",
+"parent_cid": 135565674,
+"title": "Dabigatran Etexilate"
+},
+"13804": {
+"atc": [
+"N06BX06"
+],
+"formula": "C14H26N4O11P2",
+"parent_cid": 13805,
+"title": "Citicoline"
+},
+"13805": {
+"atc": [],
+"formula": "C14H27N4O11P2+",
+"parent_cid": 13805,
+"title": "Cytidine 5'-(trihydrogen diphosphate), P'-(2-(trimethylammonio)ethyl) ester"
+},
+"14052": {
+"atc": [
+"J04AK02"
+],
+"formula": "C10H24N2O2",
+"parent_cid": 14052,
+"title": "Ethambutol"
+},
+"14190": {
+"atc": [
+"N06BX02"
+],
+"formula": "C16H20N2O4S2",
+"parent_cid": 14190,
+"title": "Pyritinol"
+},
+"145068": {
+"atc": [
+"R07AX01"
+],
+"formula": "NO",
+"parent_cid": null,
+"title": "Nitric Oxide"
+},
+"145996610": {
+"atc": [
+"J05AB18"
+],
+"formula": "C13H19N3O7",
+"parent_cid": 145996610,
+"title": "Molnupiravir"
+},
+"146570": {
+"atc": [
+"N06AB10"
+],
+"formula": "C20H21FN2O",
+"parent_cid": 146570,
+"title": "Escitalopram"
+},
+"146571": {
+"atc": [],
+"formula": "C22H23FN2O5",
+"parent_cid": 146570,
+"title": "Escitalopram Oxalate"
+},
+"14677": {
+"atc": [
+"R06AD04"
+],
+"formula": "C18H20N2S",
+"parent_cid": 14677,
+"title": "Methdilazine"
+},
+"14743": {
+"atc": [],
+"formula": "C28H36O3",
+"parent_cid": 14743,
+"title": "Testosterone phenylpropionate"
+},
+"147515": {
+"atc": [],
+"formula": "C16H30MgO4",
+"parent_cid": 3121,
+"title": "Magnesium Valproate"
+},
+"14759": {
+"atc": [],
+"formula": "C12H18O",
+"parent_cid": 14759,
+"title": "Amylmetacresol"
+},
+"14792": {
+"atc": [
+"A02AA02",
+"A06AD02",
+"A12CC10"
+],
+"formula": "MgO",
+"parent_cid": null,
+"title": "Magnesium Oxide"
+},
+"148124": {
+"atc": [
+"L01CD02"
+],
+"formula": "C43H53NO14",
+"parent_cid": 148124,
+"title": "Docetaxel"
+},
+"148192": {
+"atc": [
+"J05AE08"
+],
+"formula": "C38H52N6O7",
+"parent_cid": 148192,
+"title": "Atazanavir"
+},
+"14888": {
+"atc": [
+"L01XX27"
+],
+"formula": "As2O3",
+"parent_cid": null,
+"title": "Arsenic Trioxide"
+},
+"149096": {
+"atc": [
+"J01MA12",
+"S01AE05"
+],
+"formula": "C18H20FN3O4",
+"parent_cid": 149096,
+"title": "Levofloxacin"
+},
+"14969": {
+"atc": [
+"A07AA09",
+"J01XA01",
+"S01AA28"
+],
+"formula": "C66H75Cl2N9O24",
+"parent_cid": 14969,
+"title": "Vancomycin"
+},
+"14986": {
+"atc": [],
+"formula": "C28H48O2",
+"parent_cid": 14986,
+"title": "Tocopherols"
+},
+"15020": {
+"atc": [
+"G03BB01"
+],
+"formula": "C20H32O2",
+"parent_cid": 15020,
+"title": "Mesterolone"
+},
+"150311": {
+"atc": [
+"C10AX09"
+],
+"formula": "C24H21F2NO3",
+"parent_cid": 150311,
+"title": "Ezetimibe"
+},
+"150610": {
+"atc": [
+"J01DH03"
+],
+"formula": "C22H25N3O7S",
+"parent_cid": 150610,
+"title": "Ertapenem"
+},
+"151075": {
+"atc": [
+"S01BC10"
+],
+"formula": "C15H14N2O2",
+"parent_cid": 151075,
+"title": "Nepafenac"
+},
+"151171": {
+"atc": [
+"C03XA02"
+],
+"formula": "C32H26N4O2",
+"parent_cid": 151171,
+"title": "Conivaptan"
+},
+"151910": {
+"atc": [],
+"formula": "C4H8N2O4Zn",
+"parent_cid": 750,
+"title": "Zinc Glycinate"
+},
+"151932": {
+"atc": [],
+"formula": "C18H12CrN3O6",
+"parent_cid": 1018,
+"title": "Chromium(III) picolinate"
+},
+"15232": {
+"atc": [
+"J01CE08"
+],
+"formula": "C48H56N6O8S2",
+"parent_cid": null,
+"title": "Penicillin G Benzathine Anhydrous"
+},
+"152946": {
+"atc": [
+"J01MA14",
+"S01AE07"
+],
+"formula": "C21H24FN3O4",
+"parent_cid": 152946,
+"title": "Moxifloxacin"
+},
+"154059": {
+"atc": [
+"G04BD08"
+],
+"formula": "C23H26N2O2",
+"parent_cid": 154059,
+"title": "Solifenacin"
+},
+"15426": {
+"atc": [],
+"formula": "C20H38O7S",
+"parent_cid": 15426,
+"title": "Butanedioic acid, sulfo-, 1,4-dioctyl ester"
+},
+"154417": {
+"atc": [],
+"formula": "C17H23NO3",
+"parent_cid": 154417,
+"title": "Benzeneacetic acid, alpha-(hydroxymethyl)-, (3-endo)-8-methyl-8-azabicyclo(3.2.1)oct-3-yl ester, (alphaS)-"
+},
+"15459": {
+"atc": [],
+"formula": "C12H15NO3",
+"parent_cid": 15459,
+"title": "Metaxalone"
+},
+"1547484": {
+"atc": [
+"N07CA02"
+],
+"formula": "C26H28N2",
+"parent_cid": 1547484,
+"title": "Cinnarizine"
+},
+"1548953": {
+"atc": [
+"G03GB02"
+],
+"formula": "C26H28ClNO",
+"parent_cid": 1548953,
+"title": "Enclomiphene"
+},
+"1548955": {
+"atc": [
+"G03GB02"
+],
+"formula": "C26H28ClNO",
+"parent_cid": 1548955,
+"title": "Zuclomiphene"
+},
+"1548972": {
+"atc": [
+"C10AA04"
+],
+"formula": "C24H26FNO4",
+"parent_cid": 1548972,
+"title": "Fluvastatin"
+},
+"1549000": {
+"atc": [
+"R06AE09"
+],
+"formula": "C21H25ClN2O3",
+"parent_cid": 1549000,
+"title": "Levocetirizine"
+},
+"1549008": {
+"atc": [
+"D01AE15",
+"D01BA02"
+],
+"formula": "C21H25N",
+"parent_cid": 1549008,
+"title": "Terbinafine"
+},
+"1549120": {
+"atc": [],
+"formula": "C15H13NO3S2",
+"parent_cid": 1549120,
+"title": "Epalrestat"
+},
+"155804637": {
+"atc": [],
+"formula": "C53H74N10O14S2",
+"parent_cid": 448601,
+"title": "Octreotide Acetate"
+},
+"155903259": {
+"atc": [],
+"formula": "C23H32F3N5O4",
+"parent_cid": 155903259,
+"title": "Nirmatrelvir"
+},
+"15606394": {
+"atc": [],
+"formula": "C32H33ClFN5O11",
+"parent_cid": 10184653,
+"title": "Afatinib Dimaleate"
+},
+"156391": {
+"atc": [
+"G02CC02",
+"M01AE02",
+"M02AA12"
+],
+"formula": "C14H14O3",
+"parent_cid": 156391,
+"title": "Naproxen"
+},
+"156419": {
+"atc": [
+"H05BX01"
+],
+"formula": "C22H22F3N",
+"parent_cid": 156419,
+"title": "Cinacalcet"
+},
+"156596391": {
+"atc": [],
+"formula": "C24H34Ca6O35",
+"parent_cid": null,
+"title": "Calcium citrate malate"
+},
+"15684": {
+"atc": [
+"R02AA03"
+],
+"formula": "C7H6Cl2O",
+"parent_cid": 15684,
+"title": "2,4-Dichlorobenzyl alcohol"
+},
+"1570": {
+"atc": [],
+"formula": "C5H5NOS",
+"parent_cid": 1570,
+"title": "Pyrithione"
+},
+"157355": {
+"atc": [
+"A06AD12"
+],
+"formula": "C12H24O11",
+"parent_cid": 157355,
+"title": "Lactitol"
+},
+"157716": {
+"atc": [],
+"formula": "C15H25NO3",
+"parent_cid": 157716,
+"title": "(S)-Metoprolol"
+},
+"157920": {
+"atc": [
+"A06AX03"
+],
+"formula": "C20H32F2O5",
+"parent_cid": 157920,
+"title": "Lubiprostone"
+},
+"159269": {
+"atc": [
+"J05AF11"
+],
+"formula": "C10H14N2O5",
+"parent_cid": 159269,
+"title": "Telbivudine"
+},
+"15951505": {
+"atc": [],
+"formula": "C24H26N4O9S2",
+"parent_cid": 9826451,
+"title": "Lobeglitazone sulfate"
+},
+"15951529": {
+"atc": [
+"L02BB04"
+],
+"formula": "C21H16F4N4O2S",
+"parent_cid": 15951529,
+"title": "Enzalutamide"
+},
+"16004692": {
+"atc": [
+"C02KX04"
+],
+"formula": "C19H20Br2N6O4S",
+"parent_cid": 16004692,
+"title": "Macitentan"
+},
+"16015": {
+"atc": [],
+"formula": "C16H10N2Na2O7S2",
+"parent_cid": 16016,
+"title": "C.I. Acid Orange 10"
+},
+"16016": {
+"atc": [],
+"formula": "C16H12N2O7S2",
+"parent_cid": 16016,
+"title": "1,3-Naphthalenedisulfonic acid, 7-hydroxy-8-(2-phenyldiazenyl)"
+},
+"160339": {
+"atc": [],
+"formula": "C40H81NO8P+",
+"parent_cid": 160339,
+"title": "1,2-di-O-palmitoyl-sn-glycero-3-phosphocholine"
+},
+"16052011": {
+"atc": [],
+"formula": "C61H88N18O16",
+"parent_cid": 5311128,
+"title": "Goserelin Acetate"
+},
+"160883": {
+"atc": [
+"A03BB01"
+],
+"formula": "C21H30NO4+",
+"parent_cid": 160883,
+"title": "Butylscopolamine"
+},
+"16119814": {
+"atc": [
+"J02AX04"
+],
+"formula": "C52H88N10O15",
+"parent_cid": 16119814,
+"title": "Caspofungin"
+},
+"16129617": {
+"atc": [
+"H01AA02"
+],
+"formula": "C136H210N40O31S",
+"parent_cid": 16129617,
+"title": "Cosyntropin"
+},
+"16129704": {
+"atc": [
+"B01AE06"
+],
+"formula": "C98H138N24O33",
+"parent_cid": 16129704,
+"title": "Bivalirudin"
+},
+"16129706": {
+"atc": [
+"H01CB01"
+],
+"formula": "C76H104N18O19S2",
+"parent_cid": 16129706,
+"title": "Somatostatin"
+},
+"16129778": {
+"atc": [],
+"formula": "C76H52O46",
+"parent_cid": 16129778,
+"title": "Tannic Acid"
+},
+"16130140": {
+"atc": [
+"R02AB30"
+],
+"formula": "C99H140N20O17",
+"parent_cid": 16130140,
+"title": "Gramicidina"
+},
+"16130295": {
+"atc": [
+"B02AB01"
+],
+"formula": "C284H432N84O79S7",
+"parent_cid": 16130295,
+"title": "Pancreatic trypsin inhibitor"
+},
+"16130957": {
+"atc": [
+"H01CC01"
+],
+"formula": "C80H113ClN18O13",
+"parent_cid": 16130957,
+"title": "Ganirelix"
+},
+"16132265": {
+"atc": [
+"H01AA01"
+],
+"formula": "C207H308N56O58S",
+"parent_cid": 16132265,
+"title": "Corticotropin"
+},
+"16132283": {
+"atc": [
+"H04AA01"
+],
+"formula": "C153H225N43O49S",
+"parent_cid": 16132283,
+"title": "Glucagon"
+},
+"16132418": {
+"atc": [
+"A10AB05",
+"A10AD05"
+],
+"formula": "C256H387N65O79S6",
+"parent_cid": null,
+"title": "Insulin Aspart"
+},
+"16132438": {
+"atc": [
+"A10AB04",
+"A10AC04",
+"A10AD04"
+],
+"formula": "C257H389N65O77S6",
+"parent_cid": null,
+"title": "Insulin Lispro"
+},
+"16133850": {
+"atc": [
+"H05AA02"
+],
+"formula": "C181H291N55O51S2",
+"parent_cid": 16133850,
+"title": "Teriparatide"
+},
+"16134956": {
+"atc": [
+"A10BJ02"
+],
+"formula": "C172H265N43O51",
+"parent_cid": 16134956,
+"title": "Liraglutide"
+},
+"16136245": {
+"atc": [
+"L02BX02"
+],
+"formula": "C82H103ClN18O16",
+"parent_cid": 16136245,
+"title": "Degarelix"
+},
+"16137271": {
+"atc": [
+"A10AE05"
+],
+"formula": "C267H402N64O76S6",
+"parent_cid": 16137271,
+"title": "Insulin Detemir"
+},
+"16211148": {
+"atc": [
+"J04AA02"
+],
+"formula": "C7H10NNaO5",
+"parent_cid": 4649,
+"title": "Aminosalicylate Sodium"
+},
+"16211214": {
+"atc": [
+"S01AX07"
+],
+"formula": "B4H20Na2O17",
+"parent_cid": null,
+"title": "Borax (B4Na2O7.10H2O)"
+},
+"16213884": {
+"atc": [],
+"formula": "C42H80NO8P",
+"parent_cid": 5313188,
+"title": "Lecithin"
+},
+"16220016": {
+"atc": [],
+"formula": "C145H240N44O48S2",
+"parent_cid": 16220016,
+"title": "Calcitonin Salmon"
+},
+"16231": {
+"atc": [
+"C03DB01"
+],
+"formula": "C6H8ClN7O",
+"parent_cid": 16231,
+"title": "Amiloride"
+},
+"163091": {
+"atc": [
+"N05AH05"
+],
+"formula": "C17H16ClNO",
+"parent_cid": 163091,
+"title": "Asenapine"
+},
+"16362": {
+"atc": [
+"N05AG02"
+],
+"formula": "C28H29F2N3O",
+"parent_cid": 16362,
+"title": "Pimozide"
+},
+"164522": {
+"atc": [],
+"formula": "C21H25ClN2O3",
+"parent_cid": 164522,
+"title": "Bepotastine"
+},
+"1646": {
+"atc": [],
+"formula": "C3H9NO3S",
+"parent_cid": 1646,
+"title": "Tramiprosate"
+},
+"166548": {
+"atc": [
+"J02AX06"
+],
+"formula": "C58H73N7O17",
+"parent_cid": 166548,
+"title": "Anidulafungin"
+},
+"166596686": {
+"atc": [
+"B03BA01"
+],
+"formula": "C63H88CoN14O14P",
+"parent_cid": 129900244,
+"title": "Cyanocobalamin"
+},
+"16681432": {
+"atc": [
+"H01BB03"
+],
+"formula": "C45H69N11O12S",
+"parent_cid": 16681432,
+"title": "Carbetocin"
+},
+"16683012": {
+"atc": [],
+"formula": "C12H36Na3O26Sb2+",
+"parent_cid": 16683013,
+"title": "Sodium stibogluconate (INN:BAN:DCF)"
+},
+"16683013": {
+"atc": [],
+"formula": "C12H20O17Sb2",
+"parent_cid": 16683013,
+"title": "Stibogluconate"
+},
+"16683092": {
+"atc": [],
+"formula": "C12H12Hg2NO4",
+"parent_cid": null,
+"title": "Nitrooxy(phenyl)mercury;phenylmercury;hydrate"
+},
+"16684434": {
+"atc": [
+"D08AK06"
+],
+"formula": "C9H9HgNaO2S",
+"parent_cid": 67361,
+"title": "Thimerosal"
+},
+"16760703": {
+"atc": [],
+"formula": "C8H15NaO2",
+"parent_cid": 3121,
+"title": "Sodium Valproate"
+},
+"168324398": {
+"atc": [],
+"formula": "C258H384N64O78S6",
+"parent_cid": 168324398,
+"title": "Insulin-glulisine"
+},
+"16850": {
+"atc": [
+"S01JA01"
+],
+"formula": "C20H12O5",
+"parent_cid": 16850,
+"title": "Fluorescein"
+},
+"168924": {
+"atc": [
+"V03AE03"
+],
+"formula": "C3La2O9",
+"parent_cid": 767,
+"title": "Lanthanum carbonate anhydrous"
+},
+"1712095": {
+"atc": [
+"A03AD02"
+],
+"formula": "C24H31NO4",
+"parent_cid": 1712095,
+"title": "Drotaverine"
+},
+"17134": {
+"atc": [],
+"formula": "C12H14N4O4S",
+"parent_cid": 17134,
+"title": "Sulfadoxine"
+},
+"17141": {
+"atc": [],
+"formula": "C10H22O3",
+"parent_cid": 6651,
+"title": "4-(2-Hydroxypropan-2-yl)-1-methylcyclohexan-1-ol--water (1/1)"
+},
+"171548": {
+"atc": [
+"A11HA05"
+],
+"formula": "C10H16N2O3S",
+"parent_cid": 171548,
+"title": "Biotin"
+},
+"171666295": {
+"atc": [],
+"formula": "C46H40N8O8",
+"parent_cid": 171666296,
+"title": "Serrapeptase"
+},
+"171666296": {
+"atc": [],
+"formula": "C23H20N4O4",
+"parent_cid": 171666296,
+"title": "Jlxnqwaxvykjeb-plngdyqasa-N"
+},
+"1727": {
+"atc": [
+"N07XX07"
+],
+"formula": "C5H6N2",
+"parent_cid": 1727,
+"title": "4-Aminopyridine"
+},
+"1732": {
+"atc": [],
+"formula": "C7H7ClO",
+"parent_cid": 1732,
+"title": "4-Chloro-3-methylphenol"
+},
+"174174": {
+"atc": [],
+"formula": "C17H23NO3",
+"parent_cid": 174174,
+"title": "Npc209773"
+},
+"17506": {
+"atc": [
+"B02BX01"
+],
+"formula": "C10H17NO5S",
+"parent_cid": 17507,
+"title": "Etamsylate"
+},
+"17507": {
+"atc": [],
+"formula": "C6H6O5S",
+"parent_cid": 17507,
+"title": "2,5-Dihydroxybenzenesulfonic Acid"
+},
+"175805": {
+"atc": [
+"N01BB09"
+],
+"formula": "C17H26N2O",
+"parent_cid": 175805,
+"title": "Ropivacaine"
+},
+"176": {
+"atc": [
+"G01AD02",
+"S02AA10"
+],
+"formula": "C2H4O2",
+"parent_cid": 176,
+"title": "Acetic Acid"
+},
+"176595": {
+"atc": [],
+"formula": "C22H28Br2N6O5",
+"parent_cid": null,
+"title": "(1,3-Dimethyl-2,6-dioxo-1,2,3,6-tetrahydro-7H-purin-7-yl)acetic acid--4-(((2-amino-3,5-dibromophenyl)methyl)amino)cyclohexan-1-ol (1/1)"
+},
+"176870": {
+"atc": [
+"L01EB02"
+],
+"formula": "C22H23N3O4",
+"parent_cid": 176870,
+"title": "Erlotinib"
+},
+"1775": {
+"atc": [
+"N03AB02"
+],
+"formula": "C15H12N2O2",
+"parent_cid": 1775,
+"title": "Phenytoin"
+},
+"17755248": {
+"atc": [],
+"formula": "C41H63NO14S",
+"parent_cid": 11354606,
+"title": "Eribulin Mesylate"
+},
+"18283": {
+"atc": [
+"J05AF04"
+],
+"formula": "C10H12N2O4",
+"parent_cid": 18283,
+"title": "Stavudine"
+},
+"18343": {
+"atc": [],
+"formula": "C9H11FN2O5",
+"parent_cid": 18343,
+"title": "Doxifluridine"
+},
+"18381": {
+"atc": [
+"J01CF01"
+],
+"formula": "C19H17Cl2N3O5S",
+"parent_cid": 18381,
+"title": "Dicloxacillin"
+},
+"185460": {
+"atc": [
+"R06AX29",
+"S01GX13"
+],
+"formula": "C28H37N3O3",
+"parent_cid": 185460,
+"title": "Bilastine"
+},
+"1892": {
+"atc": [],
+"formula": "C9H12N4O3",
+"parent_cid": 1892,
+"title": "Etofylline"
+},
+"189821": {
+"atc": [
+"H02AB13"
+],
+"formula": "C25H31NO6",
+"parent_cid": 189821,
+"title": "Deflazacort"
+},
+"19090": {
+"atc": [
+"G03AC05",
+"G03DB02",
+"L02AB01"
+],
+"formula": "C22H30O3",
+"parent_cid": 19090,
+"title": "Megestrol"
+},
+"19105": {
+"atc": [],
+"formula": "C18H22BrNO",
+"parent_cid": 19105,
+"title": "Embramine"
+},
+"193653": {
+"atc": [
+"R05CB03"
+],
+"formula": "C5H9NO4S",
+"parent_cid": 193653,
+"title": "Carbocysteine"
+},
+"19371515": {
+"atc": [
+"S01GX11"
+],
+"formula": "C19H21N3O",
+"parent_cid": 19371515,
+"title": "Alcaftadine"
+},
+"19649": {
+"atc": [
+"A07AA04",
+"J01GA01"
+],
+"formula": "C21H39N7O12",
+"parent_cid": 19649,
+"title": "Streptomycin"
+},
+"1983": {
+"atc": [
+"N02BE01"
+],
+"formula": "C8H9NO2",
+"parent_cid": 1983,
+"title": "Acetaminophen"
+},
+"1986": {
+"atc": [
+"S01EC01"
+],
+"formula": "C4H6N4O3S2",
+"parent_cid": 1986,
+"title": "Acetazolamide"
+},
+"20054870": {
+"atc": [
+"A03BB05"
+],
+"formula": "C21H28BrNO4",
+"parent_cid": 20054871,
+"title": "Cimetropium Bromide"
+},
+"20054871": {
+"atc": [],
+"formula": "C21H28NO4+",
+"parent_cid": 20054871,
+"title": "Cimetropium"
+},
+"2017": {
+"atc": [],
+"formula": "C15H15N3O",
+"parent_cid": 2017,
+"title": "Ethacridine"
+},
+"2018": {
+"atc": [],
+"formula": "C10H11NO3",
+"parent_cid": 2018,
+"title": "Actarit"
+},
+"20279": {
+"atc": [
+"L01BB04",
+"L04AA40"
+],
+"formula": "C10H12ClN5O3",
+"parent_cid": 20279,
+"title": "Cladribine"
+},
+"204": {
+"atc": [],
+"formula": "C4H6N4O3",
+"parent_cid": 204,
+"title": "Allantoin"
+},
+"204104": {
+"atc": [],
+"formula": "C22H23FN4",
+"parent_cid": 204104,
+"title": "Revaprazan"
+},
+"20469": {
+"atc": [
+"A07EA07",
+"D07AC15",
+"R01AD01",
+"R03BA01"
+],
+"formula": "C22H29ClO5",
+"parent_cid": 20469,
+"title": "Beclomethasone"
+},
+"2082": {
+"atc": [
+"P02CA03"
+],
+"formula": "C12H15N3O2S",
+"parent_cid": 2082,
+"title": "Albendazole"
+},
+"20824": {
+"atc": [
+"J01CA03"
+],
+"formula": "C17H18N2O6S",
+"parent_cid": 20824,
+"title": "Carbenicillin"
+},
+"2083": {
+"atc": [
+"R03AC02",
+"R03CC02"
+],
+"formula": "C13H21NO3",
+"parent_cid": 2083,
+"title": "Salbutamol"
+},
+"2088": {
+"atc": [
+"M05BA04"
+],
+"formula": "C4H13NO7P2",
+"parent_cid": 2088,
+"title": "Alendronic Acid"
+},
+"208898": {
+"atc": [
+"C01BD07"
+],
+"formula": "C31H44N2O5S",
+"parent_cid": 208898,
+"title": "Dronedarone"
+},
+"208902": {
+"atc": [
+"N05CH02"
+],
+"formula": "C16H21NO2",
+"parent_cid": 208902,
+"title": "Ramelteon"
+},
+"208908": {
+"atc": [
+"L01EH01"
+],
+"formula": "C29H26ClFN4O4S",
+"parent_cid": 208908,
+"title": "Lapatinib"
+},
+"2092": {
+"atc": [
+"G04CA01"
+],
+"formula": "C19H27N5O4",
+"parent_cid": 2092,
+"title": "Alfuzosin"
+},
+"21022": {
+"atc": [
+"P01AX09"
+],
+"formula": "C29H38N2O4",
+"parent_cid": 21022,
+"title": "Dehydroemetine"
+},
+"21109": {
+"atc": [
+"C01EB15"
+],
+"formula": "C14H22N2O3",
+"parent_cid": 21109,
+"title": "Trimetazidine"
+},
+"2118": {
+"atc": [
+"N05BA12"
+],
+"formula": "C17H13ClN4",
+"parent_cid": 2118,
+"title": "Alprazolam"
+},
+"2123": {
+"atc": [
+"L01XX03"
+],
+"formula": "C9H18N6",
+"parent_cid": 2123,
+"title": "Altretamine"
+},
+"2130": {
+"atc": [
+"N04BB01"
+],
+"formula": "C10H17N",
+"parent_cid": 2130,
+"title": "Amantadine"
+},
+"213039": {
+"atc": [
+"J05AE10"
+],
+"formula": "C27H37N3O7S",
+"parent_cid": 213039,
+"title": "Darunavir"
+},
+"213046": {
+"atc": [
+"N05AE05"
+],
+"formula": "C28H36N4O2S",
+"parent_cid": 213046,
+"title": "Lurasidone"
+},
+"21319": {
+"atc": [
+"J01CF05"
+],
+"formula": "C19H17ClFN3O5S",
+"parent_cid": 21319,
+"title": "Flucloxacillin"
+},
+"2132": {
+"atc": [],
+"formula": "C13H18Br2N2O",
+"parent_cid": 2132,
+"title": "Ambroxol"
+},
+"2140": {
+"atc": [
+"V08AA01"
+],
+"formula": "C11H9I3N2O4",
+"parent_cid": 2140,
+"title": "Diatrizoate"
+},
+"2141": {
+"atc": [
+"V03AF05"
+],
+"formula": "C5H15N2O3PS",
+"parent_cid": 2141,
+"title": "Amifostine"
+},
+"214348": {
+"atc": [
+"V03AC03"
+],
+"formula": "C21H15N3O4",
+"parent_cid": 214348,
+"title": "Deferasirox"
+},
+"214351": {
+"atc": [
+"A02BC11"
+],
+"formula": "C19H18N4O2S",
+"parent_cid": 214351,
+"title": "Ilaprazole"
+},
+"2153": {
+"atc": [
+"R03DA04"
+],
+"formula": "C7H8N4O2",
+"parent_cid": 2153,
+"title": "Theophylline"
+},
+"2157": {
+"atc": [
+"C01BD01"
+],
+"formula": "C25H29I2NO3",
+"parent_cid": 2157,
+"title": "Amiodarone"
+},
+"21585658": {
+"atc": [
+"J01XX09"
+],
+"formula": "C72H101N17O26",
+"parent_cid": 21585658,
+"title": "Daptomycin"
+},
+"2159": {
+"atc": [
+"N05AL05"
+],
+"formula": "C17H27N3O4S",
+"parent_cid": 2159,
+"title": "Amisulpride"
+},
+"2160": {
+"atc": [
+"N06AA09"
+],
+"formula": "C20H23N",
+"parent_cid": 2160,
+"title": "Amitriptyline"
+},
+"2161": {
+"atc": [
+"A01AD07",
+"R03DX01"
+],
+"formula": "C16H14N2O4",
+"parent_cid": 2161,
+"title": "Amlexanox"
+},
+"2162": {
+"atc": [
+"C08CA01"
+],
+"formula": "C20H25ClN2O5",
+"parent_cid": 2162,
+"title": "Amlodipine"
+},
+"216237": {
+"atc": [
+"C03XA01"
+],
+"formula": "C26H25ClN2O3",
+"parent_cid": 216237,
+"title": "Tolvaptan"
+},
+"216239": {
+"atc": [
+"L01EX02"
+],
+"formula": "C21H16ClF3N4O3",
+"parent_cid": 216239,
+"title": "Sorafenib"
+},
+"216326": {
+"atc": [
+"L04AX04"
+],
+"formula": "C13H13N3O3",
+"parent_cid": 216326,
+"title": "Lenalidomide"
+},
+"2165": {
+"atc": [
+"P01BA06"
+],
+"formula": "C20H22ClN3O",
+"parent_cid": 2165,
+"title": "Amodiaquine"
+},
+"2170": {
+"atc": [
+"N06AA17"
+],
+"formula": "C17H16ClN3O",
+"parent_cid": 2170,
+"title": "Amoxapine"
+},
+"21826": {
+"atc": [],
+"formula": "C30H41FO7",
+"parent_cid": 21826,
+"title": "Triamcinolone Hexacetonide"
+},
+"21855": {
+"atc": [
+"D04AA13",
+"R06AB03"
+],
+"formula": "C20H24N2",
+"parent_cid": 21855,
+"title": "(+-)-Dimethindene"
+},
+"2187": {
+"atc": [
+"L02BG03"
+],
+"formula": "C17H19N5",
+"parent_cid": 2187,
+"title": "Anastrozole"
+},
+"219078": {
+"atc": [
+"N03AX18"
+],
+"formula": "C13H18N2O3",
+"parent_cid": 219078,
+"title": "Lacosamide"
+},
+"21924868": {
+"atc": [
+"C05BB03"
+],
+"formula": "C12H24O12",
+"parent_cid": null,
+"title": "Invert Sugar"
+},
+"2202": {
+"atc": [
+"D05AC01"
+],
+"formula": "C14H10O3",
+"parent_cid": 2202,
+"title": "Anthralin"
+},
+"2206": {
+"atc": [
+"N02BB01",
+"S02DA03"
+],
+"formula": "C11H12N2O",
+"parent_cid": 2206,
+"title": "Antipyrine"
+},
+"2216": {
+"atc": [
+"S01EA03"
+],
+"formula": "C9H10Cl2N4",
+"parent_cid": 2216,
+"title": "Apraclonidine"
+},
+"2244": {
+"atc": [
+"A01AD05",
+"B01AC06",
+"N02BA01"
+],
+"formula": "C9H8O4",
+"parent_cid": 2244,
+"title": "Aspirin"
+},
+"2247": {
+"atc": [
+"R06AX11"
+],
+"formula": "C28H31FN4O",
+"parent_cid": 2247,
+"title": "Astemizole"
+},
+"2249": {
+"atc": [
+"C07AB03"
+],
+"formula": "C14H22N2O3",
+"parent_cid": 2249,
+"title": "Atenolol"
+},
+"2265": {
+"atc": [
+"L04AX01"
+],
+"formula": "C9H7N7O2S",
+"parent_cid": 2265,
+"title": "Azathioprine"
+},
+"2266": {
+"atc": [
+"D10AX03"
+],
+"formula": "C9H16O4",
+"parent_cid": 2266,
+"title": "Azelaic Acid"
+},
+"2267": {
+"atc": [
+"R01AC03",
+"R06AX19",
+"S01GX07"
+],
+"formula": "C22H24ClN3O",
+"parent_cid": 2267,
+"title": "Azelastine"
+},
+"2284": {
+"atc": [
+"M03BX01"
+],
+"formula": "C10H12ClNO2",
+"parent_cid": 2284,
+"title": "Baclofen"
+},
+"229295": {
+"atc": [],
+"formula": "C27H38O3",
+"parent_cid": 229295,
+"title": "Norethisterone enanthate"
+},
+"23009": {
+"atc": [
+"P01AB06"
+],
+"formula": "C9H14N4O3",
+"parent_cid": 23009,
+"title": "Nimorazole"
+},
+"23087": {
+"atc": [],
+"formula": "C8H11NO2",
+"parent_cid": 23087,
+"title": "Butyl cyanoacrylate"
+},
+"2327": {
+"atc": [],
+"formula": "C10H15N3O5",
+"parent_cid": 2327,
+"title": "Benserazide"
+},
+"2337": {
+"atc": [
+"C05AD03",
+"D04AB04",
+"N01BA05",
+"R02AD01"
+],
+"formula": "C9H11NO2",
+"parent_cid": 2337,
+"title": "Benzocaine"
+},
+"2343": {
+"atc": [],
+"formula": "C15H14ClN3O4S3",
+"parent_cid": 2343,
+"title": "Benzthiazide"
+},
+"2349": {
+"atc": [],
+"formula": "C16H18N2O4S",
+"parent_cid": 2349,
+"title": "Penicillins"
+},
+"235905": {
+"atc": [
+"G03DC01"
+],
+"formula": "C21H32O",
+"parent_cid": 235905,
+"title": "Allylestrenol"
+},
+"2366": {
+"atc": [
+"N07CA01"
+],
+"formula": "C8H12N2",
+"parent_cid": 2366,
+"title": "Betahistine"
+},
+"23662354": {
+"atc": [
+"R05CB05",
+"V03AF01"
+],
+"formula": "C2H5NaO3S2",
+"parent_cid": 598,
+"title": "Mesna"
+},
+"23663956": {
+"atc": [],
+"formula": "C16H31NaO4",
+"parent_cid": 3121,
+"title": "Divalproex Sodium"
+},
+"23665410": {
+"atc": [],
+"formula": "C11H17N2NaO2S",
+"parent_cid": 3000715,
+"title": "Thiopental Sodium"
+},
+"23665584": {
+"atc": [],
+"formula": "C17H19NaO6",
+"parent_cid": 446541,
+"title": "Mycophenolate Sodium"
+},
+"23665591": {
+"atc": [],
+"formula": "C8H8KNO5",
+"parent_cid": 5280980,
+"title": "Potassium Clavulanate"
+},
+"23665888": {
+"atc": [],
+"formula": "C11H9NaO5S",
+"parent_cid": 8536,
+"title": "Menadione Sodium Bisulfite"
+},
+"23666456": {
+"atc": [],
+"formula": "C3H5NaO3",
+"parent_cid": 612,
+"title": "Sodium Lactate"
+},
+"23667629": {
+"atc": [],
+"formula": "C19H16ClFN3NaO5S",
+"parent_cid": 21319,
+"title": "Floxacillin sodium"
+},
+"23672064": {
+"atc": [],
+"formula": "H2NaO4P",
+"parent_cid": null,
+"title": "Monosodium phosphate"
+},
+"23672955": {
+"atc": [],
+"formula": "C31H47NaO6",
+"parent_cid": 3000226,
+"title": "Sodium Fusidate"
+},
+"23688469": {
+"atc": [],
+"formula": "C28H47N2NaO8S",
+"parent_cid": 119420,
+"title": "Sodium tauroglycocholate"
+},
+"2369": {
+"atc": [
+"C07AB05",
+"S01ED02"
+],
+"formula": "C18H29NO3",
+"parent_cid": 2369,
+"title": "Betaxolol"
+},
+"23695970": {
+"atc": [],
+"formula": "BH2NaO4",
+"parent_cid": null,
+"title": "Sodium Perborate Monohydrate"
+},
+"23696930": {
+"atc": [],
+"formula": "C10H7INNaO7S",
+"parent_cid": 11043,
+"title": "Unii-98F8Y85B6W"
+},
+"237": {
+"atc": [
+"P01AX05"
+],
+"formula": "C23H30ClN3O",
+"parent_cid": 237,
+"title": "(+-)-Quinacrine"
+},
+"2370": {
+"atc": [
+"N07AB02"
+],
+"formula": "C7H17N2O2+",
+"parent_cid": 2370,
+"title": "Bethanechol"
+},
+"23725625": {
+"atc": [
+"L01XK01"
+],
+"formula": "C24H23FN4O3",
+"parent_cid": 23725625,
+"title": "Olaparib"
+},
+"2375": {
+"atc": [
+"L02BB03"
+],
+"formula": "C18H14F4N2O4S",
+"parent_cid": 2375,
+"title": "Bicalutamide"
+},
+"2378": {
+"atc": [
+"D01AC10"
+],
+"formula": "C22H18N2",
+"parent_cid": 2378,
+"title": "Bifonazole"
+},
+"2391": {
+"atc": [
+"A06AB02",
+"A06AG02"
+],
+"formula": "C22H19NO4",
+"parent_cid": 2391,
+"title": "Bisacodyl"
+},
+"23925": {
+"atc": [],
+"formula": "Fe",
+"parent_cid": null,
+"title": "Iron"
+},
+"23954": {
+"atc": [
+"D08AL30"
+],
+"formula": "Ag",
+"parent_cid": null,
+"title": "Silver"
+},
+"23976": {
+"atc": [],
+"formula": "Cr",
+"parent_cid": null,
+"title": "Chromium"
+},
+"23978": {
+"atc": [
+"G02BA02"
+],
+"formula": "Cu",
+"parent_cid": null,
+"title": "Copper"
+},
+"23994": {
+"atc": [],
+"formula": "Zn",
+"parent_cid": null,
+"title": "Zinc"
+},
+"24011": {
+"atc": [],
+"formula": "SSe",
+"parent_cid": null,
+"title": "Selenium sulfide (SeS)"
+},
+"2405": {
+"atc": [
+"C07AB07"
+],
+"formula": "C18H31NO4",
+"parent_cid": 2405,
+"title": "Bisoprolol"
+},
+"24083": {
+"atc": [
+"A06AD04",
+"A12CC02",
+"B05XA05",
+"D11AX05",
+"V04CC02"
+],
+"formula": "MgO4S",
+"parent_cid": null,
+"title": "Sulfuric acid magnesium salt (1:1)"
+},
+"24187255": {
+"atc": [],
+"formula": "C11H9I3N2NaO4",
+"parent_cid": 2140,
+"title": "Sodium Diatrizoate"
+},
+"24203": {
+"atc": [],
+"formula": "HNa2O4P",
+"parent_cid": null,
+"title": "Sodium Phosphate, Dibasic"
+},
+"24266": {
+"atc": [
+"A01AA02",
+"A12CD02"
+],
+"formula": "FNa2O3P",
+"parent_cid": null,
+"title": "Sodium Monofluorophosphate"
+},
+"243": {
+"atc": [],
+"formula": "C7H6O2",
+"parent_cid": 243,
+"title": "Benzoic Acid"
+},
+"2435": {
+"atc": [
+"D11AX21",
+"S01EA05",
+"S01GA07"
+],
+"formula": "C11H10BrN5",
+"parent_cid": 2435,
+"title": "Brimonidine"
+},
+"244": {
+"atc": [
+"P03AX06"
+],
+"formula": "C7H8O",
+"parent_cid": 244,
+"title": "Benzyl Alcohol"
+},
+"2442": {
+"atc": [
+"R05CB02"
+],
+"formula": "C14H20Br2N2",
+"parent_cid": 2442,
+"title": "Bromhexine"
+},
+"24424": {
+"atc": [
+"A12CB01",
+"B05XA18"
+],
+"formula": "O4SZn",
+"parent_cid": null,
+"title": "Zinc Sulfate"
+},
+"24434": {
+"atc": [],
+"formula": "KNO3",
+"parent_cid": null,
+"title": "Potassium Nitrate"
+},
+"24436": {
+"atc": [
+"A06AD13",
+"A12CA02"
+],
+"formula": "Na2O4S",
+"parent_cid": null,
+"title": "Sodium Sulfate"
+},
+"24456": {
+"atc": [
+"A12AA01"
+],
+"formula": "Ca3O8P2",
+"parent_cid": null,
+"title": "Tricalcium Phosphate"
+},
+"24462": {
+"atc": [
+"V03AB20"
+],
+"formula": "CuO4S",
+"parent_cid": null,
+"title": "Copper Sulfate"
+},
+"24470": {
+"atc": [
+"D08AL01"
+],
+"formula": "AgNO3",
+"parent_cid": null,
+"title": "Silver Nitrate"
+},
+"2449": {
+"atc": [
+"R03DX06"
+],
+"formula": "C22H26O4",
+"parent_cid": 2449,
+"title": "Seratrodast"
+},
+"24507": {
+"atc": [],
+"formula": "K2O4S",
+"parent_cid": null,
+"title": "Potassium Sulfate"
+},
+"24550": {
+"atc": [
+"A01AA04"
+],
+"formula": "F2Sn",
+"parent_cid": null,
+"title": "Stop"
+},
+"2474": {
+"atc": [],
+"formula": "C18H28N2O",
+"parent_cid": 2474,
+"title": "Bupivacaine (USAN:INN:BAN)"
+},
+"2477": {
+"atc": [
+"N05BE01"
+],
+"formula": "C21H31N5O2",
+"parent_cid": 2477,
+"title": "Buspirone"
+},
+"2478": {
+"atc": [
+"L01AB01"
+],
+"formula": "C6H14O6S2",
+"parent_cid": 2478,
+"title": "Busulfan"
+},
+"24812758": {
+"atc": [
+"A10BK02"
+],
+"formula": "C24H25FO5S",
+"parent_cid": 24812758,
+"title": "Canagliflozin"
+},
+"24821094": {
+"atc": [
+"L01EL01"
+],
+"formula": "C25H24N6O2",
+"parent_cid": 24821094,
+"title": "Ibrutinib"
+},
+"24839622": {
+"atc": [],
+"formula": "C257H383N65O77S6Zn",
+"parent_cid": 24839623,
+"title": "Insulin human zinc [USP]"
+},
+"24839623": {
+"atc": [],
+"formula": "C257H383N65O77S6",
+"parent_cid": 24839623,
+"title": "CID 24839623"
+},
+"2484": {
+"atc": [
+"D01AE23"
+],
+"formula": "C23H27N",
+"parent_cid": 2484,
+"title": "Butenafine"
+},
+"25022354": {
+"atc": [
+"A10BH07"
+],
+"formula": "C19H26F3N3O3",
+"parent_cid": 25022354,
+"title": "Evogliptin"
+},
+"25074470": {
+"atc": [
+"L02AE04"
+],
+"formula": "C64H82N18O13",
+"parent_cid": 25074470,
+"title": "Triptorelin"
+},
+"25074887": {
+"atc": [
+"H01CC02"
+],
+"formula": "C70H92ClN17O14",
+"parent_cid": 25074887,
+"title": "Cetrorelix"
+},
+"25102847": {
+"atc": [
+"L01EX07"
+],
+"formula": "C28H24FN3O5",
+"parent_cid": 25102847,
+"title": "Cabozantinib"
+},
+"25126798": {
+"atc": [
+"D11AH09",
+"L01EJ01"
+],
+"formula": "C17H18N6",
+"parent_cid": 25126798,
+"title": "Ruxolitinib"
+},
+"25145656": {
+"atc": [
+"L01EP01"
+],
+"formula": "C23H17FN6O",
+"parent_cid": 25145656,
+"title": "Capmatinib"
+},
+"25154714": {
+"atc": [
+"J05AP07"
+],
+"formula": "C40H50N8O6",
+"parent_cid": 25154714,
+"title": "Daclatasvir"
+},
+"2519": {
+"atc": [
+"D11AX26",
+"N06BC01"
+],
+"formula": "C8H10N4O2",
+"parent_cid": 2519,
+"title": "Caffeine"
+},
+"2520": {
+"atc": [
+"C08DA01"
+],
+"formula": "C27H38N2O4",
+"parent_cid": 2520,
+"title": "Verapamil"
+},
+"25249": {
+"atc": [
+"A14AA02"
+],
+"formula": "C21H32N2O",
+"parent_cid": 25249,
+"title": "Stanozolol"
+},
+"2536": {
+"atc": [
+"B02AB04"
+],
+"formula": "C20H22N4O5",
+"parent_cid": 2536,
+"title": "Camostat"
+},
+"2537": {
+"atc": [
+"C01EB02"
+],
+"formula": "C10H16O",
+"parent_cid": 2537,
+"title": "Camphor"
+},
+"25382": {
+"atc": [
+"N06AA14"
+],
+"formula": "C21H25N",
+"parent_cid": 25382,
+"title": "Melitracene"
+},
+"2541": {
+"atc": [
+"C09CA06"
+],
+"formula": "C24H20N6O3",
+"parent_cid": 2541,
+"title": "Candesartan"
+},
+"2551": {
+"atc": [],
+"formula": "C6H15N2O2+",
+"parent_cid": 2551,
+"title": "Carbamylcholine"
+},
+"25517": {
+"atc": [
+"B05XA04",
+"G04BA01"
+],
+"formula": "ClH4N",
+"parent_cid": null,
+"title": "Ammonium Chloride"
+},
+"2554": {
+"atc": [
+"N03AF01"
+],
+"formula": "C15H12N2O",
+"parent_cid": 2554,
+"title": "Carbamazepine"
+},
+"2557": {
+"atc": [],
+"formula": "C10H12N4O3",
+"parent_cid": 2557,
+"title": "Carbazochrome"
+},
+"2568": {
+"atc": [],
+"formula": "C6H8O4",
+"parent_cid": 2568,
+"title": "1,1-Cyclobutanedicarboxylic acid"
+},
+"2576": {
+"atc": [
+"M03BA02"
+],
+"formula": "C12H24N2O4",
+"parent_cid": 2576,
+"title": "Carisoprodol"
+},
+"2578": {
+"atc": [
+"L01AD01"
+],
+"formula": "C5H9Cl2N3O2",
+"parent_cid": 2578,
+"title": "Carmustine"
+},
+"2585": {
+"atc": [
+"C07AG02"
+],
+"formula": "C24H26N2O4",
+"parent_cid": 2585,
+"title": "Carvedilol"
+},
+"259331": {
+"atc": [
+"L01XX11"
+],
+"formula": "C23H31Cl2NO3",
+"parent_cid": 259331,
+"title": "Estramustine"
+},
+"26041": {
+"atc": [
+"D11AX12"
+],
+"formula": "C10H8N2O2S2Zn",
+"parent_cid": 1570,
+"title": "Pyrithione Zinc"
+},
+"26248": {
+"atc": [
+"M01AX21"
+],
+"formula": "C19H12O8",
+"parent_cid": 26248,
+"title": "Diacerein"
+},
+"263": {
+"atc": [],
+"formula": "C4H10O",
+"parent_cid": 263,
+"title": "1-Butanol"
+},
+"26618": {
+"atc": [
+"C03BA10"
+],
+"formula": "C15H15ClN2O4S",
+"parent_cid": 26618,
+"title": "Xipamide"
+},
+"2662": {
+"atc": [
+"L01XX33",
+"M01AH01"
+],
+"formula": "C17H14F3N3O2S",
+"parent_cid": 2662,
+"title": "Celecoxib"
+},
+"2663": {
+"atc": [
+"C07AB08"
+],
+"formula": "C20H33N3O4",
+"parent_cid": 2663,
+"title": "Celiprolol"
+},
+"26757": {
+"atc": [
+"N04BD01"
+],
+"formula": "C13H17N",
+"parent_cid": 26757,
+"title": "Selegiline"
+},
+"2678": {
+"atc": [
+"R06AE07",
+"S01GX12"
+],
+"formula": "C21H25ClN2O3",
+"parent_cid": 2678,
+"title": "Cetirizine"
+},
+"2682": {
+"atc": [],
+"formula": "C16H34O",
+"parent_cid": 2682,
+"title": "Cetyl Alcohol"
+},
+"26879": {
+"atc": [
+"P02CE01"
+],
+"formula": "C11H12N2S",
+"parent_cid": 26879,
+"title": "Levamisole"
+},
+"26987": {
+"atc": [
+"D04AA14",
+"R06AA04"
+],
+"formula": "C21H26ClNO",
+"parent_cid": 26987,
+"title": "Clemastine"
+},
+"2708": {
+"atc": [
+"L01AA02"
+],
+"formula": "C14H19Cl2NO2",
+"parent_cid": 2708,
+"title": "Chlorambucil"
+},
+"2712": {
+"atc": [],
+"formula": "C16H14ClN3O",
+"parent_cid": 2712,
+"title": "7-Chloro-2-(methylimino)-5-phenyl-2,3-dihydro-4H-1,4-benzodiazepin-4-ol"
+},
+"2717": {
+"atc": [
+"M03BB02"
+],
+"formula": "C11H12ClNO3S",
+"parent_cid": 2717,
+"title": "Chlormezanone"
+},
+"2719": {
+"atc": [
+"P01BA01"
+],
+"formula": "C18H26ClN3",
+"parent_cid": 2719,
+"title": "Chloroquine"
+},
+"2723601": {
+"atc": [
+"L01BB03"
+],
+"formula": "C5H5N5S",
+"parent_cid": 2723601,
+"title": "Thioguanine"
+},
+"2724385": {
+"atc": [
+"C01AA05"
+],
+"formula": "C41H64O14",
+"parent_cid": 2724385,
+"title": "Digoxin"
+},
+"2725": {
+"atc": [
+"R06AB04"
+],
+"formula": "C16H19ClN2",
+"parent_cid": 2725,
+"title": "(+-)-Chlorpheniramine"
+},
+"2726": {
+"atc": [
+"N05AA01"
+],
+"formula": "C17H19ClN2S",
+"parent_cid": 2726,
+"title": "Chlorpromazine"
+},
+"2727": {
+"atc": [
+"A10BB02"
+],
+"formula": "C10H13ClN2O3S",
+"parent_cid": 2727,
+"title": "Chlorpropamide"
+},
+"2732": {
+"atc": [
+"C03BA04"
+],
+"formula": "C14H11ClN2O4S",
+"parent_cid": 2732,
+"title": "Chlorthalidone"
+},
+"2733": {
+"atc": [
+"M03BB03"
+],
+"formula": "C7H4ClNO2",
+"parent_cid": 2733,
+"title": "Chlorzoxazone"
+},
+"2733526": {
+"atc": [
+"L02BA01"
+],
+"formula": "C26H29NO",
+"parent_cid": 2733526,
+"title": "Tamoxifen"
+},
+"2735208": {
+"atc": [
+"A12BA02"
+],
+"formula": "C6H7K3O8",
+"parent_cid": 311,
+"title": "Potassium Citrate"
+},
+"27400": {
+"atc": [
+"N02CX01"
+],
+"formula": "C19H21NS",
+"parent_cid": 27400,
+"title": "Pizotifen"
+},
+"27447": {
+"atc": [
+"J01DB01"
+],
+"formula": "C16H17N3O4S",
+"parent_cid": 27447,
+"title": "Cephalexin"
+},
+"27461": {
+"atc": [
+"B03AB03"
+],
+"formula": "C10H12FeN2NaO8",
+"parent_cid": 6049,
+"title": "Sodium Feredetate"
+},
+"2749": {
+"atc": [
+"D01AE14",
+"G01AX12"
+],
+"formula": "C12H17NO2",
+"parent_cid": 2749,
+"title": "Ciclopirox"
+},
+"27503": {
+"atc": [],
+"formula": "C23H14Na2O11",
+"parent_cid": 2882,
+"title": "Disodium Cromoglycate"
+},
+"275196": {
+"atc": [
+"R05DA07"
+],
+"formula": "C22H23NO7",
+"parent_cid": 275196,
+"title": "Noscapine"
+},
+"2754": {
+"atc": [
+"B01AC23"
+],
+"formula": "C20H27N5O2",
+"parent_cid": 2754,
+"title": "Cilostazol"
+},
+"2756": {
+"atc": [
+"A02BA01"
+],
+"formula": "C10H16N6S",
+"parent_cid": 2756,
+"title": "Cimetidine"
+},
+"2761171": {
+"atc": [
+"J04AD03"
+],
+"formula": "C8H10N2S",
+"parent_cid": 2761171,
+"title": "Ethionamide"
+},
+"2764": {
+"atc": [
+"J01MA02",
+"S01AE03",
+"S02AA15",
+"S03AA07"
+],
+"formula": "C17H18FN3O3",
+"parent_cid": 2764,
+"title": "Ciprofloxacin"
+},
+"27661": {
+"atc": [
+"C01DA14"
+],
+"formula": "C6H9NO6",
+"parent_cid": 27661,
+"title": "Isosorbide Mononitrate"
+},
+"2771": {
+"atc": [
+"N06AB04"
+],
+"formula": "C20H21FN2O",
+"parent_cid": 2771,
+"title": "Citalopram"
+},
+"2780": {
+"atc": [
+"A03FA06"
+],
+"formula": "C20H24ClN3O2",
+"parent_cid": 2780,
+"title": "Clebopride"
+},
+"2784": {
+"atc": [],
+"formula": "C22H26NO3+",
+"parent_cid": 2784,
+"title": "Clidinium"
+},
+"2788": {
+"atc": [
+"D08AH30",
+"D09AA10",
+"G01AC02",
+"P01AA02",
+"S02AA05"
+],
+"formula": "C9H5ClINO",
+"parent_cid": 2788,
+"title": "Clioquinol"
+},
+"2789": {
+"atc": [
+"N05BA09"
+],
+"formula": "C16H13ClN2O2",
+"parent_cid": 2789,
+"title": "Clobazam"
+},
+"2794": {
+"atc": [
+"J04BA01"
+],
+"formula": "C27H22Cl2N4",
+"parent_cid": 2794,
+"title": "Clofazimine"
+},
+"2801": {
+"atc": [
+"N06AA04"
+],
+"formula": "C19H23ClN2",
+"parent_cid": 2801,
+"title": "Clomipramine"
+},
+"2802": {
+"atc": [
+"N03AE01"
+],
+"formula": "C15H10ClN3O3",
+"parent_cid": 2802,
+"title": "Clonazepam"
+},
+"2803": {
+"atc": [
+"C02AC01",
+"N02CX02",
+"S01EA04"
+],
+"formula": "C9H9Cl2N3",
+"parent_cid": 2803,
+"title": "Clonidine"
+},
+"28061": {
+"atc": [
+"G01AF06",
+"J01XD03",
+"P01AB03"
+],
+"formula": "C7H10ClN3O3",
+"parent_cid": 28061,
+"title": "Ornidazole"
+},
+"2812": {
+"atc": [
+"A01AB18",
+"D01AC01",
+"G01AF02"
+],
+"formula": "C22H17ClN2",
+"parent_cid": 2812,
+"title": "Clotrimazole"
+},
+"28417": {
+"atc": [
+"G03XA01"
+],
+"formula": "C22H27NO2",
+"parent_cid": 28417,
+"title": "Danazol"
+},
+"284483": {
+"atc": [],
+"formula": "C13H17NO4S",
+"parent_cid": 284483,
+"title": "2-(Benzylsulfonyl)-1-(morpholin-4-yl)ethanone"
+},
+"2882": {
+"atc": [
+"A07EB01",
+"D11AH03",
+"R01AC01",
+"R03BC01",
+"S01GX01"
+],
+"formula": "C23H16O11",
+"parent_cid": 2882,
+"title": "Cromolyn"
+},
+"2883": {
+"atc": [],
+"formula": "C13H17NO",
+"parent_cid": 2883,
+"title": "Crotamiton"
+},
+"2893": {
+"atc": [
+"C04AX01"
+],
+"formula": "C17H24O3",
+"parent_cid": 2893,
+"title": "Cyclandelate"
+},
+"2895": {
+"atc": [
+"M03BX08"
+],
+"formula": "C20H21N",
+"parent_cid": 2895,
+"title": "Cyclobenzaprine"
+},
+"2905": {
+"atc": [
+"S01FA04"
+],
+"formula": "C17H25NO3",
+"parent_cid": 2905,
+"title": "Cyclopentolate"
+},
+"2907": {
+"atc": [
+"L01AA01"
+],
+"formula": "C7H15Cl2N2O2P",
+"parent_cid": 2907,
+"title": "Cyclophosphamide"
+},
+"2913": {
+"atc": [
+"R06AX02"
+],
+"formula": "C21H21N",
+"parent_cid": 2913,
+"title": "Cyproheptadine"
+},
+"2955": {
+"atc": [
+"D10AX05",
+"J04BA02"
+],
+"formula": "C12H12N2O2S",
+"parent_cid": 2955,
+"title": "Dapsone"
+},
+"29563": {
+"atc": [
+"A01AB14",
+"D08AJ05"
+],
+"formula": "C23H42ClNO2",
+"parent_cid": 29564,
+"title": "Benzoxonium Chloride"
+},
+"29564": {
+"atc": [],
+"formula": "C23H42NO2+",
+"parent_cid": 29564,
+"title": "Benzoxonium"
+},
+"2972": {
+"atc": [
+"V03AC02"
+],
+"formula": "C7H9NO2",
+"parent_cid": 2972,
+"title": "Deferiprone"
+},
+"2973": {
+"atc": [
+"V03AC01"
+],
+"formula": "C25H48N6O8",
+"parent_cid": 2973,
+"title": "Deferoxamine"
+},
+"29963": {
+"atc": [
+"C05BX01"
+],
+"formula": "C12H10CaO10S2",
+"parent_cid": 17507,
+"title": "Calcium Dobesilate"
+},
+"3000226": {
+"atc": [
+"D06AX01",
+"D09AA02",
+"J01XC01",
+"S01AA13"
+],
+"formula": "C31H48O6",
+"parent_cid": 3000226,
+"title": "Fusidic Acid"
+},
+"3000469": {
+"atc": [
+"P01BE04"
+],
+"formula": "C17H28O5",
+"parent_cid": 3000469,
+"title": "Arteether"
+},
+"3000502": {
+"atc": [
+"J04AB30"
+],
+"formula": "C50H88N28O15",
+"parent_cid": null,
+"title": "Capreomycin"
+},
+"3000540": {
+"atc": [
+"J01FF02"
+],
+"formula": "C18H34N2O6S",
+"parent_cid": 3000540,
+"title": "Lincomycin"
+},
+"3000715": {
+"atc": [
+"N01AF03",
+"N05CA19"
+],
+"formula": "C11H18N2O2S",
+"parent_cid": 3000715,
+"title": "Thiopental"
+},
+"3001055": {
+"atc": [
+"A02BA02"
+],
+"formula": "C13H22N4O3S",
+"parent_cid": 3001055,
+"title": "Ranitidine"
+},
+"3002977": {
+"atc": [],
+"formula": "C29H41F2N5O",
+"parent_cid": 3002977,
+"title": "(3H)maraviroc"
+},
+"3003141": {
+"atc": [
+"D01AC18"
+],
+"formula": "C14H9Cl2N3S2",
+"parent_cid": 3003141,
+"title": "Luliconazole"
+},
+"3007857": {
+"atc": [],
+"formula": "OZn",
+"parent_cid": null,
+"title": "Zinc Oxide"
+},
+"3009": {
+"atc": [
+"D11AX16",
+"L01XX79",
+"P01CX03"
+],
+"formula": "C6H12F2N2O2",
+"parent_cid": 3009,
+"title": "Eflornithine"
+},
+"3016": {
+"atc": [
+"N05BA01"
+],
+"formula": "C16H13ClN2O",
+"parent_cid": 3016,
+"title": "Diazepam"
+},
+"3019": {
+"atc": [
+"C02DA01",
+"V03AH01"
+],
+"formula": "C8H7ClN2O2S",
+"parent_cid": 3019,
+"title": "Diazoxide"
+},
+"3025": {
+"atc": [
+"C05AD04",
+"D04AB02",
+"N01BB06",
+"S01HA06",
+"S02DA04"
+],
+"formula": "C20H29N3O2",
+"parent_cid": 3025,
+"title": "Dibucaine"
+},
+"30323": {
+"atc": [
+"L01DB02"
+],
+"formula": "C27H29NO10",
+"parent_cid": 30323,
+"title": "Daunorubicin"
+},
+"3032325": {
+"atc": [
+"L02AA04"
+],
+"formula": "C18H22O8P2",
+"parent_cid": 3032325,
+"title": "Fosfestrol"
+},
+"3032771": {
+"atc": [
+"A11DA03"
+],
+"formula": "C19H23N4O6PS",
+"parent_cid": 3032771,
+"title": "Benfotiamine"
+},
+"3033": {
+"atc": [
+"D11AX18",
+"M01AB05",
+"M02AA15",
+"S01BC03"
+],
+"formula": "C14H11Cl2NO2",
+"parent_cid": 3033,
+"title": "Diclofenac"
+},
+"3033825": {
+"atc": [
+"C01CX08"
+],
+"formula": "C14H12N6O",
+"parent_cid": 3033825,
+"title": "Levosimendan"
+},
+"3033968": {
+"atc": [],
+"formula": "C21H26O2",
+"parent_cid": 3033968,
+"title": "Gestodene"
+},
+"3034010": {
+"atc": [
+"A08AB01"
+],
+"formula": "C29H53NO5",
+"parent_cid": 3034010,
+"title": "Orlistat"
+},
+"3034034": {
+"atc": [
+"P01BC01"
+],
+"formula": "C20H24N2O2",
+"parent_cid": 3034034,
+"title": "Quinine"
+},
+"3042": {
+"atc": [
+"A03AA07"
+],
+"formula": "C19H35NO2",
+"parent_cid": 3042,
+"title": "Dicyclomine"
+},
+"305": {
+"atc": [],
+"formula": "C5H14NO+",
+"parent_cid": 305,
+"title": "Choline"
+},
+"3052": {
+"atc": [
+"P02CB02"
+],
+"formula": "C10H21N3O",
+"parent_cid": 3052,
+"title": "Diethylcarbamazine"
+},
+"3052762": {
+"atc": [
+"A06AX05"
+],
+"formula": "C18H26ClN3O3",
+"parent_cid": 3052762,
+"title": "Prucalopride"
+},
+"3052774": {
+"atc": [],
+"formula": "C12H10N2O8S",
+"parent_cid": 3052774,
+"title": "Ranelic Acid"
+},
+"3052776": {
+"atc": [
+"N04BD02"
+],
+"formula": "C12H13N",
+"parent_cid": 3052776,
+"title": "Rasagiline"
+},
+"3062316": {
+"atc": [
+"L01EA02"
+],
+"formula": "C22H26ClN7O2S",
+"parent_cid": 3062316,
+"title": "Dasatinib"
+},
+"3080": {
+"atc": [
+"V03AB09"
+],
+"formula": "C3H8OS2",
+"parent_cid": 3080,
+"title": "Dimercaprol"
+},
+"3081361": {
+"atc": [
+"L01EX04"
+],
+"formula": "C22H24BrFN4O2",
+"parent_cid": 3081361,
+"title": "Vandetanib"
+},
+"3083544": {
+"atc": [],
+"formula": "C19H24N2O4",
+"parent_cid": 3083544,
+"title": "Arformoterol"
+},
+"3100": {
+"atc": [
+"D04AA32",
+"R06AA02"
+],
+"formula": "C17H21NO",
+"parent_cid": 3100,
+"title": "Diphenhydramine"
+},
+"31072": {
+"atc": [
+"H03BB01"
+],
+"formula": "C7H10N2O2S",
+"parent_cid": 31072,
+"title": "Carbimazole"
+},
+"3108": {
+"atc": [
+"B01AC07"
+],
+"formula": "C24H40N8O4",
+"parent_cid": 3108,
+"title": "Dipyridamole"
+},
+"311": {
+"atc": [
+"A09AB04"
+],
+"formula": "C6H8O7",
+"parent_cid": 311,
+"title": "Citric Acid"
+},
+"31101": {
+"atc": [
+"G02CB01",
+"N04BC01"
+],
+"formula": "C32H40BrN5O5",
+"parent_cid": 31101,
+"title": "Bromocriptine"
+},
+"3111": {
+"atc": [],
+"formula": "C13H17N3O4S",
+"parent_cid": 3111,
+"title": "Metamizole"
+},
+"3114": {
+"atc": [
+"C01BA03"
+],
+"formula": "C21H29N3O",
+"parent_cid": 3114,
+"title": "Disopyramide"
+},
+"3117": {
+"atc": [
+"N07BB01",
+"P03AA04"
+],
+"formula": "C10H20N2S4",
+"parent_cid": 3117,
+"title": "Disulfiram"
+},
+"31202": {
+"atc": [],
+"formula": "C25H46ClN",
+"parent_cid": 31203,
+"title": "Benzylhexadecyldimethylammonium chloride"
+},
+"31203": {
+"atc": [],
+"formula": "C25H46N+",
+"parent_cid": 31203,
+"title": "Cetalkonium"
+},
+"3121": {
+"atc": [
+"N03AG01"
+],
+"formula": "C8H16O2",
+"parent_cid": 3121,
+"title": "Valproic Acid"
+},
+"31236": {
+"atc": [],
+"formula": "C8H10O2",
+"parent_cid": 31236,
+"title": "Phenoxyethanol"
+},
+"31281": {
+"atc": [],
+"formula": "C20H44N+",
+"parent_cid": 31281,
+"title": "Mecetronium"
+},
+"31307": {
+"atc": [
+"A01AC01",
+"C05AA12",
+"D07AB09",
+"D07XB02",
+"H02AB08",
+"R01AD11",
+"R03BA06",
+"S01BA05"
+],
+"formula": "C21H27FO6",
+"parent_cid": 31307,
+"title": "Triamcinolone"
+},
+"31378": {
+"atc": [
+"H02AA02"
+],
+"formula": "C21H29FO5",
+"parent_cid": 31378,
+"title": "Fludrocortisone"
+},
+"31401": {
+"atc": [
+"A05AA02"
+],
+"formula": "C24H40O4",
+"parent_cid": 31401,
+"title": "Ursodeoxycholic Acid"
+},
+"3151": {
+"atc": [
+"A03FA03"
+],
+"formula": "C22H24ClN5O2",
+"parent_cid": 3151,
+"title": "Domperidone"
+},
+"3152": {
+"atc": [
+"N06DA02"
+],
+"formula": "C24H29NO3",
+"parent_cid": 3152,
+"title": "Donepezil"
+},
+"3156": {
+"atc": [
+"R07AB01"
+],
+"formula": "C24H30N2O2",
+"parent_cid": 3156,
+"title": "Doxapram"
+},
+"3157": {
+"atc": [
+"C02CA04"
+],
+"formula": "C23H25N5O5",
+"parent_cid": 3157,
+"title": "Doxazosin"
+},
+"3158": {
+"atc": [
+"D04AX01",
+"N06AA12"
+],
+"formula": "C19H21NO",
+"parent_cid": 3158,
+"title": "Doxepin"
+},
+"3162": {
+"atc": [
+"R06AA09"
+],
+"formula": "C17H22N2O",
+"parent_cid": 3162,
+"title": "Doxylamine"
+},
+"3191": {
+"atc": [
+"R06AX22"
+],
+"formula": "C32H39NO2",
+"parent_cid": 3191,
+"title": "Ebastine"
+},
+"3198": {
+"atc": [
+"D01AC03",
+"G01AF05"
+],
+"formula": "C18H15Cl3N2O",
+"parent_cid": 3198,
+"title": "Econazole"
+},
+"3236": {
+"atc": [
+"M03BX09"
+],
+"formula": "C17H25NO",
+"parent_cid": 3236,
+"title": "Eperisone"
+},
+"3241": {
+"atc": [
+"R06AX24",
+"S01GX10"
+],
+"formula": "C16H15N3",
+"parent_cid": 3241,
+"title": "Epinastine"
+},
+"33032": {
+"atc": [],
+"formula": "C5H9NO4",
+"parent_cid": 33032,
+"title": "L-Glutamic Acid"
+},
+"33036": {
+"atc": [
+"R06AB02"
+],
+"formula": "C16H19ClN2",
+"parent_cid": 33036,
+"title": "Dexchlorpheniramine"
+},
+"3305": {
+"atc": [
+"M05BA01"
+],
+"formula": "C2H8O7P2",
+"parent_cid": 3305,
+"title": "Etidronic Acid"
+},
+"3307": {
+"atc": [
+"N05BA19"
+],
+"formula": "C17H15ClN4S",
+"parent_cid": 3307,
+"title": "Etizolam"
+},
+"3308": {
+"atc": [
+"M01AB08"
+],
+"formula": "C17H21NO3",
+"parent_cid": 3308,
+"title": "Etodolac"
+},
+"3324": {
+"atc": [
+"J05AB09",
+"S01AD07"
+],
+"formula": "C14H19N5O4",
+"parent_cid": 3324,
+"title": "Famciclovir"
+},
+"33255": {
+"atc": [
+"J01DB04"
+],
+"formula": "C14H14N8O4S3",
+"parent_cid": 33255,
+"title": "Cefazolin"
+},
+"3332": {
+"atc": [
+"M02AA08"
+],
+"formula": "C14H12O2",
+"parent_cid": 3332,
+"title": "Felbinac"
+},
+"3333": {
+"atc": [
+"C08CA02"
+],
+"formula": "C18H19Cl2NO4",
+"parent_cid": 3333,
+"title": "Felodipine"
+},
+"3334": {
+"atc": [
+"P02CA06"
+],
+"formula": "C15H13N3O2S",
+"parent_cid": 3334,
+"title": "Fenbendazole"
+},
+"3337": {
+"atc": [
+"A08AA02",
+"N03AX26"
+],
+"formula": "C12H16F3N",
+"parent_cid": 3337,
+"title": "Fenfluramine"
+},
+"3339": {
+"atc": [
+"C10AB05"
+],
+"formula": "C20H21ClO4",
+"parent_cid": 3339,
+"title": "Fenofibrate"
+},
+"3345": {
+"atc": [
+"N01AH01",
+"N02AB03"
+],
+"formula": "C22H28N2O",
+"parent_cid": 3345,
+"title": "Fentanyl"
+},
+"3348": {
+"atc": [
+"R06AX26"
+],
+"formula": "C32H39NO4",
+"parent_cid": 3348,
+"title": "Fexofenadine"
+},
+"3354": {
+"atc": [
+"G04BD02"
+],
+"formula": "C24H25NO4",
+"parent_cid": 3354,
+"title": "Flavoxate"
+},
+"3356": {
+"atc": [
+"C01BC04"
+],
+"formula": "C17H20F6N2O3",
+"parent_cid": 3356,
+"title": "Flecainide"
+},
+"33572": {
+"atc": [
+"G02CA01"
+],
+"formula": "C17H21NO3",
+"parent_cid": 33572,
+"title": "Ritodrine"
+},
+"33613": {
+"atc": [
+"J01CA04"
+],
+"formula": "C16H19N3O5S",
+"parent_cid": 33613,
+"title": "Amoxicillin"
+},
+"33624": {
+"atc": [
+"C07AA06",
+"S01ED01"
+],
+"formula": "C13H24N4O3S",
+"parent_cid": 33624,
+"title": "Timolol"
+},
+"33630": {
+"atc": [
+"N05AG03"
+],
+"formula": "C28H27ClF5NO",
+"parent_cid": 33630,
+"title": "Penfluridol"
+},
+"3365": {
+"atc": [
+"D01AC15",
+"J02AC01"
+],
+"formula": "C13H12F2N6O",
+"parent_cid": 3365,
+"title": "Fluconazole"
+},
+"3366": {
+"atc": [
+"D01AE21",
+"J02AX01"
+],
+"formula": "C4H4FN3O",
+"parent_cid": 3366,
+"title": "Flucytosine"
+},
+"3372": {
+"atc": [
+"N05AB02"
+],
+"formula": "C22H26F3N3OS",
+"parent_cid": 3372,
+"title": "Fluphenazine"
+},
+"3373": {
+"atc": [
+"V03AB25"
+],
+"formula": "C15H14FN3O3",
+"parent_cid": 3373,
+"title": "Flumazenil"
+},
+"33741": {
+"atc": [
+"N02AX02"
+],
+"formula": "C16H25NO2",
+"parent_cid": 33741,
+"title": "Tramadol"
+},
+"338": {
+"atc": [
+"D01AE12",
+"S01BC08"
+],
+"formula": "C7H6O3",
+"parent_cid": 338,
+"title": "Salicylic Acid"
+},
+"3385": {
+"atc": [
+"L01BC02"
+],
+"formula": "C4H3FN2O2",
+"parent_cid": 3385,
+"title": "5-Fluorouracil"
+},
+"3386": {
+"atc": [
+"N06AB03"
+],
+"formula": "C17H18F3NO",
+"parent_cid": 3386,
+"title": "Fluoxetine"
+},
+"3393": {
+"atc": [
+"N05CD01"
+],
+"formula": "C21H23ClFN3O",
+"parent_cid": 3393,
+"title": "Flurazepam"
+},
+"3394": {
+"atc": [
+"M01AE09",
+"M02AA19",
+"R02AX01",
+"S01BC04"
+],
+"formula": "C15H13FO2",
+"parent_cid": 3394,
+"title": "Flurbiprofen"
+},
+"3397": {
+"atc": [
+"L02BB01"
+],
+"formula": "C11H11F3N2O3",
+"parent_cid": 3397,
+"title": "Flutamide"
+},
+"34040": {
+"atc": [
+"C04AE02"
+],
+"formula": "C24H26BrN3O3",
+"parent_cid": 34040,
+"title": "Nicergoline"
+},
+"3410": {
+"atc": [
+"R03AC13",
+"R03CC15"
+],
+"formula": "C19H24N2O4",
+"parent_cid": 3410,
+"title": "Formoterol"
+},
+"34312": {
+"atc": [
+"N03AF02"
+],
+"formula": "C15H12N2O2",
+"parent_cid": 34312,
+"title": "Oxcarbazepine"
+},
+"34359": {
+"atc": [],
+"formula": "C10H14N2O4",
+"parent_cid": 34359,
+"title": "Carbidopa"
+},
+"3440": {
+"atc": [
+"C03CA01"
+],
+"formula": "C12H11ClN2O5S",
+"parent_cid": 3440,
+"title": "Furosemide"
+},
+"3446": {
+"atc": [
+"N02BF01"
+],
+"formula": "C9H17NO2",
+"parent_cid": 3446,
+"title": "Gabapentin"
+},
+"3463": {
+"atc": [
+"C10AB04"
+],
+"formula": "C15H22O3",
+"parent_cid": 3463,
+"title": "Gemfibrozil"
+},
+"3467": {
+"atc": [
+"D06AX07",
+"J01GB03",
+"S01AA11",
+"S02AA14",
+"S03AA06"
+],
+"formula": "C21H43N5O7",
+"parent_cid": 3467,
+"title": "Gentamicin"
+},
+"3475": {
+"atc": [
+"A10BB09"
+],
+"formula": "C15H21N3O3S",
+"parent_cid": 3475,
+"title": "Gliclazide"
+},
+"34755": {
+"atc": [
+"A16AA02"
+],
+"formula": "C15H22N6O5S",
+"parent_cid": 34756,
+"title": "S-Adenosylmethionine"
+},
+"34756": {
+"atc": [
+"A16AA02"
+],
+"formula": "C15H23N6O5S+",
+"parent_cid": 34756,
+"title": "(R)-S-adenosyl-L-methionine zwitterion"
+},
+"3476": {
+"atc": [],
+"formula": "C24H34N4O5S",
+"parent_cid": 3476,
+"title": "1H-Pyrrole-1-carboxamide, 3-ethyl-2,5-dihydro-4-methyl-N-2-4-(trans-4-methylcyclohexyl)aminocarbonylaminosulfonylphenylethyl-2-oxo-"
+},
+"3478": {
+"atc": [
+"A10BB07"
+],
+"formula": "C21H27N5O4S",
+"parent_cid": 3478,
+"title": "Glipizide"
+},
+"34870": {
+"atc": [
+"N06AA19"
+],
+"formula": "C22H27NO2",
+"parent_cid": 34870,
+"title": "Amineptine"
+},
+"3488": {
+"atc": [
+"A10BB01"
+],
+"formula": "C23H28ClN3O5S",
+"parent_cid": 3488,
+"title": "Glibenclamide"
+},
+"3494": {
+"atc": [
+"D11AA01"
+],
+"formula": "C19H28NO3+",
+"parent_cid": 3494,
+"title": "Glycopyrronium"
+},
+"3516": {
+"atc": [
+"R05CA03"
+],
+"formula": "C10H14O4",
+"parent_cid": 3516,
+"title": "Guaifenesin"
+},
+"35370": {
+"atc": [
+"J05AF01"
+],
+"formula": "C10H13N5O4",
+"parent_cid": 35370,
+"title": "Zidovudine"
+},
+"3559": {
+"atc": [
+"N05AD01"
+],
+"formula": "C21H23ClFNO2",
+"parent_cid": 3559,
+"title": "Haloperidol"
+},
+"3562": {
+"atc": [
+"N01AB01"
+],
+"formula": "C2HBrClF3",
+"parent_cid": 3562,
+"title": "Halothane"
+},
+"35805": {
+"atc": [
+"G03XC04"
+],
+"formula": "C30H35NO3",
+"parent_cid": 35805,
+"title": "Ormeloxifene"
+},
+"358641": {
+"atc": [
+"J01EE01"
+],
+"formula": "C24H29N7O6S",
+"parent_cid": null,
+"title": "Sulfamethoxazole-trimethoprim mixt."
+},
+"3599": {
+"atc": [
+"P01CX04"
+],
+"formula": "C21H46NO4P",
+"parent_cid": 3600,
+"title": "Miltefosine"
+},
+"3600": {
+"atc": [],
+"formula": "C21H47NO4P+",
+"parent_cid": 3600,
+"title": "n-Hexadecylphosphonocholine"
+},
+"36119": {
+"atc": [
+"J01GB08"
+],
+"formula": "C19H37N5O7",
+"parent_cid": 36119,
+"title": "Sisomicin"
+},
+"36294": {
+"atc": [
+"J01GB01",
+"S01AA12"
+],
+"formula": "C18H37N5O9",
+"parent_cid": 36294,
+"title": "Tobramycin"
+},
+"36314": {
+"atc": [
+"L01CD01"
+],
+"formula": "C47H51NO14",
+"parent_cid": 36314,
+"title": "Paclitaxel"
+},
+"3637": {
+"atc": [
+"C02DB02"
+],
+"formula": "C8H8N4",
+"parent_cid": 3637,
+"title": "Hydralazine"
+},
+"3639": {
+"atc": [
+"C03AA03"
+],
+"formula": "C7H8ClN3O4S2",
+"parent_cid": 3639,
+"title": "Hydrochlorothiazide"
+},
+"36462": {
+"atc": [
+"L01CB01"
+],
+"formula": "C29H32O13",
+"parent_cid": 36462,
+"title": "Etoposide"
+},
+"3647": {
+"atc": [
+"C03AA02"
+],
+"formula": "C8H8F3N3O4S2",
+"parent_cid": 3647,
+"title": "Hydroflumethiazide"
+},
+"3652": {
+"atc": [
+"P01BA02"
+],
+"formula": "C18H26ClN3O",
+"parent_cid": 3652,
+"title": "Hydroxychloroquine"
+},
+"3657": {
+"atc": [
+"L01XX05"
+],
+"formula": "CH4N2O2",
+"parent_cid": 3657,
+"title": "Hydroxyurea"
+},
+"3658": {
+"atc": [
+"N05BB01"
+],
+"formula": "C21H27ClN2O2",
+"parent_cid": 3658,
+"title": "Hydroxyzine"
+},
+"3672": {
+"atc": [
+"C01EB16",
+"G02CC01",
+"M01AE01",
+"M02AA13",
+"R02AX02"
+],
+"formula": "C13H18O2",
+"parent_cid": 3672,
+"title": "Ibuprofen, (+-)-"
+},
+"3676": {
+"atc": [
+"C01BB01",
+"C05AD01",
+"D04AB01",
+"N01BB02",
+"R02AD02",
+"S01HA07",
+"S02DA01"
+],
+"formula": "C14H22N2O",
+"parent_cid": 3676,
+"title": "Lidocaine"
+},
+"3677": {
+"atc": [
+"C01CA11"
+],
+"formula": "C11H17N",
+"parent_cid": 3677,
+"title": "Mephentermine"
+},
+"36811": {
+"atc": [
+"C01CA07"
+],
+"formula": "C18H23NO3",
+"parent_cid": 36811,
+"title": "Dobutamine"
+},
+"3686": {
+"atc": [
+"N06BX13"
+],
+"formula": "C19H30O5",
+"parent_cid": 3686,
+"title": "Idebenone"
+},
+"3690": {
+"atc": [
+"L01AA06"
+],
+"formula": "C7H15Cl2N2O2P",
+"parent_cid": 3690,
+"title": "Ifosfamide"
+},
+"36921": {
+"atc": [
+"J01CA13"
+],
+"formula": "C15H16N2O6S2",
+"parent_cid": 36921,
+"title": "Ticarcillin"
+},
+"3696": {
+"atc": [
+"N06AA02"
+],
+"formula": "C19H24N2",
+"parent_cid": 3696,
+"title": "Imipramine"
+},
+"3698": {
+"atc": [
+"C01CE01"
+],
+"formula": "C10H9N3O",
+"parent_cid": 3698,
+"title": "Amrinone"
+},
+"3702": {
+"atc": [
+"C03BA11"
+],
+"formula": "C16H16ClN3O3S",
+"parent_cid": 3702,
+"title": "Indapamide"
+},
+"3715": {
+"atc": [
+"C01EB03",
+"M01AB01",
+"M02AA23",
+"S01BC01"
+],
+"formula": "C19H16ClNO4",
+"parent_cid": 3715,
+"title": "Indomethacin"
+},
+"3720": {
+"atc": [],
+"formula": "C42H30N6O12",
+"parent_cid": 3720,
+"title": "Inositol Hexanicotinate"
+},
+"3728": {
+"atc": [
+"G01AC01"
+],
+"formula": "C9H5I2NO",
+"parent_cid": 3728,
+"title": "5,7-Diiodo-8-hydroxyquinoline"
+},
+"3730": {
+"atc": [
+"V08AB02"
+],
+"formula": "C19H26I3N3O9",
+"parent_cid": 3730,
+"title": "Iohexol"
+},
+"3736": {
+"atc": [
+"V08AB05"
+],
+"formula": "C18H24I3N3O8",
+"parent_cid": 3736,
+"title": "Iopromide"
+},
+"3749": {
+"atc": [
+"C09CA04"
+],
+"formula": "C25H28N6O",
+"parent_cid": 3749,
+"title": "Irbesartan"
+},
+"37542": {
+"atc": [
+"J05AP01"
+],
+"formula": "C8H12N4O5",
+"parent_cid": 37542,
+"title": "Ribavirin"
+},
+"3763": {
+"atc": [
+"N01AB06"
+],
+"formula": "C3H2ClF5O",
+"parent_cid": 3763,
+"title": "Isoflurane"
+},
+"3767": {
+"atc": [
+"J04AC01"
+],
+"formula": "C6H7N3O",
+"parent_cid": 3767,
+"title": "Isoniazid"
+},
+"3775": {
+"atc": [
+"A03AB09"
+],
+"formula": "C23H33N2O+",
+"parent_cid": 3775,
+"title": "Isopropamide"
+},
+"3776": {
+"atc": [
+"D08AX05"
+],
+"formula": "C3H8O",
+"parent_cid": 3776,
+"title": "Isopropanol"
+},
+"37768": {
+"atc": [
+"D06AX12",
+"J01GB06",
+"S01AA21"
+],
+"formula": "C22H43N5O13",
+"parent_cid": 37768,
+"title": "Amikacin"
+},
+"3779": {
+"atc": [
+"C01CA02",
+"R03AB02",
+"R03CB01"
+],
+"formula": "C11H17NO3",
+"parent_cid": 3779,
+"title": "Isoproterenol"
+},
+"37907": {
+"atc": [],
+"formula": "C15H17ClN2O2",
+"parent_cid": 37907,
+"title": "Climbazole"
+},
+"3792": {
+"atc": [
+"A03FA07"
+],
+"formula": "C20H26N2O4",
+"parent_cid": 3792,
+"title": "Itopride"
+},
+"3821": {
+"atc": [
+"N01AX03"
+],
+"formula": "C13H16ClNO",
+"parent_cid": 3821,
+"title": "Ketamine"
+},
+"3825": {
+"atc": [
+"M01AE03",
+"M02AA10"
+],
+"formula": "C16H14O3",
+"parent_cid": 3825,
+"title": "Ketoprofen"
+},
+"3826": {
+"atc": [
+"M01AB15",
+"S01BC05"
+],
+"formula": "C15H13NO3",
+"parent_cid": 3826,
+"title": "Ketorolac"
+},
+"3827": {
+"atc": [
+"R06AX17",
+"S01GX08"
+],
+"formula": "C19H19NOS",
+"parent_cid": 3827,
+"title": "Ketotifen"
+},
+"3840": {
+"atc": [],
+"formula": "C6H6O4",
+"parent_cid": 3840,
+"title": "Kojic Acid"
+},
+"3869": {
+"atc": [
+"C07AG01"
+],
+"formula": "C19H24N2O3",
+"parent_cid": 3869,
+"title": "Labetalol"
+},
+"387447": {
+"atc": [
+"L01XG01"
+],
+"formula": "C19H25BN4O4",
+"parent_cid": 387447,
+"title": "Bortezomib"
+},
+"3878": {
+"atc": [
+"N03AX09"
+],
+"formula": "C9H7Cl2N5",
+"parent_cid": 3878,
+"title": "Lamotrigine"
+},
+"3883": {
+"atc": [
+"A02BC03"
+],
+"formula": "C16H14F3N3O2S",
+"parent_cid": 3883,
+"title": "Lansoprazole"
+},
+"38853": {
+"atc": [
+"C02AB01"
+],
+"formula": "C10H13NO4",
+"parent_cid": 38853,
+"title": "Methyldopa"
+},
+"3899": {
+"atc": [
+"L04AK01"
+],
+"formula": "C12H9F3N2O2",
+"parent_cid": 3899,
+"title": "Leflunomide"
+},
+"3902": {
+"atc": [
+"L02BG04"
+],
+"formula": "C17H11N5",
+"parent_cid": 3902,
+"title": "Letrozole"
+},
+"39042": {
+"atc": [
+"C10AB02"
+],
+"formula": "C19H20ClNO4",
+"parent_cid": 39042,
+"title": "Bezafibrate"
+},
+"39186": {
+"atc": [
+"C05AE03",
+"C08DB01"
+],
+"formula": "C22H26N2O4S",
+"parent_cid": 39186,
+"title": "Diltiazem"
+},
+"392622": {
+"atc": [
+"J05AE03"
+],
+"formula": "C37H48N6O5S2",
+"parent_cid": 392622,
+"title": "Ritonavir"
+},
+"39468": {
+"atc": [
+"S01ED03"
+],
+"formula": "C17H25NO3",
+"parent_cid": 39468,
+"title": "Levobunolol"
+},
+"3948": {
+"atc": [
+"J01MA07",
+"S01AE04"
+],
+"formula": "C17H19F2N3O3",
+"parent_cid": 3948,
+"title": "Lomefloxacin"
+},
+"3950": {
+"atc": [
+"L01AD02"
+],
+"formula": "C9H16ClN3O2",
+"parent_cid": 3950,
+"title": "Lomustine"
+},
+"3955": {
+"atc": [
+"A07DA03"
+],
+"formula": "C29H33ClN2O2",
+"parent_cid": 3955,
+"title": "Loperamide"
+},
+"3957": {
+"atc": [
+"R06AX13"
+],
+"formula": "C22H23ClN2O2",
+"parent_cid": 3957,
+"title": "Loratadine"
+},
+"3958": {
+"atc": [
+"N05BA06"
+],
+"formula": "C15H10Cl2N2O2",
+"parent_cid": 3958,
+"title": "Lorazepam"
+},
+"3961": {
+"atc": [
+"C09CA01"
+],
+"formula": "C22H23ClN6O",
+"parent_cid": 3961,
+"title": "Losartan"
+},
+"3964": {
+"atc": [
+"N05AH01"
+],
+"formula": "C18H18ClN3O",
+"parent_cid": 3964,
+"title": "Loxapine"
+},
+"39765": {
+"atc": [
+"M03AC03"
+],
+"formula": "C34H57N2O4+",
+"parent_cid": 39765,
+"title": "Vecuronium"
+},
+"39912": {
+"atc": [
+"M01AE14"
+],
+"formula": "C13H18O2",
+"parent_cid": 39912,
+"title": "Dexibuprofen"
+},
+"4021": {
+"atc": [
+"N07XX14"
+],
+"formula": "C10H10N2O",
+"parent_cid": 4021,
+"title": "Mci-186"
+},
+"4030": {
+"atc": [
+"P02CA01"
+],
+"formula": "C16H13N3O3",
+"parent_cid": 4030,
+"title": "Mebendazole"
+},
+"4031": {
+"atc": [
+"A03AA04"
+],
+"formula": "C25H35NO5",
+"parent_cid": 4031,
+"title": "Mebeverine"
+},
+"40326": {
+"atc": [
+"P03AC04"
+],
+"formula": "C21H20Cl2O3",
+"parent_cid": 40326,
+"title": "Permethrin"
+},
+"4034": {
+"atc": [
+"R06AE05"
+],
+"formula": "C25H27ClN2",
+"parent_cid": 4034,
+"title": "Meclizine"
+},
+"4044": {
+"atc": [
+"M01AG01"
+],
+"formula": "C15H15NO2",
+"parent_cid": 4044,
+"title": "Mefenamic Acid"
+},
+"4046": {
+"atc": [
+"P01BC02"
+],
+"formula": "C17H16F6N2O",
+"parent_cid": 4046,
+"title": "Mefloquine"
+},
+"4054": {
+"atc": [
+"N06DX01"
+],
+"formula": "C12H21N",
+"parent_cid": 4054,
+"title": "Memantine"
+},
+"4055": {
+"atc": [
+"B02BA02"
+],
+"formula": "C11H8O2",
+"parent_cid": 4055,
+"title": "Menadione"
+},
+"4058": {
+"atc": [
+"N02AB02"
+],
+"formula": "C15H21NO2",
+"parent_cid": 4058,
+"title": "Meperidine"
+},
+"4059": {
+"atc": [
+"M03BX06"
+],
+"formula": "C10H14O3",
+"parent_cid": 4059,
+"title": "Mephenesin"
+},
+"40632": {
+"atc": [
+"L04AX05"
+],
+"formula": "C12H11NO",
+"parent_cid": 40632,
+"title": "Pirfenidone"
+},
+"40703": {
+"atc": [],
+"formula": "C26H41Br2NO4",
+"parent_cid": 40704,
+"title": "Pinaverium Bromide"
+},
+"40704": {
+"atc": [
+"A03AX04"
+],
+"formula": "C26H41BrNO4+",
+"parent_cid": 40704,
+"title": "Pinaverium"
+},
+"4075": {
+"atc": [
+"A07EC02"
+],
+"formula": "C7H7NO3",
+"parent_cid": 4075,
+"title": "5-Aminosalicylic Acid"
+},
+"4086": {
+"atc": [
+"R03AB03",
+"R03CB03"
+],
+"formula": "C11H17NO3",
+"parent_cid": 4086,
+"title": "Metaproterenol"
+},
+"4091": {
+"atc": [
+"A10BA02"
+],
+"formula": "C4H11N5",
+"parent_cid": 4091,
+"title": "Metformin"
+},
+"40973": {
+"atc": [
+"G03AC09"
+],
+"formula": "C22H30O",
+"parent_cid": 40973,
+"title": "Desogestrel"
+},
+"410087": {
+"atc": [
+"D08AG02",
+"D09AA09",
+"D11AC06",
+"G01AX11",
+"R02AA15",
+"S01AX18"
+],
+"formula": "C6H9I2NO",
+"parent_cid": 6917,
+"title": "Povidone-Iodine"
+},
+"4107": {
+"atc": [
+"M03BA03"
+],
+"formula": "C11H15NO5",
+"parent_cid": 4107,
+"title": "Methocarbamol"
+},
+"4114": {
+"atc": [
+"D05AD02",
+"D05BA02"
+],
+"formula": "C12H8O4",
+"parent_cid": 4114,
+"title": "8-Methoxypsoralen"
+},
+"4133": {
+"atc": [],
+"formula": "C8H8O3",
+"parent_cid": 4133,
+"title": "Methyl Salicylate"
+},
+"4139": {
+"atc": [],
+"formula": "C16H18N3S+",
+"parent_cid": 4139,
+"title": "Methylene blue cation"
+},
+"4158": {
+"atc": [
+"N06BA04"
+],
+"formula": "C14H19NO2",
+"parent_cid": 4158,
+"title": "Methylphenidate"
+},
+"4168": {
+"atc": [
+"A03FA01"
+],
+"formula": "C14H22ClN3O2",
+"parent_cid": 4168,
+"title": "Metoclopramide"
+},
+"41684": {
+"atc": [
+"P01AX11"
+],
+"formula": "C12H9N3O5S",
+"parent_cid": 41684,
+"title": "Nitazoxanide"
+},
+"4170": {
+"atc": [
+"C03BA08"
+],
+"formula": "C16H16ClN3O3S",
+"parent_cid": 4170,
+"title": "Metolazone"
+},
+"4171": {
+"atc": [
+"C07AB02"
+],
+"formula": "C15H25NO3",
+"parent_cid": 4171,
+"title": "Metoprolol"
+},
+"4173": {
+"atc": [
+"A01AB17",
+"D06BX01",
+"G01AF01",
+"J01XD01",
+"P01AB01"
+],
+"formula": "C6H9N3O3",
+"parent_cid": 4173,
+"title": "Metronidazole"
+},
+"4178": {
+"atc": [
+"C01BB02"
+],
+"formula": "C11H17NO",
+"parent_cid": 4178,
+"title": "Mexiletine"
+},
+"41781": {
+"atc": [
+"C03CA04"
+],
+"formula": "C16H20N4O3S",
+"parent_cid": 41781,
+"title": "Torasemide"
+},
+"4184": {
+"atc": [
+"N06AX03"
+],
+"formula": "C18H20N2",
+"parent_cid": 4184,
+"title": "Mianserin"
+},
+"41841": {
+"atc": [
+"P01AB08"
+],
+"formula": "C8H11N5O5S",
+"parent_cid": 41841,
+"title": "Satranidazole"
+},
+"41867": {
+"atc": [
+"L01DB03"
+],
+"formula": "C27H29NO11",
+"parent_cid": 41867,
+"title": "Epirubicin"
+},
+"4189": {
+"atc": [
+"A01AB09",
+"A07AC01",
+"D01AC02",
+"G01AF04",
+"J02AB01",
+"S02AA13"
+],
+"formula": "C18H14Cl4N2O",
+"parent_cid": 4189,
+"title": "Miconazole"
+},
+"4192": {
+"atc": [
+"N05CD08"
+],
+"formula": "C18H13ClFN3",
+"parent_cid": 4192,
+"title": "Midazolam"
+},
+"4195": {
+"atc": [
+"C01CA17"
+],
+"formula": "C12H18N2O4",
+"parent_cid": 4195,
+"title": "Midodrine"
+},
+"4197": {
+"atc": [
+"C01CE02"
+],
+"formula": "C12H9N3O",
+"parent_cid": 4197,
+"title": "Milrinone"
+},
+"4201": {
+"atc": [],
+"formula": "C9H15N5O",
+"parent_cid": 4201,
+"title": "Minoxidil"
+},
+"4205": {
+"atc": [
+"N06AX11"
+],
+"formula": "C17H19N3",
+"parent_cid": 4205,
+"title": "Mirtazapine"
+},
+"4212": {
+"atc": [
+"L01DB07"
+],
+"formula": "C22H28N4O6",
+"parent_cid": 4212,
+"title": "Mitoxantrone"
+},
+"42262": {
+"atc": [
+"A03AC05"
+],
+"formula": "C28H41N3O3",
+"parent_cid": 42262,
+"title": "Tiropramide"
+},
+"4235": {
+"atc": [
+"N06AG02"
+],
+"formula": "C13H17ClN2O2",
+"parent_cid": 4235,
+"title": "Moclobemide"
+},
+"4236": {
+"atc": [
+"N06BA07"
+],
+"formula": "C15H15NO2S",
+"parent_cid": 4236,
+"title": "Modafinil"
+},
+"426756": {
+"atc": [],
+"formula": "C6H12N2O4Pt",
+"parent_cid": 2568,
+"title": "Platinum(II),1-cyclobutanedicarboxylato)diammine-, cis-"
+},
+"42890": {
+"atc": [
+"L01DB06"
+],
+"formula": "C26H27NO9",
+"parent_cid": 42890,
+"title": "Idarubicin"
+},
+"43672": {
+"atc": [
+"J01CA12"
+],
+"formula": "C23H27N5O7S",
+"parent_cid": 43672,
+"title": "Piperacillin"
+},
+"4369359": {
+"atc": [
+"A10BH01"
+],
+"formula": "C16H15F6N5O",
+"parent_cid": 4369359,
+"title": "Sitagliptin"
+},
+"43815": {
+"atc": [
+"N06AB05"
+],
+"formula": "C19H20FNO3",
+"parent_cid": 43815,
+"title": "Paroxetine"
+},
+"439213": {
+"atc": [
+"M01AX05"
+],
+"formula": "C6H13NO5",
+"parent_cid": 439213,
+"title": "D-Glucosamine"
+},
+"439224": {
+"atc": [],
+"formula": "C9H14N4O3",
+"parent_cid": 439224,
+"title": "Carnosine"
+},
+"439260": {
+"atc": [
+"C01CA03"
+],
+"formula": "C8H11NO3",
+"parent_cid": 439260,
+"title": "Norepinephrine"
+},
+"439302": {
+"atc": [
+"H01BB02"
+],
+"formula": "C43H66N12O12S2",
+"parent_cid": 439302,
+"title": "Oxytocin"
+},
+"4409": {
+"atc": [
+"M01AX01"
+],
+"formula": "C15H16O2",
+"parent_cid": 4409,
+"title": "Nabumetone"
+},
+"44093": {
+"atc": [
+"C09AA01"
+],
+"formula": "C9H15NO3S",
+"parent_cid": 44093,
+"title": "Captopril"
+},
+"4410": {
+"atc": [
+"D10AF05"
+],
+"formula": "C19H21FN2O4",
+"parent_cid": 4410,
+"title": "Nadifloxacin"
+},
+"441074": {
+"atc": [
+"C01BA01"
+],
+"formula": "C20H24N2O2",
+"parent_cid": 441074,
+"title": "Quinidine"
+},
+"441130": {
+"atc": [
+"J01DH02"
+],
+"formula": "C17H25N3O5S",
+"parent_cid": 441130,
+"title": "Meropenem"
+},
+"441140": {
+"atc": [
+"D01AA08",
+"D01BA01"
+],
+"formula": "C17H17ClO6",
+"parent_cid": 441140,
+"title": "Griseofulvin"
+},
+"441243": {
+"atc": [
+"J05AE01"
+],
+"formula": "C38H50N6O5",
+"parent_cid": 441243,
+"title": "Saquinavir"
+},
+"441244": {
+"atc": [
+"D06BA01"
+],
+"formula": "C10H9AgN4O2S",
+"parent_cid": 5215,
+"title": "Silver Sulfadiazine"
+},
+"441278": {
+"atc": [
+"N02AD01"
+],
+"formula": "C19H27NO",
+"parent_cid": 441278,
+"title": "Pentazocine"
+},
+"441289": {
+"atc": [
+"M03AC01"
+],
+"formula": "C35H60N2O4+2",
+"parent_cid": 441289,
+"title": "Pancuronium"
+},
+"441290": {
+"atc": [],
+"formula": "C32H53N2O4+",
+"parent_cid": 441290,
+"title": "Rocuronium"
+},
+"441300": {
+"atc": [
+"J05AF06"
+],
+"formula": "C14H18N6O",
+"parent_cid": 441300,
+"title": "Abacavir"
+},
+"441306": {
+"atc": [
+"J01GB07",
+"S01AA23"
+],
+"formula": "C21H41N5O7",
+"parent_cid": 441306,
+"title": "Netilmicin"
+},
+"441308": {
+"atc": [],
+"formula": "C34H56N2O12",
+"parent_cid": null,
+"title": "Metoprolol Tartrate"
+},
+"441313": {
+"atc": [],
+"formula": "C23H43N3O5",
+"parent_cid": 107807,
+"title": "Perindopril Erbumine"
+},
+"441314": {
+"atc": [
+"A10BF02"
+],
+"formula": "C8H17NO5",
+"parent_cid": 441314,
+"title": "Miglitol"
+},
+"441335": {
+"atc": [
+"D07AC13",
+"D07XC03",
+"R01AD09",
+"R03BA07"
+],
+"formula": "C22H28Cl2O4",
+"parent_cid": 441335,
+"title": "Mometasone"
+},
+"441397": {
+"atc": [
+"J01CA06"
+],
+"formula": "C21H27N3O7S",
+"parent_cid": 441397,
+"title": "Bacampicillin"
+},
+"441401": {
+"atc": [
+"J01XX08"
+],
+"formula": "C16H20FN3O4",
+"parent_cid": 441401,
+"title": "Linezolid"
+},
+"4418": {
+"atc": [],
+"formula": "C24H28N2O3",
+"parent_cid": 4418,
+"title": "Naftopidil"
+},
+"44187": {
+"atc": [
+"J01DD12"
+],
+"formula": "C25H27N9O8S2",
+"parent_cid": 44187,
+"title": "Cefoperazone"
+},
+"44205240": {
+"atc": [
+"L04AF02"
+],
+"formula": "C16H17N7O2S",
+"parent_cid": 44205240,
+"title": "Baricitinib"
+},
+"4421": {
+"atc": [
+"J01MB02"
+],
+"formula": "C12H12N2O3",
+"parent_cid": 4421,
+"title": "Nalidixic Acid"
+},
+"443445": {
+"atc": [
+"A12CB02"
+],
+"formula": "C12H22O14Zn",
+"parent_cid": 10690,
+"title": "Zinc Gluconate"
+},
+"4436": {
+"atc": [
+"R01AA08",
+"R01AB02",
+"S01GA01"
+],
+"formula": "C14H14N2",
+"parent_cid": 4436,
+"title": "Naphazoline"
+},
+"443753": {
+"atc": [
+"A11HA31",
+"D03AX04"
+],
+"formula": "C18H32CaN2O10",
+"parent_cid": 6613,
+"title": "Calcium Pantothenate"
+},
+"443872": {
+"atc": [
+"C03DA04"
+],
+"formula": "C24H30O6",
+"parent_cid": 443872,
+"title": "Eplerenone"
+},
+"443879": {
+"atc": [
+"G04BD07"
+],
+"formula": "C22H31NO",
+"parent_cid": 443879,
+"title": "Tolterodine"
+},
+"443936": {
+"atc": [
+"D07AC19",
+"S01BA16"
+],
+"formula": "C27H34F2O7",
+"parent_cid": 443936,
+"title": "Difluprednate"
+},
+"443955": {
+"atc": [
+"N06BX18"
+],
+"formula": "C22H26N2O2",
+"parent_cid": 443955,
+"title": "Vinpocetine"
+},
+"444": {
+"atc": [
+"N06AX12"
+],
+"formula": "C13H18ClNO",
+"parent_cid": 444,
+"title": "Bupropion"
+},
+"4440": {
+"atc": [
+"N02CC02"
+],
+"formula": "C17H25N3O2S",
+"parent_cid": 4440,
+"title": "Naratriptan"
+},
+"444008": {
+"atc": [
+"G03CX01"
+],
+"formula": "C21H28O2",
+"parent_cid": 444008,
+"title": "Tibolone"
+},
+"444020": {
+"atc": [
+"A10BF03"
+],
+"formula": "C10H21NO7",
+"parent_cid": 444020,
+"title": "Voglibose"
+},
+"444021": {
+"atc": [],
+"formula": "C32H38N4O12S3",
+"parent_cid": 444022,
+"title": "Sultamicillin tosylate"
+},
+"444022": {
+"atc": [
+"J01CR04"
+],
+"formula": "C25H30N4O9S2",
+"parent_cid": 444022,
+"title": "Sultamicillin"
+},
+"444025": {
+"atc": [],
+"formula": "C24H31ClO7",
+"parent_cid": 444025,
+"title": "Loteprednol Etabonate"
+},
+"444031": {
+"atc": [
+"G04BD10"
+],
+"formula": "C28H30N2O2",
+"parent_cid": 444031,
+"title": "Darifenacin"
+},
+"444036": {
+"atc": [],
+"formula": "C25H31F3O5S",
+"parent_cid": 444036,
+"title": "Fluticasone Propionate"
+},
+"444041": {
+"atc": [],
+"formula": "C42H70O35",
+"parent_cid": 444041,
+"title": "beta-Cyclodextrin"
+},
+"44405442": {
+"atc": [],
+"formula": "C47H73NO17",
+"parent_cid": 44405442,
+"title": "Liposomal Amphotericin B"
+},
+"44475014": {
+"atc": [
+"B03BA03",
+"V03AB33"
+],
+"formula": "C62H89CoN13O15P",
+"parent_cid": 6713940,
+"title": "Hydroxocobalamin"
+},
+"444795": {
+"atc": [
+"D10AD01",
+"L01XF01"
+],
+"formula": "C20H28O2",
+"parent_cid": 444795,
+"title": "Retinoic Acid"
+},
+"444972": {
+"atc": [
+"D05AX01"
+],
+"formula": "C4H4O4",
+"parent_cid": 444972,
+"title": "Fumaric Acid"
+},
+"4450": {
+"atc": [
+"N02BG06"
+],
+"formula": "C17H19NO",
+"parent_cid": 4450,
+"title": "Nefopam"
+},
+"445154": {
+"atc": [],
+"formula": "C14H12O3",
+"parent_cid": 445154,
+"title": "Resveratrol"
+},
+"445354": {
+"atc": [
+"A11CA01",
+"D10AD02",
+"R01AX02",
+"S01XA02"
+],
+"formula": "C20H30O",
+"parent_cid": 445354,
+"title": "Retinol"
+},
+"445580": {
+"atc": [],
+"formula": "C22H32O2",
+"parent_cid": 445580,
+"title": "Doconexent"
+},
+"4456": {
+"atc": [
+"N07AA01",
+"S01EB06"
+],
+"formula": "C12H19N2O2+",
+"parent_cid": 4456,
+"title": "Neostigmine"
+},
+"445643": {
+"atc": [
+"D11AH01",
+"L04AD02"
+],
+"formula": "C44H69NO12",
+"parent_cid": 445643,
+"title": "Tacrolimus"
+},
+"44585614": {
+"atc": [],
+"formula": "C45H85N13O10",
+"parent_cid": 44585614,
+"title": "Colistimethate Sodium"
+},
+"446157": {
+"atc": [
+"C10AA07"
+],
+"formula": "C22H28FN3O6S",
+"parent_cid": 446157,
+"title": "Rosuvastatin"
+},
+"4463": {
+"atc": [
+"J05AG01"
+],
+"formula": "C15H14N4O",
+"parent_cid": 4463,
+"title": "Nevirapine"
+},
+"44631912": {
+"atc": [
+"L01EF02"
+],
+"formula": "C23H30N8O",
+"parent_cid": 44631912,
+"title": "Ribociclib"
+},
+"446541": {
+"atc": [
+"L04AA06"
+],
+"formula": "C17H20O6",
+"parent_cid": 446541,
+"title": "Mycophenolic Acid"
+},
+"446596": {
+"atc": [
+"D06AX09",
+"R01AX06"
+],
+"formula": "C26H44O9",
+"parent_cid": 446596,
+"title": "Mupirocin"
+},
+"446598": {
+"atc": [
+"D10AF01",
+"G01AA10",
+"J01FF01"
+],
+"formula": "C18H33ClN2O5S",
+"parent_cid": 446598,
+"title": "Clindamycin"
+},
+"446925": {
+"atc": [],
+"formula": "C40H56",
+"parent_cid": 446925,
+"title": "Lycopene"
+},
+"446987": {
+"atc": [
+"J01XX01",
+"S02AA17"
+],
+"formula": "C3H7O4P",
+"parent_cid": 446987,
+"title": "Fosfomycin"
+},
+"447043": {
+"atc": [
+"J01FA10",
+"S01AA26"
+],
+"formula": "C38H72N2O12",
+"parent_cid": 447043,
+"title": "Azithromycin"
+},
+"4477": {
+"atc": [
+"P02DA01"
+],
+"formula": "C13H8Cl2N2O4",
+"parent_cid": 4477,
+"title": "Niclosamide"
+},
+"447715": {
+"atc": [
+"A05AA04"
+],
+"formula": "C26H44O4",
+"parent_cid": 447715,
+"title": "Obeticholic Acid"
+},
+"4485": {
+"atc": [
+"C08CA05"
+],
+"formula": "C17H18N2O6",
+"parent_cid": 4485,
+"title": "Nifedipine"
+},
+"448601": {
+"atc": [
+"H01CB02"
+],
+"formula": "C49H66N10O10S2",
+"parent_cid": 448601,
+"title": "Octreotide"
+},
+"448812": {
+"atc": [
+"B01AC16"
+],
+"formula": "C35H49N11O9S2",
+"parent_cid": 448812,
+"title": "Eptifibatide"
+},
+"449193": {
+"atc": [
+"D05AX06",
+"R03DX07"
+],
+"formula": "C17H14Cl2F2N2O3",
+"parent_cid": 449193,
+"title": "Roflumilast"
+},
+"4495": {
+"atc": [
+"M01AX17",
+"M02AA26"
+],
+"formula": "C13H12N2O5S",
+"parent_cid": 4495,
+"title": "Nimesulide"
+},
+"4497": {
+"atc": [
+"C08CA06"
+],
+"formula": "C21H26N2O7",
+"parent_cid": 4497,
+"title": "Nimodipine"
+},
+"4506": {
+"atc": [
+"N05CD02"
+],
+"formula": "C15H11N3O3",
+"parent_cid": 4506,
+"title": "Nitrazepam"
+},
+"4507": {
+"atc": [
+"C08CA08"
+],
+"formula": "C18H20N2O6",
+"parent_cid": 4507,
+"title": "Nitrendipine"
+},
+"4510": {
+"atc": [
+"C01DA02",
+"C05AE01"
+],
+"formula": "C3H5N3O9",
+"parent_cid": 4510,
+"title": "Nitroglycerin"
+},
+"4513": {
+"atc": [
+"A02BA04"
+],
+"formula": "C12H21N5O2S2",
+"parent_cid": 4513,
+"title": "Nizatidine"
+},
+"451668": {
+"atc": [
+"L01BC08"
+],
+"formula": "C8H12N4O4",
+"parent_cid": 451668,
+"title": "5-Aza-2'-deoxycytidine"
+},
+"452110": {
+"atc": [
+"R07AA01"
+],
+"formula": "C40H80NO8P",
+"parent_cid": 160339,
+"title": "Colfosceril Palmitate"
+},
+"453": {
+"atc": [],
+"formula": "C6H14O6",
+"parent_cid": 453,
+"title": "Hexitol"
+},
+"45357473": {
+"atc": [
+"G03CA57"
+],
+"formula": "C18H21NaO5S",
+"parent_cid": 10861069,
+"title": "Estrogens, Conjugated"
+},
+"45375808": {
+"atc": [
+"J05AP08"
+],
+"formula": "C22H29FN3O9P",
+"parent_cid": 45375808,
+"title": "Sofosbuvir"
+},
+"4539": {
+"atc": [
+"J01MA06",
+"S01AE02"
+],
+"formula": "C16H18FN3O3",
+"parent_cid": 4539,
+"title": "Norfloxacin"
+},
+"4542": {
+"atc": [],
+"formula": "C21H28O2",
+"parent_cid": 4542,
+"title": "Norgestrel"
+},
+"4543": {
+"atc": [
+"N06AA10"
+],
+"formula": "C19H21N",
+"parent_cid": 4543,
+"title": "Nortriptyline"
+},
+"45588096": {
+"atc": [
+"A10BJ01"
+],
+"formula": "C184H282N50O60S",
+"parent_cid": 45588096,
+"title": "Exenatide"
+},
+"4567": {
+"atc": [
+"C04AA02",
+"G02CA02"
+],
+"formula": "C19H25NO2",
+"parent_cid": 4567,
+"title": "Nylidrin"
+},
+"457193": {
+"atc": [
+"L01DA01"
+],
+"formula": "C62H86N12O16",
+"parent_cid": 457193,
+"title": "Dactinomycin"
+},
+"4583": {
+"atc": [
+"J01MA01",
+"S01AE01",
+"S02AA16"
+],
+"formula": "C18H20FN3O4",
+"parent_cid": 4583,
+"title": "Ofloxacin"
+},
+"4594": {
+"atc": [
+"A02BC01"
+],
+"formula": "C17H19N3O3S",
+"parent_cid": 4594,
+"title": "Omeprazole"
+},
+"4595": {
+"atc": [
+"A04AA01"
+],
+"formula": "C18H19N3O",
+"parent_cid": 4595,
+"title": "Ondansetron"
+},
+"4604": {
+"atc": [],
+"formula": "C4H3N3O4",
+"parent_cid": 4604,
+"title": "Oteracil"
+},
+"460612": {
+"atc": [
+"L01AA03"
+],
+"formula": "C13H18Cl2N2O2",
+"parent_cid": 460612,
+"title": "Melphalan"
+},
+"4614": {
+"atc": [
+"M01AE12"
+],
+"formula": "C18H15NO3",
+"parent_cid": 4614,
+"title": "Oxaprozin"
+},
+"4616": {
+"atc": [
+"N05BA04"
+],
+"formula": "C15H11ClN2O2",
+"parent_cid": 4616,
+"title": "Oxazepam"
+},
+"4621": {
+"atc": [
+"C05AD06"
+],
+"formula": "C28H41N3O3",
+"parent_cid": 4621,
+"title": "Oxethazaine"
+},
+"46220502": {
+"atc": [
+"L01EF03"
+],
+"formula": "C27H32F2N8",
+"parent_cid": 46220502,
+"title": "Abemaciclib"
+},
+"4634": {
+"atc": [
+"G04BD04"
+],
+"formula": "C22H31NO3",
+"parent_cid": 4634,
+"title": "Oxybutynin"
+},
+"4636": {
+"atc": [
+"D11AX27",
+"R01AA05",
+"R01AB07",
+"S01GA04"
+],
+"formula": "C16H24N2O",
+"parent_cid": 4636,
+"title": "Oxymetazoline"
+},
+"4641": {
+"atc": [
+"M01AA03",
+"M02AA04",
+"S01BC02"
+],
+"formula": "C19H20N2O3",
+"parent_cid": 4641,
+"title": "Oxazolidin"
+},
+"4649": {
+"atc": [
+"J04AA01"
+],
+"formula": "C7H7NO3",
+"parent_cid": 4649,
+"title": "4-Aminosalicylic Acid"
+},
+"4674": {
+"atc": [
+"M05BA03"
+],
+"formula": "C3H11NO7P2",
+"parent_cid": 4674,
+"title": "Pamidronic Acid"
+},
+"4679": {
+"atc": [
+"A02BC02"
+],
+"formula": "C16H15F2N3O4S",
+"parent_cid": 4679,
+"title": "Pantoprazole"
+},
+"4680": {
+"atc": [
+"A03AD01",
+"G04BE02"
+],
+"formula": "C20H21NO4",
+"parent_cid": 4680,
+"title": "Papaverine"
+},
+"4685": {
+"atc": [],
+"formula": "C6H4Cl2",
+"parent_cid": 4685,
+"title": "1,4-Dichlorobenzene"
+},
+"468595": {
+"atc": [
+"J02AC04"
+],
+"formula": "C37H42F2N8O4",
+"parent_cid": 468595,
+"title": "Posaconazole"
+},
+"47319": {
+"atc": [
+"M03AC04"
+],
+"formula": "C53H72N2O12+2",
+"parent_cid": 47319,
+"title": "Atracurium"
+},
+"4740": {
+"atc": [
+"C04AD03"
+],
+"formula": "C13H18N4O3",
+"parent_cid": 4740,
+"title": "Pentoxifylline"
+},
+"47528": {
+"atc": [
+"C01DX16"
+],
+"formula": "C8H9N3O4",
+"parent_cid": 47528,
+"title": "Nicorandil"
+},
+"4756": {
+"atc": [],
+"formula": "C11H11N5",
+"parent_cid": 4756,
+"title": "Phenazopyridine"
+},
+"47576": {
+"atc": [
+"D01AC08",
+"G01AF11",
+"H02CA03",
+"J02AB02"
+],
+"formula": "C26H28Cl2N4O4",
+"parent_cid": 47576,
+"title": "Ketoconazole"
+},
+"4760": {
+"atc": [
+"B01AA02"
+],
+"formula": "C15H10O2",
+"parent_cid": 4760,
+"title": "Phenindione"
+},
+"4761": {
+"atc": [
+"D04AA16",
+"R06AB05"
+],
+"formula": "C16H20N2",
+"parent_cid": 4761,
+"title": "Pheniramine"
+},
+"4763": {
+"atc": [
+"N03AA02"
+],
+"formula": "C12H12N2O3",
+"parent_cid": 4763,
+"title": "Phenobarbital"
+},
+"4764": {
+"atc": [
+"A06AB04"
+],
+"formula": "C20H14O4",
+"parent_cid": 4764,
+"title": "Phenolphthalein"
+},
+"4768": {
+"atc": [
+"C04AX02"
+],
+"formula": "C18H22ClNO",
+"parent_cid": 4768,
+"title": "Phenoxybenzamine"
+},
+"477468": {
+"atc": [
+"J02AX05"
+],
+"formula": "C56H71N9O23S",
+"parent_cid": 477468,
+"title": "Micafungin"
+},
+"47965": {
+"atc": [
+"J01DB05"
+],
+"formula": "C16H17N3O5S",
+"parent_cid": 47965,
+"title": "Cefadroxil"
+},
+"4810": {
+"atc": [
+"C02AC05"
+],
+"formula": "C9H12ClN5O",
+"parent_cid": 4810,
+"title": "Moxonidine"
+},
+"4828": {
+"atc": [
+"C07AA03"
+],
+"formula": "C14H20N2O2",
+"parent_cid": 4828,
+"title": "Pindolol"
+},
+"4829": {
+"atc": [
+"A10BG03"
+],
+"formula": "C19H20N2O3S",
+"parent_cid": 4829,
+"title": "Pioglitazone"
+},
+"4837": {
+"atc": [
+"P02CB01"
+],
+"formula": "C4H10N2",
+"parent_cid": 4837,
+"title": "Piperazine"
+},
+"4843": {
+"atc": [
+"N06BX03"
+],
+"formula": "C6H10N2O2",
+"parent_cid": 4843,
+"title": "Piracetam"
+},
+"4850": {
+"atc": [
+"N04BC08"
+],
+"formula": "C16H18N4O2",
+"parent_cid": 4850,
+"title": "Piribedil"
+},
+"4873": {
+"atc": [
+"A12BA01",
+"B05XA01"
+],
+"formula": "ClK",
+"parent_cid": null,
+"title": "Potassium Chloride"
+},
+"4875": {
+"atc": [
+"R05CA02",
+"S01XA04",
+"V03AB21"
+],
+"formula": "IK",
+"parent_cid": null,
+"title": "Potassium Iodide"
+},
+"4886": {
+"atc": [
+"C05AD07",
+"D04AB07"
+],
+"formula": "C17H27NO3",
+"parent_cid": 4886,
+"title": "Pramoxine"
+},
+"4891": {
+"atc": [
+"P02BA01"
+],
+"formula": "C19H24N2O2",
+"parent_cid": 4891,
+"title": "Praziquantel"
+},
+"4893": {
+"atc": [
+"C02CA01"
+],
+"formula": "C19H21N5O4",
+"parent_cid": 4893,
+"title": "Prazosin"
+},
+"4906": {
+"atc": [
+"N01BB04"
+],
+"formula": "C13H20N2O",
+"parent_cid": 4906,
+"title": "Prilocaine"
+},
+"4908": {
+"atc": [
+"P01BA03"
+],
+"formula": "C15H21N3O",
+"parent_cid": 4908,
+"title": "Primaquine"
+},
+"4909": {
+"atc": [
+"N03AA03"
+],
+"formula": "C12H14N2O2",
+"parent_cid": 4909,
+"title": "Primidone"
+},
+"4911": {
+"atc": [
+"M04AB01"
+],
+"formula": "C13H19NO4S",
+"parent_cid": 4911,
+"title": "Probenecid"
+},
+"4914": {
+"atc": [
+"C05AD05",
+"N01BA02",
+"S01HA05"
+],
+"formula": "C13H20N2O2",
+"parent_cid": 4914,
+"title": "Procaine"
+},
+"4915": {
+"atc": [
+"L01XB01"
+],
+"formula": "C12H19N3O",
+"parent_cid": 4915,
+"title": "Procarbazine"
+},
+"4917": {
+"atc": [
+"N05AB04"
+],
+"formula": "C20H24ClN3S",
+"parent_cid": 4917,
+"title": "Prochlorperazine"
+},
+"4919": {
+"atc": [
+"N04AA04"
+],
+"formula": "C19H29NO",
+"parent_cid": 4919,
+"title": "Procyclidine"
+},
+"492405": {
+"atc": [
+"J05AX27"
+],
+"formula": "C5H4FN3O2",
+"parent_cid": 492405,
+"title": "Favipiravir"
+},
+"4927": {
+"atc": [
+"D04AA10",
+"R06AD02"
+],
+"formula": "C17H20N2S",
+"parent_cid": 4927,
+"title": "Promethazine"
+},
+"4932": {
+"atc": [
+"C01BC03"
+],
+"formula": "C21H27NO3",
+"parent_cid": 4932,
+"title": "Propafenone"
+},
+"4935": {
+"atc": [
+"S01HA04"
+],
+"formula": "C16H26N2O3",
+"parent_cid": 4935,
+"title": "Proparacaine"
+},
+"493570": {
+"atc": [
+"A11HA04",
+"S01XA26"
+],
+"formula": "C17H20N4O6",
+"parent_cid": 493570,
+"title": "Riboflavin"
+},
+"4943": {
+"atc": [
+"N01AX10"
+],
+"formula": "C12H18O",
+"parent_cid": 4943,
+"title": "Propofol"
+},
+"4946": {
+"atc": [
+"C07AA05"
+],
+"formula": "C16H21NO2",
+"parent_cid": 4946,
+"title": "Propranolol"
+},
+"4991": {
+"atc": [
+"N07AA02"
+],
+"formula": "C9H13N2O2+",
+"parent_cid": 4991,
+"title": "Pyridostigmine"
+},
+"4993": {
+"atc": [
+"P01BD01"
+],
+"formula": "C12H13ClN4",
+"parent_cid": 4993,
+"title": "Pyrimethamine"
+},
+"5002": {
+"atc": [
+"N05AH04"
+],
+"formula": "C21H25N3O2S",
+"parent_cid": 5002,
+"title": "Quetiapine"
+},
+"50192": {
+"atc": [],
+"formula": "C35H62N4O4+2",
+"parent_cid": 50192,
+"title": "Pipecuronium"
+},
+"50225": {
+"atc": [
+"L02AE01"
+],
+"formula": "C60H86N16O13",
+"parent_cid": 50225,
+"title": "Buserelin"
+},
+"50258": {
+"atc": [],
+"formula": "C16H30N2O3",
+"parent_cid": 50259,
+"title": "Piroctone Olamine"
+},
+"50259": {
+"atc": [],
+"formula": "C14H23NO2",
+"parent_cid": 50259,
+"title": "Piroctone"
+},
+"5029": {
+"atc": [
+"A02BC04"
+],
+"formula": "C18H21N3O3S",
+"parent_cid": 5029,
+"title": "Rabeprazole"
+},
+"5035": {
+"atc": [
+"G03XC01"
+],
+"formula": "C28H27NO4S",
+"parent_cid": 5035,
+"title": "Raloxifene"
+},
+"5042": {
+"atc": [
+"A02BX14"
+],
+"formula": "C19H15ClN2O4",
+"parent_cid": 5042,
+"title": "Rebamipide"
+},
+"5070": {
+"atc": [
+"N07XX02"
+],
+"formula": "C8H5F3N2OS",
+"parent_cid": 5070,
+"title": "Riluzole"
+},
+"5073": {
+"atc": [
+"N05AX08"
+],
+"formula": "C23H27FN4O2",
+"parent_cid": 5073,
+"title": "Risperidone"
+},
+"5078": {
+"atc": [
+"N02CC04"
+],
+"formula": "C15H19N5",
+"parent_cid": 5078,
+"title": "Rizatriptan"
+},
+"5090": {
+"atc": [
+"M01AH02"
+],
+"formula": "C17H14O4S",
+"parent_cid": 5090,
+"title": "Rofecoxib"
+},
+"50942": {
+"atc": [
+"R03DA11"
+],
+"formula": "C11H14N4O4",
+"parent_cid": 50942,
+"title": "Doxofylline"
+},
+"5095": {
+"atc": [
+"N04BC04"
+],
+"formula": "C16H24N2O",
+"parent_cid": 5095,
+"title": "Ropinirole"
+},
+"51039": {
+"atc": [
+"J01DC04"
+],
+"formula": "C15H14ClN3O4S",
+"parent_cid": 51039,
+"title": "Cefaclor"
+},
+"51081": {
+"atc": [
+"J01MA03"
+],
+"formula": "C17H20FN3O3",
+"parent_cid": 51081,
+"title": "Pefloxacin"
+},
+"51167": {
+"atc": [
+"A01AB24",
+"R02AA21"
+],
+"formula": "C36H62N4",
+"parent_cid": 51167,
+"title": "Octenidine"
+},
+"5152": {
+"atc": [
+"R03AC12"
+],
+"formula": "C25H37NO4",
+"parent_cid": 5152,
+"title": "Salmeterol"
+},
+"516892": {
+"atc": [
+"B05CB04",
+"B05XA02"
+],
+"formula": "CHNaO3",
+"parent_cid": 767,
+"title": "Sodium Bicarbonate"
+},
+"516893": {
+"atc": [
+"A12BA04"
+],
+"formula": "CHKO3",
+"parent_cid": 767,
+"title": "Potassium Bicarbonate"
+},
+"517065": {
+"atc": [],
+"formula": "C20H37NaO7S",
+"parent_cid": 15426,
+"title": "Dioctyl Sodium Sulfosuccinate"
+},
+"51755": {
+"atc": [
+"D01AC12",
+"G01AF12"
+],
+"formula": "C24H20Cl2N2OS",
+"parent_cid": 51755,
+"title": "Fenticonazole"
+},
+"5206": {
+"atc": [
+"N01AB08"
+],
+"formula": "C4H3F7O",
+"parent_cid": 5206,
+"title": "Sevoflurane"
+},
+"5213": {
+"atc": [
+"A05BA03"
+],
+"formula": "C25H22O10",
+"parent_cid": 5213,
+"title": "Silymarin"
+},
+"5215": {
+"atc": [
+"J01EC02"
+],
+"formula": "C10H10N4O2S",
+"parent_cid": 5215,
+"title": "Sulfadiazine"
+},
+"5234": {
+"atc": [
+"A12CA01",
+"B05CB01",
+"B05XA03",
+"S01XA03"
+],
+"formula": "ClNa",
+"parent_cid": null,
+"title": "Sodium Chloride"
+},
+"5235": {
+"atc": [
+"A01AA01",
+"A12CD01"
+],
+"formula": "FNa",
+"parent_cid": null,
+"title": "Sodium Fluoride"
+},
+"5238": {
+"atc": [],
+"formula": "INa",
+"parent_cid": null,
+"title": "Sodium Iodide"
+},
+"5243": {
+"atc": [],
+"formula": "C18H15NO8S2",
+"parent_cid": 5243,
+"title": "Picosulfuric acid"
+},
+"5245": {
+"atc": [
+"M05BA07"
+],
+"formula": "C7H11NO7P2",
+"parent_cid": 5245,
+"title": "Risedronate"
+},
+"5253": {
+"atc": [
+"C07AA07"
+],
+"formula": "C12H20N2O3S",
+"parent_cid": 5253,
+"title": "Sotalol"
+},
+"5280360": {
+"atc": [
+"G02AD02"
+],
+"formula": "C20H32O5",
+"parent_cid": 5280360,
+"title": "Prostaglandin E2"
+},
+"5280453": {
+"atc": [
+"A11CC04",
+"D05AX03"
+],
+"formula": "C27H44O3",
+"parent_cid": 5280453,
+"title": "Calcitriol"
+},
+"5280489": {
+"atc": [
+"A11CA02",
+"D02BB01"
+],
+"formula": "C40H56",
+"parent_cid": 5280489,
+"title": "Beta-Carotene"
+},
+"5280723": {
+"atc": [
+"C01EA01",
+"G04BE01"
+],
+"formula": "C20H34O5",
+"parent_cid": 5280723,
+"title": "Alprostadil"
+},
+"5280795": {
+"atc": [
+"A11CC05"
+],
+"formula": "C27H44O",
+"parent_cid": 5280795,
+"title": "Vitamin D3"
+},
+"5280805": {
+"atc": [
+"C05CA01"
+],
+"formula": "C27H30O16",
+"parent_cid": 5280805,
+"title": "Rutin"
+},
+"5280933": {
+"atc": [
+"D11AX02"
+],
+"formula": "C18H30O2",
+"parent_cid": 5280933,
+"title": "Gamma-Linolenic acid"
+},
+"5280965": {
+"atc": [
+"A01AB04",
+"A07AA07",
+"G01AA03",
+"J02AA01"
+],
+"formula": "C47H73NO17",
+"parent_cid": 5280965,
+"title": "Amphotericin B"
+},
+"5280980": {
+"atc": [],
+"formula": "C8H9NO5",
+"parent_cid": 5280980,
+"title": "Clavulanic Acid"
+},
+"5281004": {
+"atc": [
+"A07EA06",
+"D07AC09",
+"R01AD05",
+"R03BA02"
+],
+"formula": "C25H34O6",
+"parent_cid": 5281004,
+"title": "Budesonide"
+},
+"5281033": {
+"atc": [],
+"formula": "C34H30N2O6S",
+"parent_cid": null,
+"title": "Pyrantel Pamoate"
+},
+"5281037": {
+"atc": [
+"C09CA02"
+],
+"formula": "C23H24N2O4S",
+"parent_cid": 5281037,
+"title": "Eprosartan"
+},
+"5281040": {
+"atc": [
+"R03DC03"
+],
+"formula": "C35H36ClNO3S",
+"parent_cid": 5281040,
+"title": "Montelukast"
+},
+"5281071": {
+"atc": [
+"R01AC08",
+"S01GX09"
+],
+"formula": "C21H23NO3",
+"parent_cid": 5281071,
+"title": "Olopatadine"
+},
+"5281075": {
+"atc": [
+"G02AD04"
+],
+"formula": "C21H36O5",
+"parent_cid": 5281075,
+"title": "Carboprost"
+},
+"5281078": {
+"atc": [],
+"formula": "C23H31NO7",
+"parent_cid": 5281078,
+"title": "Mycophenolate Mofetil"
+},
+"5281081": {
+"atc": [
+"N04BX02"
+],
+"formula": "C14H15N3O5",
+"parent_cid": 5281081,
+"title": "Entacapone"
+},
+"5281224": {
+"atc": [],
+"formula": "C40H52O4",
+"parent_cid": 5281224,
+"title": "Astaxanthin"
+},
+"5281613": {
+"atc": [
+"C05CA03"
+],
+"formula": "C28H32O15",
+"parent_cid": 5281613,
+"title": "Diosmin"
+},
+"5281915": {
+"atc": [
+"C01EB09"
+],
+"formula": "C59H90O4",
+"parent_cid": 5281915,
+"title": "Coenzyme Q10"
+},
+"5282136": {
+"atc": [
+"A02BA08"
+],
+"formula": "C22H29N3O4S",
+"parent_cid": 5282136,
+"title": "Lafutidine"
+},
+"5282138": {
+"atc": [
+"C08CA14"
+],
+"formula": "C27H28N2O7",
+"parent_cid": 5282138,
+"title": "Cilnidipine"
+},
+"5282181": {
+"atc": [
+"A11CC03"
+],
+"formula": "C27H44O2",
+"parent_cid": 5282181,
+"title": "Alfacalcidol"
+},
+"5282219": {
+"atc": [],
+"formula": "C27H30O6",
+"parent_cid": 5282219,
+"title": "Sofalcone"
+},
+"5282226": {
+"atc": [
+"S01EE04"
+],
+"formula": "C26H35F3O6",
+"parent_cid": 5282226,
+"title": "Travoprost"
+},
+"5282242": {
+"atc": [
+"J01DD14"
+],
+"formula": "C15H14N4O6S2",
+"parent_cid": 5282242,
+"title": "Ceftibuten"
+},
+"5282338": {
+"atc": [
+"A03FA10"
+],
+"formula": "C21H30N4O5S",
+"parent_cid": 5282338,
+"title": "Acotiamide"
+},
+"5282379": {
+"atc": [
+"D10AD04",
+"D10BA01"
+],
+"formula": "C20H28O2",
+"parent_cid": 5282379,
+"title": "Isotretinoin"
+},
+"5282381": {
+"atc": [
+"A02BB01",
+"G02AD06"
+],
+"formula": "C22H38O5",
+"parent_cid": 5282381,
+"title": "Misoprostol"
+},
+"5282440": {
+"atc": [],
+"formula": "C13H12N2O2",
+"parent_cid": 5282440,
+"title": "Ozagrel"
+},
+"5282443": {
+"atc": [
+"R06AX07"
+],
+"formula": "C19H22N2",
+"parent_cid": 5282443,
+"title": "Triprolidine"
+},
+"5282448": {
+"atc": [
+"B01AX05"
+],
+"formula": "C31H53N3O49S8",
+"parent_cid": 5282448,
+"title": "Heparin Pentasaccharide"
+},
+"5282452": {
+"atc": [
+"C10AA08"
+],
+"formula": "C25H24FNO4",
+"parent_cid": 5282452,
+"title": "Pitavastatin"
+},
+"5282593": {
+"atc": [],
+"formula": "C16H21NO3",
+"parent_cid": 5282593,
+"title": "Npc13206"
+},
+"5282847": {
+"atc": [],
+"formula": "C20H30O2",
+"parent_cid": 5282847,
+"title": "Eicosapentaenoic Acid"
+},
+"5283734": {
+"atc": [
+"D05AX04"
+],
+"formula": "C27H44O3",
+"parent_cid": 5283734,
+"title": "Tacalcitol"
+},
+"5284359": {
+"atc": [
+"A12AA07",
+"B05XA07",
+"G04BA03"
+],
+"formula": "CaCl2",
+"parent_cid": null,
+"title": "Calcium Chloride"
+},
+"5284371": {
+"atc": [
+"R05DA04"
+],
+"formula": "C18H21NO3",
+"parent_cid": 5284371,
+"title": "Codeine"
+},
+"5284373": {
+"atc": [
+"L04AD01",
+"S01XA18"
+],
+"formula": "C62H111N11O12",
+"parent_cid": 5284373,
+"title": "Cyclosporin A"
+},
+"5284447": {
+"atc": [
+"A01AB10",
+"A07AA03",
+"D01AA02",
+"G01AA02",
+"S01AA10"
+],
+"formula": "C33H47NO13",
+"parent_cid": 5284447,
+"title": "Natamycin"
+},
+"5284513": {
+"atc": [
+"D05BB02"
+],
+"formula": "C21H26O3",
+"parent_cid": 5284513,
+"title": "Acitretin"
+},
+"5284514": {
+"atc": [
+"R06AX18"
+],
+"formula": "C22H24N2O2",
+"parent_cid": 5284514,
+"title": "Acrivastine"
+},
+"5284537": {
+"atc": [
+"G03HA01"
+],
+"formula": "C22H27ClO3",
+"parent_cid": 5284537,
+"title": "Cyproterone"
+},
+"5284549": {
+"atc": [
+"S01EC03"
+],
+"formula": "C10H16N2O4S3",
+"parent_cid": 5284549,
+"title": "Dorzolamide"
+},
+"5284550": {
+"atc": [
+"N06AA16"
+],
+"formula": "C19H21NS",
+"parent_cid": 5284550,
+"title": "Dosulepin"
+},
+"5284566": {
+"atc": [],
+"formula": "C18H24N4O",
+"parent_cid": 5284566,
+"title": "Granisetron (JAN/USAN/INN)"
+},
+"5284583": {
+"atc": [
+"N03AX14"
+],
+"formula": "C8H14N2O2",
+"parent_cid": 5284583,
+"title": "Levetiracetam"
+},
+"5284596": {
+"atc": [
+"A06AH04",
+"V03AB15"
+],
+"formula": "C19H21NO4",
+"parent_cid": 5284596,
+"title": "Naloxone"
+},
+"5284607": {
+"atc": [
+"B02BA01"
+],
+"formula": "C31H46O2",
+"parent_cid": 5284607,
+"title": "Phylloquinone"
+},
+"5284616": {
+"atc": [
+"L01EG04",
+"L04AH01",
+"S01XA23"
+],
+"formula": "C51H79NO13",
+"parent_cid": 5284616,
+"title": "Sirolimus"
+},
+"5284627": {
+"atc": [
+"N03AX11"
+],
+"formula": "C12H21NO8S",
+"parent_cid": 5284627,
+"title": "Topiramate"
+},
+"5284632": {
+"atc": [
+"G04BD09"
+],
+"formula": "C25H30NO3+",
+"parent_cid": 5284632,
+"title": "Trospium"
+},
+"5288320": {
+"atc": [],
+"formula": "C13H8N6",
+"parent_cid": 5288320,
+"title": "Topiroxostat"
+},
+"5288783": {
+"atc": [
+"D05AX02"
+],
+"formula": "C27H40O3",
+"parent_cid": 5288783,
+"title": "Calcipotriol"
+},
+"5288826": {
+"atc": [
+"N02AA01"
+],
+"formula": "C17H19NO3",
+"parent_cid": 5288826,
+"title": "Morphine"
+},
+"5291": {
+"atc": [
+"L01EA01"
+],
+"formula": "C29H31N7O",
+"parent_cid": 5291,
+"title": "Imatinib"
+},
+"52919": {
+"atc": [],
+"formula": "C31H41ClFNO3",
+"parent_cid": 52919,
+"title": "Haloperidol Decanoate"
+},
+"5310966": {
+"atc": [
+"N07BA03",
+"S01XA28"
+],
+"formula": "C13H13N3",
+"parent_cid": 5310966,
+"title": "Varenicline"
+},
+"5311010": {
+"atc": [
+"G02CX01"
+],
+"formula": "C43H67N11O12S2",
+"parent_cid": 5311010,
+"title": "Atosiban"
+},
+"5311027": {
+"atc": [
+"S01EE03"
+],
+"formula": "C25H37NO4",
+"parent_cid": 5311027,
+"title": "Bimatoprost"
+},
+"5311051": {
+"atc": [
+"D07AD01",
+"S01BA17"
+],
+"formula": "C22H28ClFO4",
+"parent_cid": 5311051,
+"title": "Clobetasol"
+},
+"5311065": {
+"atc": [
+"H01BA02"
+],
+"formula": "C46H64N14O12S2",
+"parent_cid": 5311065,
+"title": "Desmopressin"
+},
+"5311066": {
+"atc": [
+"D07AB08",
+"S01BA11"
+],
+"formula": "C24H32O6",
+"parent_cid": 5311066,
+"title": "Desonide"
+},
+"5311067": {
+"atc": [
+"D07AC03",
+"D07XC02"
+],
+"formula": "C22H29FO4",
+"parent_cid": 5311067,
+"title": "Desoximetasone"
+},
+"5311068": {
+"atc": [
+"N05CM18"
+],
+"formula": "C13H16N2",
+"parent_cid": 5311068,
+"title": "Dexmedetomidine"
+},
+"5311128": {
+"atc": [
+"L02AE03"
+],
+"formula": "C59H84N18O14",
+"parent_cid": 5311128,
+"title": "Goserelin"
+},
+"5311167": {
+"atc": [
+"D07AC21"
+],
+"formula": "C22H27ClF2O4",
+"parent_cid": 5311167,
+"title": "Halobetasol"
+},
+"5311217": {
+"atc": [
+"C08CA09"
+],
+"formula": "C26H33NO6",
+"parent_cid": 5311217,
+"title": "Lacidipine"
+},
+"5311221": {
+"atc": [
+"S01EE01"
+],
+"formula": "C26H40O5",
+"parent_cid": 5311221,
+"title": "Latanoprost"
+},
+"5311266": {
+"atc": [],
+"formula": "Mg2O8Si3",
+"parent_cid": null,
+"title": "Magnesium Trisilicate"
+},
+"5311304": {
+"atc": [
+"N02AF02"
+],
+"formula": "C21H27NO4",
+"parent_cid": 5311304,
+"title": "Nalbuphine"
+},
+"5311309": {
+"atc": [
+"A10BX03"
+],
+"formula": "C19H27NO3",
+"parent_cid": 5311309,
+"title": "Nateglinide"
+},
+"5311356": {
+"atc": [
+"R05DA08"
+],
+"formula": "C23H30N2O4",
+"parent_cid": 5311356,
+"title": "Pholcodine"
+},
+"5311497": {
+"atc": [
+"L01CA04"
+],
+"formula": "C45H54N4O8",
+"parent_cid": 5311497,
+"title": "Vinorelbine"
+},
+"5311507": {
+"atc": [
+"N05AF05"
+],
+"formula": "C22H25ClN2OS",
+"parent_cid": 5311507,
+"title": "Zuclopenthixol"
+},
+"5312125": {
+"atc": [
+"G04CA04"
+],
+"formula": "C25H32F3N3O4",
+"parent_cid": 5312125,
+"title": "Silodosin"
+},
+"5313188": {
+"atc": [],
+"formula": "C42H81NO8P+",
+"parent_cid": 5313188,
+"title": "2-[[(2R)-3-hexadecanoyloxy-2-[(9E,12E)-octadeca-9,12-dienoyl]oxypropoxy]-hydroxyphosphoryl]oxyethyl-trimethylazanium"
+},
+"5314": {
+"atc": [
+"M03AB01"
+],
+"formula": "C14H30N2O4+2",
+"parent_cid": 5314,
+"title": "Succinylcholine"
+},
+"5320": {
+"atc": [
+"D10AF06",
+"S01AB04"
+],
+"formula": "C8H10N2O3S",
+"parent_cid": 5320,
+"title": "Sulfacetamide"
+},
+"53232": {
+"atc": [
+"C10AA02"
+],
+"formula": "C24H36O5",
+"parent_cid": 53232,
+"title": "Lovastatin"
+},
+"5323714": {
+"atc": [
+"G01AX06"
+],
+"formula": "C8H7N3O5",
+"parent_cid": 5323714,
+"title": "Furazolidone"
+},
+"5324346": {
+"atc": [
+"N06AB08"
+],
+"formula": "C15H21F3N2O2",
+"parent_cid": 5324346,
+"title": "Fluvoxamine"
+},
+"53276": {
+"atc": [
+"N02BG07"
+],
+"formula": "C15H17FN4O2",
+"parent_cid": 53276,
+"title": "Flupirtine"
+},
+"5328940": {
+"atc": [
+"L01EA04"
+],
+"formula": "C26H29Cl2N5O3",
+"parent_cid": 5328940,
+"title": "Bosutinib"
+},
+"5329": {
+"atc": [
+"J01EC01"
+],
+"formula": "C10H11N3O3S",
+"parent_cid": 5329,
+"title": "Sulfamethoxazole"
+},
+"5329102": {
+"atc": [
+"L01EX01"
+],
+"formula": "C22H27FN4O2",
+"parent_cid": 5329102,
+"title": "Sunitinib"
+},
+"5330286": {
+"atc": [
+"L01EF01"
+],
+"formula": "C24H29N7O2",
+"parent_cid": 5330286,
+"title": "Palbociclib"
+},
+"5339": {
+"atc": [],
+"formula": "C18H14N4O5S",
+"parent_cid": 5339,
+"title": "Sulfasalazine"
+},
+"5353853": {
+"atc": [
+"D01AC11",
+"G01AF17"
+],
+"formula": "C18H13Cl4N3O",
+"parent_cid": 5353853,
+"title": "Oxiconazole"
+},
+"5355": {
+"atc": [
+"N05AL01"
+],
+"formula": "C15H23N3O4S",
+"parent_cid": 5355,
+"title": "Sulpiride"
+},
+"5355130": {
+"atc": [
+"D02BA02"
+],
+"formula": "C18H26O3",
+"parent_cid": 5355130,
+"title": "Octinoxate"
+},
+"5358": {
+"atc": [
+"N02CC01"
+],
+"formula": "C14H21N3O2S",
+"parent_cid": 5358,
+"title": "Sumatriptan"
+},
+"5359271": {
+"atc": [
+"R05DA01",
+"S01XA06"
+],
+"formula": "C19H23NO3",
+"parent_cid": 5359271,
+"title": "Ethylmorphine"
+},
+"5360373": {
+"atc": [
+"L01DC01"
+],
+"formula": "C55H84N17O21S3+",
+"parent_cid": 5360373,
+"title": "Bleomycin"
+},
+"5360515": {
+"atc": [
+"N07BB04"
+],
+"formula": "C20H23NO4",
+"parent_cid": 5360515,
+"title": "Naltrexone"
+},
+"5360696": {
+"atc": [
+"R05DA09"
+],
+"formula": "C18H25NO",
+"parent_cid": 5360696,
+"title": "Dextromethorphan"
+},
+"5361092": {
+"atc": [
+"N02AF01"
+],
+"formula": "C21H29NO2",
+"parent_cid": 5361092,
+"title": "Butorphanol"
+},
+"5362065": {
+"atc": [
+"J01DD08"
+],
+"formula": "C16H15N5O7S2",
+"parent_cid": 5362065,
+"title": "Cefixime"
+},
+"5362119": {
+"atc": [
+"C09AA03"
+],
+"formula": "C21H31N3O5",
+"parent_cid": 5362119,
+"title": "Lisinopril"
+},
+"5362124": {
+"atc": [
+"C09AA07"
+],
+"formula": "C24H28N2O5",
+"parent_cid": 5362124,
+"title": "Benazepril"
+},
+"5362129": {
+"atc": [
+"C09AA05"
+],
+"formula": "C23H32N2O5",
+"parent_cid": 5362129,
+"title": "Ramipril"
+},
+"5362440": {
+"atc": [
+"J05AE02"
+],
+"formula": "C36H47N5O4",
+"parent_cid": 5362440,
+"title": "Indinavir"
+},
+"5362485": {
+"atc": [],
+"formula": "Cl2Sr",
+"parent_cid": null,
+"title": "Strontium Chloride"
+},
+"5362487": {
+"atc": [
+"D10AB02"
+],
+"formula": "S",
+"parent_cid": null,
+"title": "Sulfur"
+},
+"53627486": {
+"atc": [],
+"formula": "C23H27F3N2OS",
+"parent_cid": 53627486,
+"title": "Flupenthixol"
+},
+"5379": {
+"atc": [
+"J01MA16",
+"S01AE06"
+],
+"formula": "C19H22FN3O4",
+"parent_cid": 5379,
+"title": "Gatifloxacin"
+},
+"5381": {
+"atc": [
+"D05AX05"
+],
+"formula": "C21H21NO2S",
+"parent_cid": 5381,
+"title": "Tazarotene"
+},
+"5386": {
+"atc": [
+"L01BC03"
+],
+"formula": "C8H9FN2O3",
+"parent_cid": 5386,
+"title": "Tegafur"
+},
+"5388962": {
+"atc": [
+"C09AA02"
+],
+"formula": "C20H28N2O5",
+"parent_cid": 5388962,
+"title": "Enalapril"
+},
+"5394": {
+"atc": [
+"L01AX03"
+],
+"formula": "C6H6N6O2",
+"parent_cid": 5394,
+"title": "Temozolomide"
+},
+"5401": {
+"atc": [
+"G04CA03"
+],
+"formula": "C19H25N5O4",
+"parent_cid": 5401,
+"title": "Terazosin"
+},
+"5403": {
+"atc": [
+"R03AC03",
+"R03CC03"
+],
+"formula": "C12H19NO3",
+"parent_cid": 5403,
+"title": "Terbutaline"
+},
+"5405": {
+"atc": [
+"R06AX12"
+],
+"formula": "C32H41NO2",
+"parent_cid": 5405,
+"title": "Terfenadine"
+},
+"5411": {
+"atc": [
+"C05AD02",
+"D04AB06",
+"N01BA03",
+"S01HA03"
+],
+"formula": "C15H24N2O2",
+"parent_cid": 5411,
+"title": "Tetracaine"
+},
+"5419": {
+"atc": [
+"R01AA06",
+"R01AB03",
+"S01GA02"
+],
+"formula": "C13H16N2",
+"parent_cid": 5419,
+"title": "(+-)-Tetrahydrozoline"
+},
+"5426": {
+"atc": [
+"L04AX02"
+],
+"formula": "C13H10N2O4",
+"parent_cid": 5426,
+"title": "Thalidomide"
+},
+"54260": {
+"atc": [
+"D01AE16"
+],
+"formula": "C21H35NO",
+"parent_cid": 54260,
+"title": "Amorolfine"
+},
+"54454": {
+"atc": [
+"C10AA01"
+],
+"formula": "C25H38O5",
+"parent_cid": 54454,
+"title": "Simvastatin"
+},
+"5447130": {
+"atc": [
+"B05CA03",
+"D08AF01",
+"D09AA03",
+"P01CC02",
+"S01AX04",
+"S02AA02"
+],
+"formula": "C6H6N4O4",
+"parent_cid": 5447130,
+"title": "Nitrofurazone"
+},
+"5452": {
+"atc": [
+"N05AC02"
+],
+"formula": "C21H26N2S2",
+"parent_cid": 5452,
+"title": "Thioridazine"
+},
+"5453": {
+"atc": [
+"L01AC01"
+],
+"formula": "C6H12N3PS",
+"parent_cid": 5453,
+"title": "Thiotepa"
+},
+"54585": {
+"atc": [],
+"formula": "C17H15N3O6",
+"parent_cid": 54585,
+"title": "5-((4-((2-Carboxyethyl)carbamoyl)phenyl)diazenyl)-2-hydroxybenzoic acid"
+},
+"5460341": {
+"atc": [],
+"formula": "Ca",
+"parent_cid": null,
+"title": "Calcium"
+},
+"5462224": {
+"atc": [],
+"formula": "Mg",
+"parent_cid": null,
+"title": "Magnesium"
+},
+"5462310": {
+"atc": [],
+"formula": "C",
+"parent_cid": 5462310,
+"title": "Carbon"
+},
+"5462501": {
+"atc": [],
+"formula": "C18H24N2O5",
+"parent_cid": 5462501,
+"title": "Enalaprilat"
+},
+"5464025": {
+"atc": [],
+"formula": "C18H26BrNO",
+"parent_cid": 5360696,
+"title": "Dextromethorphan Hydrobromide"
+},
+"5464343": {
+"atc": [
+"C09AA16"
+],
+"formula": "C20H27N3O6",
+"parent_cid": 5464343,
+"title": "Imidapril"
+},
+"5467": {
+"atc": [
+"N05AL03"
+],
+"formula": "C15H24N2O4S",
+"parent_cid": 5467,
+"title": "Tiapride"
+},
+"54670067": {
+"atc": [
+"A11GA01",
+"G01AD03",
+"S01XA15"
+],
+"formula": "C6H8O6",
+"parent_cid": 54670067,
+"title": "L-Ascorbic Acid"
+},
+"54671008": {
+"atc": [
+"J05AJ01"
+],
+"formula": "C20H21FN6O5",
+"parent_cid": 54671008,
+"title": "Raltegravir"
+},
+"54671203": {
+"atc": [],
+"formula": "C22H24N2O8",
+"parent_cid": 54671203,
+"title": "4-(Dimethylamino)-1,5,10,11,12a-pentahydroxy-6-methyl-3,12-dioxo-3,4,4a,5,5a,6,12,12a-octahydrotetracene-2-carboximidic acid"
+},
+"54674461": {
+"atc": [
+"C01DX22"
+],
+"formula": "C19H16F2N8O2",
+"parent_cid": 54674461,
+"title": "Vericiguat"
+},
+"54675776": {
+"atc": [],
+"formula": "C22H24N2O8",
+"parent_cid": 54675776,
+"title": "Tetracycline"
+},
+"54675779": {
+"atc": [],
+"formula": "C22H24N2O9",
+"parent_cid": 54675779,
+"title": "Terramycin"
+},
+"54675783": {
+"atc": [],
+"formula": "C23H27N3O7",
+"parent_cid": 54675783,
+"title": "Minocycline"
+},
+"54676228": {
+"atc": [
+"M01AC01",
+"M02AA07",
+"S01BC06"
+],
+"formula": "C15H13N3O4S",
+"parent_cid": 54676228,
+"title": "Piroxicam"
+},
+"54676537": {
+"atc": [
+"B01AA07"
+],
+"formula": "C19H15NO6",
+"parent_cid": 54676537,
+"title": "Acenocoumarol"
+},
+"54677470": {
+"atc": [
+"M01AC06"
+],
+"formula": "C14H13N3O4S2",
+"parent_cid": 54677470,
+"title": "Meloxicam"
+},
+"54677971": {
+"atc": [
+"M01AC02"
+],
+"formula": "C13H11N3O4S2",
+"parent_cid": 54677971,
+"title": "Tenoxicam"
+},
+"54678486": {
+"atc": [
+"B01AA03"
+],
+"formula": "C19H16O4",
+"parent_cid": 54678486,
+"title": "Warfarin"
+},
+"54679224": {
+"atc": [],
+"formula": "C5H4ClNO2",
+"parent_cid": 54679224,
+"title": "Gimeracil"
+},
+"54680690": {
+"atc": [],
+"formula": "C21H21ClN2O8",
+"parent_cid": 54680690,
+"title": "Demeclocycline"
+},
+"54684141": {
+"atc": [
+"L04AK02"
+],
+"formula": "C12H9F3N2O2",
+"parent_cid": 54684141,
+"title": "Teriflunomide"
+},
+"54686350": {
+"atc": [
+"N02BA03"
+],
+"formula": "C12H19NO4",
+"parent_cid": null,
+"title": "Choline Salicylate"
+},
+"54686904": {
+"atc": [],
+"formula": "C29H39N5O8",
+"parent_cid": 54686904,
+"title": "Tigecycline"
+},
+"54687": {
+"atc": [
+"C10AA03"
+],
+"formula": "C23H36O7",
+"parent_cid": 54687,
+"title": "Pravastatin"
+},
+"54690031": {
+"atc": [
+"M01AC05"
+],
+"formula": "C13H10ClN3O4S2",
+"parent_cid": 54690031,
+"title": "Lornoxicam"
+},
+"54707177": {
+"atc": [],
+"formula": "C29H38N4O10",
+"parent_cid": 54707177,
+"title": "Lymecycline"
+},
+"5472": {
+"atc": [
+"B01AC05"
+],
+"formula": "C14H14ClNS",
+"parent_cid": 5472,
+"title": "Ticlopidine"
+},
+"54726191": {
+"atc": [
+"J05AJ03"
+],
+"formula": "C20H19F2N3O5",
+"parent_cid": 54726191,
+"title": "Dolutegravir"
+},
+"54740489": {
+"atc": [],
+"formula": "C12H14CaO12",
+"parent_cid": 54670067,
+"title": "Calcium Ascorbate"
+},
+"54746": {
+"atc": [
+"G02CB03",
+"N04BC06"
+],
+"formula": "C26H37N5O2",
+"parent_cid": 54746,
+"title": "Cabergoline"
+},
+"54766": {
+"atc": [
+"R03CC12"
+],
+"formula": "C18H29N3O5",
+"parent_cid": 54766,
+"title": "Bambuterol"
+},
+"5479": {
+"atc": [
+"G01AF21",
+"J01XD02",
+"P01AB02"
+],
+"formula": "C8H13N3O4S",
+"parent_cid": 5479,
+"title": "Tinidazole"
+},
+"5479529": {
+"atc": [
+"J01DC02",
+"S01AA27"
+],
+"formula": "C16H16N4O8S",
+"parent_cid": 5479529,
+"title": "Cefuroxime"
+},
+"5479530": {
+"atc": [
+"J01DD04"
+],
+"formula": "C18H18N8O7S3",
+"parent_cid": 5479530,
+"title": "Ceftriaxone"
+},
+"5479537": {
+"atc": [
+"J01DE01"
+],
+"formula": "C19H24N6O5S2",
+"parent_cid": 5491295,
+"title": "Cefepime"
+},
+"5479539": {
+"atc": [
+"J01DE02"
+],
+"formula": "C22H22N6O5S2",
+"parent_cid": 6334768,
+"title": "Cefpirome"
+},
+"5481173": {
+"atc": [
+"J01DD02"
+],
+"formula": "C22H22N6O7S2",
+"parent_cid": 6321415,
+"title": "Ceftazidime"
+},
+"5481350": {
+"atc": [
+"J05AF07"
+],
+"formula": "C19H30N5O10P",
+"parent_cid": 5481350,
+"title": "Tenofovir Disoproxil"
+},
+"5482": {
+"atc": [
+"D01AC07",
+"G01AF08"
+],
+"formula": "C16H13Cl3N2OS",
+"parent_cid": 5482,
+"title": "Tioconazole"
+},
+"54841": {
+"atc": [
+"N06BA09"
+],
+"formula": "C17H21NO",
+"parent_cid": 54841,
+"title": "Atomoxetine"
+},
+"5486699": {
+"atc": [
+"C05CA04"
+],
+"formula": "C33H42O19",
+"parent_cid": 5486699,
+"title": "Troxerutin"
+},
+"5486971": {
+"atc": [
+"N02BF02"
+],
+"formula": "C8H17NO2",
+"parent_cid": 5486971,
+"title": "Pregabalin"
+},
+"5487": {
+"atc": [
+"M03BX02"
+],
+"formula": "C9H8ClN5S",
+"parent_cid": 5487,
+"title": "Tizanidine"
+},
+"5487427": {
+"atc": [],
+"formula": "C19H22NO4S2+",
+"parent_cid": 5487427,
+"title": "(3H)tiotropium"
+},
+"5487888": {
+"atc": [
+"J01DD10"
+],
+"formula": "C14H15N5O5S2",
+"parent_cid": 5487888,
+"title": "Cefetamet"
+},
+"5489012": {
+"atc": [],
+"formula": "C19H24ClNO3",
+"parent_cid": 5489013,
+"title": "1-Propanone, 3-(((1S,2R)-2-hydroxy-1-methyl-2-phenylethyl)amino)-1-(3-methoxyphenyl)-, hydrochloride (1:1)"
+},
+"5489013": {
+"atc": [
+"C01DX03"
+],
+"formula": "C19H23NO3",
+"parent_cid": 5489013,
+"title": "(-)-Oxyfedrine"
+},
+"54892": {
+"atc": [
+"C09AA06"
+],
+"formula": "C25H30N2O5",
+"parent_cid": 54892,
+"title": "Quinapril"
+},
+"5491295": {
+"atc": [],
+"formula": "C19H25N6O5S2+",
+"parent_cid": 5491295,
+"title": "Cefepime(1+)"
+},
+"5493444": {
+"atc": [
+"C09XA02"
+],
+"formula": "C30H53N3O6",
+"parent_cid": 5493444,
+"title": "Aliskiren"
+},
+"5502": {
+"atc": [
+"N05BA23"
+],
+"formula": "C22H26N2O4",
+"parent_cid": 5502,
+"title": "Tofisopam"
+},
+"5505": {
+"atc": [
+"A10BB03",
+"V04CA01"
+],
+"formula": "C12H18N2O3S",
+"parent_cid": 5505,
+"title": "Tolbutamide"
+},
+"5509": {
+"atc": [
+"M01AB03",
+"M02AA21"
+],
+"formula": "C15H15NO3",
+"parent_cid": 5509,
+"title": "Tolmetin"
+},
+"5510": {
+"atc": [
+"D01AE18"
+],
+"formula": "C19H17NOS",
+"parent_cid": 5510,
+"title": "Tolnaftate"
+},
+"5511": {
+"atc": [
+"M02AX06",
+"M03BX04"
+],
+"formula": "C16H23NO",
+"parent_cid": 5511,
+"title": "Tolperisone"
+},
+"55245": {
+"atc": [
+"G03XB01"
+],
+"formula": "C29H35NO2",
+"parent_cid": 55245,
+"title": "Mifepristone"
+},
+"5526": {
+"atc": [],
+"formula": "C8H15NO2",
+"parent_cid": 5526,
+"title": "4-(Aminomethyl)cyclohexanecarboxylic acid"
+},
+"55283": {
+"atc": [
+"J02AC02"
+],
+"formula": "C35H38Cl2N8O4",
+"parent_cid": 55283,
+"title": "Itraconazole"
+},
+"5530": {
+"atc": [
+"N06AF04"
+],
+"formula": "C9H11N",
+"parent_cid": 5530,
+"title": "Tranylcypromine"
+},
+"5533": {
+"atc": [
+"N06AX05"
+],
+"formula": "C19H22ClN5O",
+"parent_cid": 5533,
+"title": "Trazodone"
+},
+"5546": {
+"atc": [
+"C03DB02"
+],
+"formula": "C12H11N7",
+"parent_cid": 5546,
+"title": "Triamterene"
+},
+"5563": {
+"atc": [
+"N05CM07"
+],
+"formula": "C2H4Cl3O4P",
+"parent_cid": 5563,
+"title": "Triclofos"
+},
+"5564": {
+"atc": [
+"D08AE04",
+"D09AA06"
+],
+"formula": "C12H7Cl3O2",
+"parent_cid": 5564,
+"title": "Triclosan"
+},
+"5565": {
+"atc": [
+"A16AX12"
+],
+"formula": "C6H18N4",
+"parent_cid": 5565,
+"title": "Triethylenetetramine"
+},
+"5566": {
+"atc": [
+"N05AB06"
+],
+"formula": "C21H24F3N3S",
+"parent_cid": 5566,
+"title": "Trifluoperazine"
+},
+"5572": {
+"atc": [
+"N04AA01"
+],
+"formula": "C20H31NO",
+"parent_cid": 5572,
+"title": "Trihexyphenidyl"
+},
+"5573": {
+"atc": [
+"A03AA05"
+],
+"formula": "C22H29NO5",
+"parent_cid": 5573,
+"title": "Trimebutine"
+},
+"5578": {
+"atc": [
+"J01EA01"
+],
+"formula": "C14H18N4O3",
+"parent_cid": 5578,
+"title": "Trimethoprim"
+},
+"5584": {
+"atc": [
+"N06AA06"
+],
+"formula": "C20H26N2",
+"parent_cid": 5584,
+"title": "Trimipramine"
+},
+"5593": {
+"atc": [
+"S01FA06"
+],
+"formula": "C17H20N2O2",
+"parent_cid": 5593,
+"title": "Tropicamide"
+},
+"5597": {
+"atc": [
+"A02BX11"
+],
+"formula": "C15H22N2O4",
+"parent_cid": 5597,
+"title": "Troxipide"
+},
+"5606": {
+"atc": [
+"R03AC11",
+"R03CC11"
+],
+"formula": "C12H18ClNO",
+"parent_cid": 5606,
+"title": "Tulobuterol"
+},
+"56339": {
+"atc": [
+"N03AB05"
+],
+"formula": "C16H15N2O6P",
+"parent_cid": 56339,
+"title": "Fosphenytoin"
+},
+"564": {
+"atc": [
+"B02AA01"
+],
+"formula": "C6H13NO2",
+"parent_cid": 564,
+"title": "6-Aminohexanoic Acid"
+},
+"5648": {
+"atc": [
+"A03AX14"
+],
+"formula": "C19H32NO2+",
+"parent_cid": 5648,
+"title": "Valethamate"
+},
+"5656": {
+"atc": [
+"N06AX16"
+],
+"formula": "C17H27NO2",
+"parent_cid": 5656,
+"title": "Venlafaxine"
+},
+"56649450": {
+"atc": [
+"L01EM03"
+],
+"formula": "C19H22F3N5O2S",
+"parent_cid": 56649450,
+"title": "Alpelisib"
+},
+"5665": {
+"atc": [
+"N03AG04"
+],
+"formula": "C6H11NO2",
+"parent_cid": 5665,
+"title": "Vigabatrin"
+},
+"56843331": {
+"atc": [
+"A10BJ06"
+],
+"formula": "C187H291N45O59",
+"parent_cid": 56843331,
+"title": "Semaglutide"
+},
+"56944144": {
+"atc": [
+"N05CJ02"
+],
+"formula": "C22H20F2N4O2",
+"parent_cid": 56944144,
+"title": "Lemborexant"
+},
+"56959": {
+"atc": [
+"C01EB18"
+],
+"formula": "C24H33N3O4",
+"parent_cid": 56959,
+"title": "Ranolazine"
+},
+"5702160": {
+"atc": [
+"A02BA03"
+],
+"formula": "C8H15N7O2S3",
+"parent_cid": 5702160,
+"title": "Famotidine"
+},
+"5702198": {
+"atc": [],
+"formula": "Cl2H6N2Pt",
+"parent_cid": null,
+"title": "azane;dichloroplatinum"
+},
+"5709": {
+"atc": [
+"R01AA07",
+"R01AB06",
+"S01GA03"
+],
+"formula": "C16H24N2",
+"parent_cid": 5709,
+"title": "Xylometazoline"
+},
+"5717": {
+"atc": [
+"R03DC01"
+],
+"formula": "C31H33N3O6S",
+"parent_cid": 5717,
+"title": "Zafirlukast"
+},
+"5719": {
+"atc": [
+"N05CF03"
+],
+"formula": "C17H15N5O",
+"parent_cid": 5719,
+"title": "Zaleplon"
+},
+"5720": {
+"atc": [],
+"formula": "C17H14O3S",
+"parent_cid": 5720,
+"title": "Zaltoprofen"
+},
+"5727": {
+"atc": [
+"B05XA12"
+],
+"formula": "Cl2Zn",
+"parent_cid": null,
+"title": "Zinc Chloride"
+},
+"5732": {
+"atc": [
+"N05CF02"
+],
+"formula": "C19H21N3O",
+"parent_cid": 5732,
+"title": "Zolpidem"
+},
+"5734": {
+"atc": [
+"N03AX15"
+],
+"formula": "C8H8N2O3S",
+"parent_cid": 5734,
+"title": "Zonisamide"
+},
+"57349413": {
+"atc": [],
+"formula": "C18H36N2O12",
+"parent_cid": null,
+"title": "Levocarnitine tartrate"
+},
+"5735": {
+"atc": [
+"N05CF01"
+],
+"formula": "C17H17ClN6O3",
+"parent_cid": 5735,
+"title": "Zopiclone"
+},
+"5736": {
+"atc": [
+"N05AX11"
+],
+"formula": "C18H18ClNOS",
+"parent_cid": 5736,
+"title": "Zotepine"
+},
+"57363": {
+"atc": [
+"D11AX10",
+"G04CB01"
+],
+"formula": "C23H36N2O2",
+"parent_cid": 57363,
+"title": "Finasteride"
+},
+"57379345": {
+"atc": [
+"L01ED02"
+],
+"formula": "C28H36ClN5O3S",
+"parent_cid": 57379345,
+"title": "Ceritinib"
+},
+"5742673": {
+"atc": [
+"J01DD01"
+],
+"formula": "C16H17N5O7S2",
+"parent_cid": 5742673,
+"title": "Cefotaxime"
+},
+"5742832": {
+"atc": [
+"J01DF01"
+],
+"formula": "C13H17N5O8S2",
+"parent_cid": 5742832,
+"title": "Aztreonam"
+},
+"5743": {
+"atc": [
+"A01AC02",
+"C05AA09",
+"D07AB19",
+"D07XB05",
+"D10AA03",
+"H02AB02",
+"R01AD03",
+"S01BA01",
+"S01CB01",
+"S02BA06",
+"S03BA01"
+],
+"formula": "C22H29FO5",
+"parent_cid": 5743,
+"title": "Dexamethasone"
+},
+"5746": {
+"atc": [
+"L01DC03"
+],
+"formula": "C15H18N4O5",
+"parent_cid": 5746,
+"title": "Mitomycin C"
+},
+"57469": {
+"atc": [
+"D06BB10"
+],
+"formula": "C14H16N4",
+"parent_cid": 57469,
+"title": "Imiquimod"
+},
+"5749": {
+"atc": [
+"A03AB03"
+],
+"formula": "C21H34NO3+",
+"parent_cid": 5749,
+"title": "Oxyphenonium"
+},
+"57503849": {
+"atc": [],
+"formula": "C56H108O30",
+"parent_cid": null,
+"title": "Hydroxypropylmethylcellulose"
+},
+"5754": {
+"atc": [
+"A01AC03",
+"A07EA02",
+"C05AA01",
+"D07AA02",
+"D07XA01",
+"H02AB09",
+"S01BA02",
+"S01CB03",
+"S02BA01"
+],
+"formula": "C21H30O5",
+"parent_cid": 5754,
+"title": "Cortisol"
+},
+"5755": {
+"atc": [
+"A01AC04",
+"A07EA01",
+"C05AA04",
+"D07AA03",
+"D07XA02",
+"H02AB06",
+"R01AD02",
+"S01BA04",
+"S01CB02",
+"S02BA03",
+"S03BA02"
+],
+"formula": "C21H28O5",
+"parent_cid": 5755,
+"title": "Prednisolone"
+},
+"5756": {
+"atc": [
+"G03CA04",
+"G03CC06"
+],
+"formula": "C18H24O3",
+"parent_cid": 5756,
+"title": "Estriol"
+},
+"5757": {
+"atc": [
+"G03CA03"
+],
+"formula": "C18H24O2",
+"parent_cid": 5757,
+"title": "Estradiol"
+},
+"5770": {
+"atc": [
+"C02AA02"
+],
+"formula": "C33H40N2O9",
+"parent_cid": 5770,
+"title": "Reserpine"
+},
+"5780": {
+"atc": [
+"A06AD18",
+"A06AG07",
+"B05CX02",
+"V04CC01"
+],
+"formula": "C6H14O6",
+"parent_cid": 5780,
+"title": "Sorbitol"
+},
+"5793": {
+"atc": [
+"B05CX01",
+"V04CA02",
+"V06DC01"
+],
+"formula": "C6H12O6",
+"parent_cid": 5793,
+"title": "D-Glucose"
+},
+"5816": {
+"atc": [
+"A01AD01",
+"B02BC09",
+"C01CA24",
+"R01AA14",
+"R03AA01",
+"S01EA01"
+],
+"formula": "C9H13NO3",
+"parent_cid": 5816,
+"title": "Epinephrine"
+},
+"5818": {
+"atc": [
+"L03AX14"
+],
+"formula": "C5H11Cl2N3",
+"parent_cid": 774,
+"title": "Histamine Dihydrochloride"
+},
+"5819": {
+"atc": [],
+"formula": "C15H11I4NO4",
+"parent_cid": 5819,
+"title": "Thyroxine"
+},
+"5831": {
+"atc": [
+"N07AB01",
+"S01EB02"
+],
+"formula": "C6H15ClN2O2",
+"parent_cid": 2551,
+"title": "Carbachol"
+},
+"5833": {
+"atc": [
+"C03DA01"
+],
+"formula": "C24H32O4S",
+"parent_cid": 5833,
+"title": "Spironolactone"
+},
+"5852": {
+"atc": [
+"M01CC01"
+],
+"formula": "C5H11NO2S",
+"parent_cid": 5852,
+"title": "Penicillamine"
+},
+"5857": {
+"atc": [
+"G03AC02",
+"G03DC03"
+],
+"formula": "C20H28O",
+"parent_cid": 5857,
+"title": "Lynestrenol"
+},
+"5902": {
+"atc": [
+"A03AA03"
+],
+"formula": "C19H32N2O2",
+"parent_cid": 5902,
+"title": "Camylofin"
+},
+"5903": {
+"atc": [
+"J01CE09"
+],
+"formula": "C29H38N4O6S",
+"parent_cid": null,
+"title": "Penicillin G Procaine"
+},
+"5904": {
+"atc": [
+"J01CE01",
+"S01AA14"
+],
+"formula": "C16H18N2O4S",
+"parent_cid": 5904,
+"title": "Penicillin G"
+},
+"5905": {
+"atc": [
+"D06BB01",
+"J05AB02",
+"S01AD01"
+],
+"formula": "C9H11IN2O5",
+"parent_cid": 5905,
+"title": "Idoxuridine"
+},
+"5910": {
+"atc": [
+"N07AX01",
+"S01EB01"
+],
+"formula": "C11H16N2O2",
+"parent_cid": 5910,
+"title": "Pilocarpine"
+},
+"592735": {
+"atc": [
+"C04AE01"
+],
+"formula": "C33H45N5O5",
+"parent_cid": 592735,
+"title": "Dihydroergotoxine Mesylate"
+},
+"5959": {
+"atc": [
+"D06AX02",
+"D10AF03",
+"G01AA05",
+"J01BA01",
+"S01AA01",
+"S02AA01",
+"S03AA08"
+],
+"formula": "C11H12Cl2N2O5",
+"parent_cid": 5959,
+"title": "Chloramphenicol"
+},
+"5961": {
+"atc": [
+"A16AA03"
+],
+"formula": "C5H10N2O3",
+"parent_cid": 5961,
+"title": "L-Glutamine"
+},
+"5962": {
+"atc": [
+"B05XB03"
+],
+"formula": "C6H14N2O2",
+"parent_cid": 5962,
+"title": "L-Lysine"
+},
+"59768": {
+"atc": [
+"C07AB09"
+],
+"formula": "C16H25NO4",
+"parent_cid": 59768,
+"title": "Esmolol"
+},
+"5977": {
+"atc": [
+"A04AD04"
+],
+"formula": "C4H7Cl3O",
+"parent_cid": 5977,
+"title": "Chlorobutanol"
+},
+"5978": {
+"atc": [
+"L01CA02"
+],
+"formula": "C46H56N4O10",
+"parent_cid": 5978,
+"title": "Vincristine"
+},
+"598": {
+"atc": [],
+"formula": "C2H6O3S2",
+"parent_cid": 598,
+"title": "Mercaptoethanesulfonic acid"
+},
+"5988": {
+"atc": [],
+"formula": "C12H22O11",
+"parent_cid": 5988,
+"title": "Sucrose"
+},
+"5991": {
+"atc": [
+"G03CA01",
+"L02AA03"
+],
+"formula": "C20H24O2",
+"parent_cid": 5991,
+"title": "Ethinylestradiol"
+},
+"5994": {
+"atc": [
+"G03DA04"
+],
+"formula": "C21H30O2",
+"parent_cid": 5994,
+"title": "Progesterone"
+},
+"5995": {
+"atc": [],
+"formula": "C22H32O3",
+"parent_cid": 5995,
+"title": "Testosterone Propionate"
+},
+"6005": {
+"atc": [
+"G04BE07",
+"N04BC07"
+],
+"formula": "C17H17NO2",
+"parent_cid": 6005,
+"title": "Apomorphine"
+},
+"6013": {
+"atc": [
+"G03BA03"
+],
+"formula": "C19H28O2",
+"parent_cid": 6013,
+"title": "Testosterone"
+},
+"60149": {
+"atc": [
+"N05AE03"
+],
+"formula": "C24H26ClFN4O",
+"parent_cid": 60149,
+"title": "Sertindole"
+},
+"60150535": {
+"atc": [
+"C03DA05"
+],
+"formula": "C21H22N4O3",
+"parent_cid": 60150535,
+"title": "Finerenone"
+},
+"60151560": {
+"atc": [],
+"formula": "C25H29NO4S",
+"parent_cid": 60151560,
+"title": "Saroglitazar"
+},
+"60164": {
+"atc": [
+"D10AD03"
+],
+"formula": "C28H28O3",
+"parent_cid": 60164,
+"title": "Adapalene"
+},
+"60172": {
+"atc": [],
+"formula": "C8H12N5O4P",
+"parent_cid": 60172,
+"title": "Adefovir"
+},
+"6018": {
+"atc": [
+"N07XX06"
+],
+"formula": "C19H27NO3",
+"parent_cid": 6018,
+"title": "Tetrabenazine"
+},
+"60198": {
+"atc": [
+"L02BG06"
+],
+"formula": "C20H24O2",
+"parent_cid": 60198,
+"title": "Exemestane"
+},
+"6032": {
+"atc": [
+"A07AA08",
+"J01GB04",
+"S01AA24"
+],
+"formula": "C18H36N4O11",
+"parent_cid": 6032,
+"title": "Kanamycin"
+},
+"6041": {
+"atc": [
+"C01CA06",
+"C05AX06",
+"R01AA04",
+"R01AB01",
+"R01BA03",
+"S01FB01",
+"S01GA05"
+],
+"formula": "C9H13NO2",
+"parent_cid": 6041,
+"title": "Phenylephrine"
+},
+"60464": {
+"atc": [
+"J01MA09"
+],
+"formula": "C19H22F2N4O3",
+"parent_cid": 60464,
+"title": "Sparfloxacin"
+},
+"6047": {
+"atc": [
+"N04BA01"
+],
+"formula": "C9H11NO4",
+"parent_cid": 6047,
+"title": "Levodopa"
+},
+"6049": {
+"atc": [],
+"formula": "C10H16N2O8",
+"parent_cid": 6049,
+"title": "Ethylenediaminetetraacetic Acid"
+},
+"60490": {
+"atc": [],
+"formula": "C11H12N2O2S",
+"parent_cid": 60490,
+"title": "Zileuton"
+},
+"60606": {
+"atc": [
+"B01AC04"
+],
+"formula": "C16H16ClNO2S",
+"parent_cid": 60606,
+"title": "Clopidogrel"
+},
+"60648": {
+"atc": [
+"N03AG06"
+],
+"formula": "C20H25NO2S2",
+"parent_cid": 60648,
+"title": "Tiagabine"
+},
+"60700": {
+"atc": [
+"L01CE01"
+],
+"formula": "C23H23N3O5",
+"parent_cid": 60700,
+"title": "Topotecan"
+},
+"60726": {
+"atc": [
+"S01BC11"
+],
+"formula": "C15H12BrNO3",
+"parent_cid": 60726,
+"title": "Bromfenac"
+},
+"60750": {
+"atc": [
+"L01BC05"
+],
+"formula": "C9H11F2N3O4",
+"parent_cid": 60750,
+"title": "Gemcitabine"
+},
+"60753": {
+"atc": [
+"C01BD05"
+],
+"formula": "C20H36N2O3S",
+"parent_cid": 60753,
+"title": "Ibutilide"
+},
+"60795": {
+"atc": [
+"N05AX12"
+],
+"formula": "C23H27Cl2N3O2",
+"parent_cid": 60795,
+"title": "Aripiprazole"
+},
+"60823": {
+"atc": [
+"C10AA05"
+],
+"formula": "C33H35FN2O5",
+"parent_cid": 60823,
+"title": "Atorvastatin"
+},
+"60825": {
+"atc": [
+"J05AF05"
+],
+"formula": "C8H11N3O3S",
+"parent_cid": 60825,
+"title": "Lamivudine"
+},
+"60835": {
+"atc": [
+"N06AX21"
+],
+"formula": "C18H19NOS",
+"parent_cid": 60835,
+"title": "Duloxetine"
+},
+"60838": {
+"atc": [
+"L01CE02"
+],
+"formula": "C33H38N4O6",
+"parent_cid": 60838,
+"title": "Irinotecan"
+},
+"60846": {
+"atc": [
+"C09CA03"
+],
+"formula": "C24H29N5O3",
+"parent_cid": 60846,
+"title": "Valsartan"
+},
+"60852": {
+"atc": [
+"M05BA06"
+],
+"formula": "C9H23NO7P2",
+"parent_cid": 60852,
+"title": "Ibandronate"
+},
+"60854": {
+"atc": [
+"N05AE04"
+],
+"formula": "C21H21ClN4OS",
+"parent_cid": 60854,
+"title": "Ziprasidone"
+},
+"60857": {
+"atc": [
+"N02CC03"
+],
+"formula": "C16H21N3O2",
+"parent_cid": 60857,
+"title": "Zolmitriptan"
+},
+"60877": {
+"atc": [
+"J05AF09"
+],
+"formula": "C8H10FN3O3S",
+"parent_cid": 60877,
+"title": "Emtricitabine"
+},
+"60947": {
+"atc": [
+"B01AC17"
+],
+"formula": "C22H36N2O5S",
+"parent_cid": 60947,
+"title": "Tirofiban"
+},
+"60953": {
+"atc": [
+"L01BC06"
+],
+"formula": "C15H22FN3O6",
+"parent_cid": 60953,
+"title": "Capecitabine"
+},
+"60961": {
+"atc": [
+"C01EB10"
+],
+"formula": "C10H13N5O4",
+"parent_cid": 60961,
+"title": "Adenosine"
+},
+"6098": {
+"atc": [
+"J01CF02"
+],
+"formula": "C19H18ClN3O5S",
+"parent_cid": 6098,
+"title": "Cloxacillin"
+},
+"6099": {
+"atc": [
+"V03AB17",
+"V04CG05"
+],
+"formula": "C16H18ClN3S",
+"parent_cid": 4139,
+"title": "Methylene Blue"
+},
+"6099959": {
+"atc": [
+"A06AD19",
+"A12CC04",
+"B05CB03"
+],
+"formula": "C12H10Mg3O14",
+"parent_cid": 311,
+"title": "Trimagnesium dicitrate"
+},
+"610479": {
+"atc": [
+"M01AG02"
+],
+"formula": "C14H12ClNO2",
+"parent_cid": 610479,
+"title": "Tolfenamic Acid"
+},
+"6106": {
+"atc": [],
+"formula": "C6H13NO2",
+"parent_cid": 6106,
+"title": "L-Leucine"
+},
+"6116": {
+"atc": [
+"V03AE07"
+],
+"formula": "C4H6CaO4",
+"parent_cid": 176,
+"title": "Calcium Acetate"
+},
+"612": {
+"atc": [
+"G01AD01"
+],
+"formula": "C3H6O3",
+"parent_cid": 612,
+"title": "Lactic Acid"
+},
+"61300": {
+"atc": [
+"V03AE08"
+],
+"formula": "C6H5FeO7",
+"parent_cid": 311,
+"title": "Ferric citrate"
+},
+"6134": {
+"atc": [],
+"formula": "C12H22O11",
+"parent_cid": 6134,
+"title": "beta-Lactose"
+},
+"6137": {
+"atc": [
+"V03AB26"
+],
+"formula": "C5H11NO2S",
+"parent_cid": 6137,
+"title": "L-Methionine"
+},
+"6140": {
+"atc": [],
+"formula": "C9H11NO2",
+"parent_cid": 6140,
+"title": "L-Phenylalanine"
+},
+"6167": {
+"atc": [
+"M04AC01"
+],
+"formula": "C22H25NO6",
+"parent_cid": 6167,
+"title": "Colchicine"
+},
+"6178111": {
+"atc": [
+"P01BB01"
+],
+"formula": "C11H16ClN5",
+"parent_cid": 6178111,
+"title": "Proguanil"
+},
+"6199": {
+"atc": [],
+"formula": "C11H6O3",
+"parent_cid": 6199,
+"title": "Psoralen"
+},
+"6212": {
+"atc": [
+"N01AB02"
+],
+"formula": "CHCl3",
+"parent_cid": 6212,
+"title": "Chloroform"
+},
+"6213": {
+"atc": [],
+"formula": "C2H6O2S",
+"parent_cid": 6213,
+"title": "Dimethyl Sulfone"
+},
+"6215": {
+"atc": [
+"C05AA10",
+"D07AC04",
+"S01BA15",
+"S02BA08"
+],
+"formula": "C24H30F2O6",
+"parent_cid": 6215,
+"title": "Fluocinolone Acetonide"
+},
+"6224": {
+"atc": [
+"B05CB02"
+],
+"formula": "C6H5Na3O7",
+"parent_cid": 311,
+"title": "Trisodium citrate"
+},
+"6230": {
+"atc": [
+"G03AC01",
+"G03DC02"
+],
+"formula": "C20H26O2",
+"parent_cid": 6230,
+"title": "Norethindrone"
+},
+"6234": {
+"atc": [
+"J04AB01"
+],
+"formula": "C3H6N2O2",
+"parent_cid": 6234,
+"title": "Cycloserine"
+},
+"62358": {
+"atc": [],
+"formula": "C3H9NO3",
+"parent_cid": 612,
+"title": "Ammonium Lactate"
+},
+"6238": {
+"atc": [
+"G03DA03"
+],
+"formula": "C21H30O3",
+"parent_cid": 6238,
+"title": "17-Hydroxyprogesterone"
+},
+"6249": {
+"atc": [
+"J01CA01",
+"S01AA19"
+],
+"formula": "C16H19N3O4S",
+"parent_cid": 6249,
+"title": "Ampicillin"
+},
+"6251": {
+"atc": [
+"A06AD16",
+"B05BC01",
+"B05CX04",
+"R05CB16",
+"V04CX04"
+],
+"formula": "C6H14O6",
+"parent_cid": 6251,
+"title": "Mannitol"
+},
+"6253": {
+"atc": [
+"L01BC01"
+],
+"formula": "C9H13N3O5",
+"parent_cid": 6253,
+"title": "Cytarabine"
+},
+"6256": {
+"atc": [
+"S01AD02"
+],
+"formula": "C10H11F3N2O5",
+"parent_cid": 6256,
+"title": "Trifluridine"
+},
+"6262": {
+"atc": [],
+"formula": "C5H12N2O2",
+"parent_cid": 6262,
+"title": "L-(-)-Ornithine"
+},
+"62639": {
+"atc": [],
+"formula": "H2O5SZn",
+"parent_cid": null,
+"title": "Zinc sulfate monohydrate"
+},
+"6279": {
+"atc": [],
+"formula": "C24H34O4",
+"parent_cid": 6279,
+"title": "Medroxyprogesterone Acetate"
+},
+"62887": {
+"atc": [
+"M03AC11"
+],
+"formula": "C53H72N2O12+2",
+"parent_cid": 62887,
+"title": "Cisatracurium"
+},
+"62937": {
+"atc": [],
+"formula": "C34H56N2O10",
+"parent_cid": 4171,
+"title": "Metoprolol Succinate"
+},
+"6296": {
+"atc": [],
+"formula": "C34H24N6Na4O14S4",
+"parent_cid": 6297,
+"title": "C.I. Direct Blue 14"
+},
+"6297": {
+"atc": [],
+"formula": "C34H28N6O14S4",
+"parent_cid": 6297,
+"title": "Trypan Blue free acid"
+},
+"62977": {
+"atc": [
+"J01DC10"
+],
+"formula": "C18H19N3O5S",
+"parent_cid": 62977,
+"title": "Cefprozil"
+},
+"6306": {
+"atc": [],
+"formula": "C6H13NO2",
+"parent_cid": 6306,
+"title": "L-Isoleucine"
+},
+"6321415": {
+"atc": [],
+"formula": "C22H23N6O7S2+",
+"parent_cid": 6321415,
+"title": "(6R,7R)-7-[[(2Z)-2-(2-aminothiazol-4-yl)-2-(2-hydroxy-1,1-dimethyl-2-oxo-ethoxy)imino-acetyl]amino]-8-oxo-3-(pyridin-1-ium-1-ylmethyl)-5-thia-1-azabicyclo[4.2.0]oct-2-ene-2-carboxylic acid"
+},
+"6321416": {
+"atc": [],
+"formula": "C20H22N4O10S",
+"parent_cid": 6321416,
+"title": "Cefuroxime Axetil"
+},
+"6322": {
+"atc": [],
+"formula": "C6H14N4O2",
+"parent_cid": 6322,
+"title": "L-Arginine"
+},
+"6323266": {
+"atc": [],
+"formula": "C9H11ClN4O2",
+"parent_cid": 6323266,
+"title": "Tipiracil"
+},
+"6326970": {
+"atc": [
+"D11AC03"
+],
+"formula": "Se",
+"parent_cid": null,
+"title": "Selenium"
+},
+"6334768": {
+"atc": [],
+"formula": "C22H23N6O5S2+",
+"parent_cid": 6334768,
+"title": "(6R,7R)-7-[[(2Z)-2-(2-amino-1,3-thiazol-4-yl)-2-methoxyiminoacetyl]amino]-3-(6,7-dihydro-5H-cyclopenta[b]pyridin-1-ium-1-ylmethyl)-8-oxo-5-thia-1-azabicyclo[4.2.0]oct-2-ene-2-carboxylic acid"
+},
+"6335487": {
+"atc": [],
+"formula": "C3H6CaCl4KNa2O3",
+"parent_cid": null,
+"title": "Ringer's lactate"
+},
+"6337614": {
+"atc": [
+"A04AA05"
+],
+"formula": "C19H24N2O",
+"parent_cid": 6337614,
+"title": "Palonosetron"
+},
+"636371": {
+"atc": [],
+"formula": "C10H18N2Na2O10",
+"parent_cid": 6049,
+"title": "Edetate Disodium"
+},
+"637568": {
+"atc": [
+"L04AX07"
+],
+"formula": "C6H8O4",
+"parent_cid": 637568,
+"title": "Dimethyl Fumarate"
+},
+"6398764": {
+"atc": [],
+"formula": "C23H34N5O14P",
+"parent_cid": 5481350,
+"title": "Tenofovir Disoproxil Fumarate"
+},
+"64139": {
+"atc": [
+"J05AG03"
+],
+"formula": "C14H9ClF3NO2",
+"parent_cid": 64139,
+"title": "Efavirenz"
+},
+"64143": {
+"atc": [
+"J05AE04"
+],
+"formula": "C32H45N3O4S",
+"parent_cid": 64143,
+"title": "Nelfinavir"
+},
+"6433151": {
+"atc": [],
+"formula": "C20H23ClN2O4",
+"parent_cid": 2725,
+"title": "Chlorphenamine Maleate"
+},
+"6433164": {
+"atc": [
+"B03AA02"
+],
+"formula": "C4H2FeO4",
+"parent_cid": 444972,
+"title": "Ferrous Fumarate"
+},
+"6433272": {
+"atc": [
+"A07AA02",
+"D01AA01",
+"G01AA01"
+],
+"formula": "C47H75NO17",
+"parent_cid": 6433272,
+"title": "Nystatin [USP:INN:BAN:JAN]"
+},
+"6433516": {
+"atc": [],
+"formula": "C6H18O4Si3",
+"parent_cid": 87479,
+"title": "Simethicone"
+},
+"6435415": {
+"atc": [],
+"formula": "C16H26N2O5S",
+"parent_cid": 6435415,
+"title": "Cilastatin"
+},
+"6436": {
+"atc": [],
+"formula": "C24H31FO6",
+"parent_cid": 6436,
+"title": "Triamcinolone Acetonide"
+},
+"6436173": {
+"atc": [
+"A07AA11",
+"D06AX11"
+],
+"formula": "C43H51N3O11",
+"parent_cid": 6436173,
+"title": "Rifaximin"
+},
+"6437380": {
+"atc": [],
+"formula": "C30H32Cl3NO",
+"parent_cid": 6437380,
+"title": "Lumefantrine"
+},
+"644073": {
+"atc": [
+"N02AE01",
+"N07BC01"
+],
+"formula": "C29H41NO4",
+"parent_cid": 644073,
+"title": "Buprenorphine"
+},
+"6442177": {
+"atc": [
+"L01EG02",
+"L04AH02"
+],
+"formula": "C53H83NO14",
+"parent_cid": 6442177,
+"title": "Everolimus"
+},
+"644241": {
+"atc": [
+"L01EA03"
+],
+"formula": "C28H22F3N7O",
+"parent_cid": 644241,
+"title": "Nilotinib"
+},
+"6445540": {
+"atc": [
+"L01DC04"
+],
+"formula": "C27H42N2O5S",
+"parent_cid": 6445540,
+"title": "Ixabepilone"
+},
+"6450551": {
+"atc": [
+"L01EK01"
+],
+"formula": "C22H18N4OS",
+"parent_cid": 6450551,
+"title": "Axitinib"
+},
+"6451149": {
+"atc": [],
+"formula": "C30H32F6N4O",
+"parent_cid": 6451149,
+"title": "Netupitant"
+},
+"64929": {
+"atc": [],
+"formula": "C17H15ClO4",
+"parent_cid": 64929,
+"title": "Fenofibric Acid"
+},
+"65015": {
+"atc": [
+"L03AX16"
+],
+"formula": "C28H54N8",
+"parent_cid": 65015,
+"title": "Plerixafor"
+},
+"65028": {
+"atc": [
+"J05AH02"
+],
+"formula": "C16H28N2O4",
+"parent_cid": 65028,
+"title": "Oseltamivir"
+},
+"6509979": {
+"atc": [
+"D11AH02"
+],
+"formula": "C43H68ClNO11",
+"parent_cid": 6509979,
+"title": "Pimecrolimus"
+},
+"6526396": {
+"atc": [],
+"formula": "C21H27N5O9S2",
+"parent_cid": 6526396,
+"title": "Cefpodoxime Proxetil"
+},
+"65332": {
+"atc": [
+"M03AC06"
+],
+"formula": "C35H62Br2N4O4",
+"parent_cid": 50192,
+"title": "Pipecuronium Bromide"
+},
+"6533629": {
+"atc": [
+"J01DD07"
+],
+"formula": "C13H13N5O5S2",
+"parent_cid": 6533629,
+"title": "Ceftizoxime"
+},
+"65492": {
+"atc": [
+"V08AB04"
+],
+"formula": "C17H22I3N3O8",
+"parent_cid": 65492,
+"title": "Iopamidol"
+},
+"65628": {
+"atc": [
+"L01AA09"
+],
+"formula": "C16H21Cl2N3O2",
+"parent_cid": 65628,
+"title": "Bendamustine"
+},
+"65632": {
+"atc": [
+"R05CB15"
+],
+"formula": "C8H11NO4S2",
+"parent_cid": 65632,
+"title": "Erdosteine"
+},
+"65655": {
+"atc": [],
+"formula": "C24H24N2O5",
+"parent_cid": 65655,
+"title": "Amtolmetin Guacil"
+},
+"656641": {
+"atc": [
+"C05BB02"
+],
+"formula": "C30H62O10",
+"parent_cid": 656641,
+"title": "Nonaethylene Glycol Monododecyl Ether"
+},
+"656652": {
+"atc": [],
+"formula": "C12H21N5O3",
+"parent_cid": null,
+"title": "Oxtriphylline"
+},
+"656668": {
+"atc": [
+"C08CA15"
+],
+"formula": "C28H31N3O6",
+"parent_cid": 656668,
+"title": "Benidipine"
+},
+"656671": {
+"atc": [],
+"formula": "Na2O5S2",
+"parent_cid": null,
+"title": "Sodium Pyrosulfite"
+},
+"65709": {
+"atc": [
+"A03AX11"
+],
+"formula": "C22H27N3O2",
+"parent_cid": 65709,
+"title": "Caroverine"
+},
+"657181": {
+"atc": [
+"L02AE02"
+],
+"formula": "C59H84N16O12",
+"parent_cid": 657181,
+"title": "Leuprolide"
+},
+"65720": {
+"atc": [],
+"formula": "C14H14N4O4",
+"parent_cid": 65720,
+"title": "4,4'-[1,4-Phenylenebis(methylidynenitrilo)]bis[3-isoxazolidinone]"
+},
+"657237": {
+"atc": [
+"L01BB05"
+],
+"formula": "C10H12FN5O4",
+"parent_cid": 657237,
+"title": "Fludarabine"
+},
+"657298": {
+"atc": [
+"H03BA02"
+],
+"formula": "C7H10N2OS",
+"parent_cid": 657298,
+"title": "Propylthiouracil"
+},
+"657309": {
+"atc": [],
+"formula": "C20H30NO3+",
+"parent_cid": 657309,
+"title": "Ipratropium"
+},
+"65784": {
+"atc": [
+"D11AX09",
+"M01AX24"
+],
+"formula": "C7H11NO4",
+"parent_cid": 65784,
+"title": "Oxaceprol"
+},
+"65833": {
+"atc": [
+"N06AX17"
+],
+"formula": "C15H22N2O",
+"parent_cid": 65833,
+"title": "Milnacipran"
+},
+"65859": {
+"atc": [
+"R05DB27"
+],
+"formula": "C13H20N2O2",
+"parent_cid": 65859,
+"title": "Levodropropizine"
+},
+"65863": {
+"atc": [
+"D01AC14",
+"G01AF19"
+],
+"formula": "C20H15Cl3N2OS",
+"parent_cid": 65863,
+"title": "Sertaconazole"
+},
+"65866": {
+"atc": [
+"C08CA13"
+],
+"formula": "C36H41N3O6",
+"parent_cid": 65866,
+"title": "Lercanidipine"
+},
+"65894": {
+"atc": [
+"J01DI03"
+],
+"formula": "C12H15NO5S",
+"parent_cid": 65894,
+"title": "Faropenem"
+},
+"65906": {
+"atc": [
+"R06AX25"
+],
+"formula": "C24H25FN6O",
+"parent_cid": 65906,
+"title": "Mizolastine"
+},
+"65944": {
+"atc": [
+"L03AX05"
+],
+"formula": "C9H12N2O4S",
+"parent_cid": 65944,
+"title": "Pidotimod"
+},
+"65947": {
+"atc": [
+"J01MA17"
+],
+"formula": "C21H20FN3O6S",
+"parent_cid": 65947,
+"title": "Prulifloxacin"
+},
+"65948": {
+"atc": [],
+"formula": "C33H34N4O6",
+"parent_cid": 65948,
+"title": "Azelnidipine"
+},
+"65958": {
+"atc": [],
+"formula": "C20H24FN3O4",
+"parent_cid": 65958,
+"title": "Balofloxacin"
+},
+"65981": {
+"atc": [
+"A10BX02"
+],
+"formula": "C27H36N2O4",
+"parent_cid": 65981,
+"title": "Repaglinide"
+},
+"65999": {
+"atc": [
+"C09CA07"
+],
+"formula": "C33H30N4O2",
+"parent_cid": 65999,
+"title": "Telmisartan"
+},
+"6604200": {
+"atc": [
+"J01XE01"
+],
+"formula": "C8H6N4O5",
+"parent_cid": 6604200,
+"title": "Nitrofurantoin"
+},
+"6613": {
+"atc": [],
+"formula": "C9H17NO5",
+"parent_cid": 6613,
+"title": "Pantothenic Acid"
+},
+"6651": {
+"atc": [],
+"formula": "C10H20O2",
+"parent_cid": 6651,
+"title": "Terpin"
+},
+"66599893": {
+"atc": [
+"S01EX05"
+],
+"formula": "C28H27N3O3",
+"parent_cid": 66599893,
+"title": "Netarsudil"
+},
+"666418": {
+"atc": [
+"J04AD01"
+],
+"formula": "C9H12N2S",
+"parent_cid": 666418,
+"title": "Prothionamide"
+},
+"667484": {
+"atc": [
+"N01AX07"
+],
+"formula": "C14H16N2O2",
+"parent_cid": 667484,
+"title": "Etomidate"
+},
+"667490": {
+"atc": [
+"L01BB02"
+],
+"formula": "C5H4N4S",
+"parent_cid": 667490,
+"title": "6-Mercaptopurine"
+},
+"667550": {
+"atc": [
+"M01AE17",
+"M02AA27"
+],
+"formula": "C16H14O3",
+"parent_cid": 667550,
+"title": "Dexketoprofen"
+},
+"6713940": {
+"atc": [],
+"formula": "C62H90N13O14P",
+"parent_cid": 6713940,
+"title": "[(2R,3S,4R,5S)-5-(5,6-dimethylbenzimidazol-1-yl)-4-hydroxy-2-(hydroxymethyl)oxolan-3-yl] [(2R)-1-[3-[(1R,2R,3R,7S,12S,13S,14Z,17S,18S,19R)-2,13,18-tris(2-amino-2-oxoethyl)-7,12,17-tris(3-amino-3-oxopropyl)-3,5,8,8,13,15,18,19-octamethyl-1,2,7,12,17,23-hexahydrocorrin-3-yl]propanoylamino]propan-2-yl] hydrogen phosphate"
+},
+"6714002": {
+"atc": [
+"D07AC18"
+],
+"formula": "C27H36O8",
+"parent_cid": 6714002,
+"title": "Prednicarbate"
+},
+"6729": {
+"atc": [
+"R06AE01"
+],
+"formula": "C28H33ClN2",
+"parent_cid": 6729,
+"title": "Buclizine"
+},
+"67361": {
+"atc": [],
+"formula": "C9H10HgO2S",
+"parent_cid": 67361,
+"title": "Ethylmercury thiosalicylate"
+},
+"6741": {
+"atc": [
+"D07AA01",
+"D10AA02",
+"H02AB04"
+],
+"formula": "C22H30O5",
+"parent_cid": 6741,
+"title": "Methylprednisolone"
+},
+"67505836": {
+"atc": [],
+"formula": "C49H54F2N8O6",
+"parent_cid": 67505836,
+"title": "Ledipasvir"
+},
+"67683363": {
+"atc": [],
+"formula": "C49H54N8O8",
+"parent_cid": 67683363,
+"title": "Velpatasvir"
+},
+"681": {
+"atc": [
+"C01CA04"
+],
+"formula": "C8H11NO2",
+"parent_cid": 681,
+"title": "Dopamine"
+},
+"6852391": {
+"atc": [],
+"formula": "C21H30BrNO4",
+"parent_cid": 160883,
+"title": "N-Butylscopolammonium Bromide"
+},
+"68617": {
+"atc": [
+"N06AB06"
+],
+"formula": "C17H17Cl2N",
+"parent_cid": 68617,
+"title": "Sertraline"
+},
+"68654": {
+"atc": [
+"A06AB08"
+],
+"formula": "C18H13NNa2O8S2",
+"parent_cid": 5243,
+"title": "Sodium Picosulfate"
+},
+"6869": {
+"atc": [
+"J01CE02"
+],
+"formula": "C16H18N2O5S",
+"parent_cid": 6869,
+"title": "Penicillin V"
+},
+"68740": {
+"atc": [
+"M05BA08"
+],
+"formula": "C5H10N2O7P2",
+"parent_cid": 68740,
+"title": "Zoledronic Acid"
+},
+"688272": {
+"atc": [
+"N05AL07"
+],
+"formula": "C15H23N3O4S",
+"parent_cid": 688272,
+"title": "Levosulpiride"
+},
+"6883": {
+"atc": [
+"C01DA08",
+"C05AE02"
+],
+"formula": "C6H8N2O8",
+"parent_cid": 6883,
+"title": "Isosorbide Dinitrate"
+},
+"688420": {
+"atc": [],
+"formula": "C20H24ClNO",
+"parent_cid": 688420,
+"title": "Levocloperastine"
+},
+"68844": {
+"atc": [
+"S01EC04"
+],
+"formula": "C12H21N3O5S3",
+"parent_cid": 68844,
+"title": "Brinzolamide"
+},
+"688461": {
+"atc": [],
+"formula": "C17H21NO3",
+"parent_cid": 688461,
+"title": "(+)-Etodolac"
+},
+"68861": {
+"atc": [
+"G03DB08"
+],
+"formula": "C20H25NO2",
+"parent_cid": 68861,
+"title": "Dienogest"
+},
+"68867": {
+"atc": [
+"A03FA08"
+],
+"formula": "C21H30N4O4",
+"parent_cid": 68867,
+"title": "Cinitapride"
+},
+"68870": {
+"atc": [
+"N06AX14"
+],
+"formula": "C21H25ClN2O4S",
+"parent_cid": 68870,
+"title": "Tianeptine"
+},
+"68873": {
+"atc": [
+"G03AC10"
+],
+"formula": "C24H30O3",
+"parent_cid": 68873,
+"title": "Drospirenone"
+},
+"68911": {
+"atc": [
+"P01BE02"
+],
+"formula": "C16H26O5",
+"parent_cid": 68911,
+"title": "Artemether"
+},
+"6912": {
+"atc": [],
+"formula": "C5H12O5",
+"parent_cid": 6912,
+"title": "(2S,4R)-Pentane-1,2,3,4,5-Pentol"
+},
+"6915744": {
+"atc": [
+"J01FA06"
+],
+"formula": "C41H76N2O15",
+"parent_cid": 6915744,
+"title": "Roxithromycin"
+},
+"6915944": {
+"atc": [
+"J01DD15"
+],
+"formula": "C14H13N5O5S2",
+"parent_cid": 6915944,
+"title": "Cefdinir"
+},
+"6917": {
+"atc": [],
+"formula": "C6H9NO",
+"parent_cid": 6917,
+"title": "N-vinyl-2-pyrrolidone"
+},
+"6917698": {
+"atc": [
+"A03FA02"
+],
+"formula": "C23H29ClFN3O4",
+"parent_cid": 6917698,
+"title": "Cisapride"
+},
+"6917715": {
+"atc": [
+"G03AC08"
+],
+"formula": "C22H28O2",
+"parent_cid": 6917715,
+"title": "Etonogestrel"
+},
+"6917779": {
+"atc": [
+"N06AX28"
+],
+"formula": "C15H22N2O",
+"parent_cid": 6917779,
+"title": "Levomilnacipran"
+},
+"6917864": {
+"atc": [
+"P01BE03"
+],
+"formula": "C19H28O8",
+"parent_cid": 6917864,
+"title": "Artesunate"
+},
+"6918155": {
+"atc": [
+"R01AD13",
+"R03BA08"
+],
+"formula": "C32H44O7",
+"parent_cid": 6918155,
+"title": "Ciclesonide"
+},
+"6918182": {
+"atc": [
+"M05BX03"
+],
+"formula": "C12H6N2O8SSr2",
+"parent_cid": 3052774,
+"title": "Strontium Ranelate"
+},
+"6918289": {
+"atc": [
+"L01EG01"
+],
+"formula": "C56H87NO16",
+"parent_cid": 6918289,
+"title": "Temsirolimus"
+},
+"6918296": {
+"atc": [
+"G04CB02"
+],
+"formula": "C27H30F6N2O2",
+"parent_cid": 6918296,
+"title": "Dutasteride"
+},
+"6918314": {
+"atc": [
+"N06AX24"
+],
+"formula": "C26H27N5O2",
+"parent_cid": 6918314,
+"title": "Vilazodone"
+},
+"6918456": {
+"atc": [
+"B01AC22"
+],
+"formula": "C20H20FNO3S",
+"parent_cid": 6918456,
+"title": "Prasugrel"
+},
+"6918462": {
+"atc": [],
+"formula": "C30H47NO4S",
+"parent_cid": 6918462,
+"title": "Retapamulin"
+},
+"6918485": {
+"atc": [
+"J02AC05"
+],
+"formula": "C22H17F2N5OS",
+"parent_cid": 6918485,
+"title": "Isavuconazole"
+},
+"6918493": {
+"atc": [
+"C02KX02"
+],
+"formula": "C22H22N2O4",
+"parent_cid": 6918493,
+"title": "Ambrisentan"
+},
+"6918537": {
+"atc": [
+"A10BH02"
+],
+"formula": "C17H25N3O2",
+"parent_cid": 6918537,
+"title": "Vildagliptin"
+},
+"6918554": {
+"atc": [
+"R03AC18"
+],
+"formula": "C24H28N2O3",
+"parent_cid": 6918554,
+"title": "Indacaterol"
+},
+"6918585": {
+"atc": [
+"V03AB35"
+],
+"formula": "C72H112O48S8",
+"parent_cid": 6918585,
+"title": "Sugammadex"
+},
+"702": {
+"atc": [
+"D08AX08",
+"V03AB16",
+"V03AZ01"
+],
+"formula": "C2H6O",
+"parent_cid": 702,
+"title": "Ethanol"
+},
+"7028": {
+"atc": [
+"R01BA02"
+],
+"formula": "C10H15NO",
+"parent_cid": 7028,
+"title": "Pseudoephedrine"
+},
+"71158": {
+"atc": [
+"N07BB03"
+],
+"formula": "C5H11NO4S",
+"parent_cid": 71158,
+"title": "Acamprosate"
+},
+"71188": {
+"atc": [],
+"formula": "C19H22FN3O3",
+"parent_cid": 71188,
+"title": "Enrofloxacin"
+},
+"71226662": {
+"atc": [
+"L01EL02"
+],
+"formula": "C26H23N7O2",
+"parent_cid": 71226662,
+"title": "Acalabrutinib"
+},
+"71263318": {
+"atc": [],
+"formula": "C27H38N2O6",
+"parent_cid": 71263318,
+"title": "Ivabradine Impurity 5"
+},
+"71301": {
+"atc": [
+"C07AB12"
+],
+"formula": "C22H25F2NO4",
+"parent_cid": 71301,
+"title": "Nebivolol"
+},
+"71353": {
+"atc": [
+"G04BX14"
+],
+"formula": "C21H23NO",
+"parent_cid": 71353,
+"title": "Dapoxetine"
+},
+"71360": {
+"atc": [
+"N05AX14"
+],
+"formula": "C24H27FN2O4",
+"parent_cid": 71360,
+"title": "Iloperidone"
+},
+"71387": {
+"atc": [
+"D07AB01",
+"S01BA09"
+],
+"formula": "C22H26ClFO4",
+"parent_cid": 71387,
+"title": "Clobetasone"
+},
+"71414": {
+"atc": [],
+"formula": "C26H32F2O7",
+"parent_cid": 71414,
+"title": "Diflorasone Diacetate"
+},
+"71433": {
+"atc": [],
+"formula": "C6H20Cl2N4",
+"parent_cid": 5565,
+"title": "Trientine Hydrochloride"
+},
+"71457944": {
+"atc": [],
+"formula": "C105H206N32O32S2",
+"parent_cid": null,
+"title": "Colistin Sulfate"
+},
+"71475145": {
+"atc": [
+"A09AA01"
+],
+"formula": "C11H10FNO",
+"parent_cid": 71475145,
+"title": "Amylase"
+},
+"71490": {
+"atc": [
+"A03AB21"
+],
+"formula": "C22H29N2O+",
+"parent_cid": 71490,
+"title": "Fenpiverinium"
+},
+"71496458": {
+"atc": [
+"L01EB04"
+],
+"formula": "C28H33N7O2",
+"parent_cid": 71496458,
+"title": "Osimertinib"
+},
+"71616": {
+"atc": [
+"J02AC03"
+],
+"formula": "C16H14F3N5O",
+"parent_cid": 71616,
+"title": "Voriconazole"
+},
+"71731823": {
+"atc": [
+"L01ED05"
+],
+"formula": "C21H19FN6O2",
+"parent_cid": 71731823,
+"title": "Lorlatinib"
+},
+"71749": {
+"atc": [
+"A02AD03"
+],
+"formula": "CH11AlMg3O12",
+"parent_cid": null,
+"title": "Almagate"
+},
+"7175": {
+"atc": [],
+"formula": "C10H12O3",
+"parent_cid": 7175,
+"title": "Propylparaben"
+},
+"71771": {
+"atc": [
+"M01AB16",
+"M02AA25"
+],
+"formula": "C16H13Cl2NO4",
+"parent_cid": 71771,
+"title": "Aceclofenac"
+},
+"71815": {
+"atc": [
+"P01AB07"
+],
+"formula": "C7H11N3O3",
+"parent_cid": 71815,
+"title": "Secnidazole"
+},
+"7187": {
+"atc": [
+"D10AE01"
+],
+"formula": "C14H10O4",
+"parent_cid": 7187,
+"title": "Benzoyl Peroxide"
+},
+"7191": {
+"atc": [],
+"formula": "C13H11NO2",
+"parent_cid": 7191,
+"title": "Benzyl Nicotinate"
+},
+"72051": {
+"atc": [
+"D01AC17"
+],
+"formula": "C18H14Cl2N2",
+"parent_cid": 72051,
+"title": "Eberconazole"
+},
+"72081": {
+"atc": [
+"H01BA04"
+],
+"formula": "C52H74N16O15S2",
+"parent_cid": 72081,
+"title": "Terlipressin"
+},
+"72092": {
+"atc": [
+"A03AB06"
+],
+"formula": "C29H43BrN2O4",
+"parent_cid": 72093,
+"title": "Otilonium Bromide"
+},
+"72093": {
+"atc": [],
+"formula": "C29H43N2O4+",
+"parent_cid": 72093,
+"title": "Otilonium"
+},
+"72098": {
+"atc": [
+"A03AX05"
+],
+"formula": "C26H25N3O3S",
+"parent_cid": 72098,
+"title": "Fenoverine"
+},
+"7215": {
+"atc": [],
+"formula": "C10H20N2S3",
+"parent_cid": 7215,
+"title": "Sulfiram"
+},
+"727": {
+"atc": [],
+"formula": "C6H6Cl6",
+"parent_cid": 727,
+"title": "Hexachlorocyclohexane"
+},
+"7314": {
+"atc": [],
+"formula": "C12H22O12",
+"parent_cid": 7314,
+"title": "Lactobionic Acid"
+},
+"73303": {
+"atc": [
+"J01DH04"
+],
+"formula": "C15H24N4O6S2",
+"parent_cid": 73303,
+"title": "Doripenem"
+},
+"73415812": {
+"atc": [
+"A02AD04"
+],
+"formula": "CH24Al2Mg6O24-2",
+"parent_cid": null,
+"title": "Hydrotalcite"
+},
+"73759969": {
+"atc": [
+"G03GA04"
+],
+"formula": "C42H65N11O12S2",
+"parent_cid": 73759969,
+"title": "Urofollitropin"
+},
+"73981": {
+"atc": [
+"A02AA04",
+"G04BX01"
+],
+"formula": "H2MgO2",
+"parent_cid": null,
+"title": "Magnesium Hydroxide"
+},
+"750": {
+"atc": [
+"B05CX03"
+],
+"formula": "C2H5NO2",
+"parent_cid": 750,
+"title": "Glycine"
+},
+"753": {
+"atc": [
+"A06AG04",
+"A06AX01"
+],
+"formula": "C3H8O3",
+"parent_cid": 753,
+"title": "Glycerol"
+},
+"754": {
+"atc": [],
+"formula": "C3H9O6P",
+"parent_cid": 754,
+"title": "Glyceryl 1-phosphate"
+},
+"75593290": {
+"atc": [],
+"formula": "C16H16N2O6",
+"parent_cid": 75593290,
+"title": "Desidustat"
+},
+"757": {
+"atc": [],
+"formula": "C2H4O3",
+"parent_cid": 757,
+"title": "Glycolic Acid"
+},
+"7628": {
+"atc": [
+"S02AA03"
+],
+"formula": "BH3O3",
+"parent_cid": null,
+"title": "Boric Acid"
+},
+"7638": {
+"atc": [
+"D11AX13"
+],
+"formula": "C13H12O2",
+"parent_cid": 7638,
+"title": "Monobenzone"
+},
+"767": {
+"atc": [],
+"formula": "CH2O3",
+"parent_cid": 767,
+"title": "Carbonic Acid"
+},
+"76965765": {
+"atc": [],
+"formula": "C12H28Cl2K2N2O14S",
+"parent_cid": null,
+"title": "Glucosamine sulfate potassium chloride"
+},
+"7699": {
+"atc": [
+"R05DB01"
+],
+"formula": "C30H53NO11",
+"parent_cid": 7699,
+"title": "Benzonatate"
+},
+"774": {
+"atc": [],
+"formula": "C5H9N3",
+"parent_cid": 774,
+"title": "Histamine"
+},
+"77991": {
+"atc": [
+"N06DA03"
+],
+"formula": "C14H22N2O2",
+"parent_cid": 77991,
+"title": "Rivastigmine"
+},
+"77993": {
+"atc": [
+"N02CC06"
+],
+"formula": "C22H26N2O2S",
+"parent_cid": 77993,
+"title": "Eletriptan"
+},
+"77999": {
+"atc": [
+"A10BG02"
+],
+"formula": "C18H19N3O3S",
+"parent_cid": 77999,
+"title": "Rosiglitazone"
+},
+"78000": {
+"atc": [],
+"formula": "C16H31N2O8P",
+"parent_cid": 65028,
+"title": "Tamiflu"
+},
+"784": {
+"atc": [
+"A01AB02",
+"D08AX01",
+"D11AX25",
+"S02AA06"
+],
+"formula": "H2O2",
+"parent_cid": null,
+"title": "Hydrogen Peroxide"
+},
+"785": {
+"atc": [
+"D11AX11"
+],
+"formula": "C6H6O2",
+"parent_cid": 785,
+"title": "Hydroquinone"
+},
+"80278": {
+"atc": [],
+"formula": "C3H7K2O6P",
+"parent_cid": 754,
+"title": "Potassium glycerophosphate"
+},
+"82148": {
+"atc": [
+"N06AX22"
+],
+"formula": "C15H17NO2",
+"parent_cid": 82148,
+"title": "Agomelatine"
+},
+"8223": {
+"atc": [
+"N02CA02"
+],
+"formula": "C33H35N5O5",
+"parent_cid": 8223,
+"title": "Ergotamine"
+},
+"8226": {
+"atc": [
+"G02AB01"
+],
+"formula": "C20H25N3O2",
+"parent_cid": 8226,
+"title": "Methylergometrine"
+},
+"8249": {
+"atc": [
+"A10BA01"
+],
+"formula": "C10H15N5",
+"parent_cid": 8249,
+"title": "Phenformin"
+},
+"8378": {
+"atc": [
+"A01AB08",
+"A07AA01",
+"B05CA09",
+"D06AX04",
+"D09AA01",
+"J01GB05",
+"R01AX08",
+"R02AB01",
+"S01AA03",
+"S01AA07",
+"S02AA07",
+"S03AA01"
+],
+"formula": "C23H46N6O13",
+"parent_cid": 8378,
+"title": "Neomycin"
+},
+"8400": {
+"atc": [],
+"formula": "C14H12O2",
+"parent_cid": 8400,
+"title": "Benzoin"
+},
+"84029": {
+"atc": [
+"J01FA09"
+],
+"formula": "C38H69NO13",
+"parent_cid": 84029,
+"title": "Clarithromycin"
+},
+"84645": {
+"atc": [],
+"formula": "C4H8MgN2O4",
+"parent_cid": 750,
+"title": "Magnesium Glycinate"
+},
+"8536": {
+"atc": [],
+"formula": "C11H10O5S",
+"parent_cid": 8536,
+"title": "1,2,3,4-Tetrahydro-2-methyl-1,4-dioxo-2-naphthalenesulfonic acid"
+},
+"8566": {
+"atc": [],
+"formula": "C18H26I3N3O9",
+"parent_cid": null,
+"title": "Meglumine Diatrizoate"
+},
+"8612": {
+"atc": [
+"N01BA04",
+"S01HA08"
+],
+"formula": "C13H19ClN2O2",
+"parent_cid": 8612,
+"title": "Chloroprocaine"
+},
+"864": {
+"atc": [
+"A16AX01"
+],
+"formula": "C8H14O2S2",
+"parent_cid": 864,
+"title": "alpha Lipoic acid"
+},
+"86763295": {
+"atc": [
+"B03AA10"
+],
+"formula": "C12H14FeO12",
+"parent_cid": 54670067,
+"title": "Ferrous Ascorbate"
+},
+"8730": {
+"atc": [
+"C10AX01"
+],
+"formula": "C15H11I4NO4",
+"parent_cid": 8730,
+"title": "D-Thyroxine"
+},
+"87479": {
+"atc": [],
+"formula": "C6H18O2Si2",
+"parent_cid": 87479,
+"title": "Pentamethylmethoxydisiloxane"
+},
+"876": {
+"atc": [],
+"formula": "C5H11NO2S",
+"parent_cid": 876,
+"title": "(+-)-Methionine"
+},
+"892": {
+"atc": [],
+"formula": "C6H12O6",
+"parent_cid": 892,
+"title": "An inositol"
+},
+"8950": {
+"atc": [],
+"formula": "C6H6Na2O7",
+"parent_cid": 311,
+"title": "Disodium Hydrogen Citrate"
+},
+"89594": {
+"atc": [
+"N07BA01"
+],
+"formula": "C10H14N2",
+"parent_cid": 89594,
+"title": "Nicotine"
+},
+"896": {
+"atc": [
+"N05CH01"
+],
+"formula": "C13H16N2O2",
+"parent_cid": 896,
+"title": "Melatonin"
+},
+"9047": {
+"atc": [
+"J01ED02"
+],
+"formula": "C11H12N4O3S",
+"parent_cid": 9047,
+"title": "Sulfalene"
+},
+"90472060": {
+"atc": [
+"A10BJ03"
+],
+"formula": "C215H347N61O65S",
+"parent_cid": 90472060,
+"title": "Lixisenatide"
+},
+"9051": {
+"atc": [
+"G03DB01"
+],
+"formula": "C21H28O2",
+"parent_cid": 9051,
+"title": "Dydrogesterone"
+},
+"91276": {
+"atc": [
+"A02BA06"
+],
+"formula": "C17H26N2O3",
+"parent_cid": 91276,
+"title": "Roxatidine"
+},
+"91663255": {
+"atc": [
+"V03AE05"
+],
+"formula": "C12H29Fe5Na2O23",
+"parent_cid": 5988,
+"title": "Succharated ferric oxide"
+},
+"92727": {
+"atc": [],
+"formula": "C37H48N4O5",
+"parent_cid": 92727,
+"title": "Lopinavir"
+},
+"9290": {
+"atc": [
+"A12AA03",
+"B05XA19",
+"D11AX03"
+],
+"formula": "C12H22CaO14",
+"parent_cid": 10690,
+"title": "Calcium Gluconate"
+},
+"9294": {
+"atc": [
+"C01CA26",
+"R01AA03",
+"R01AB05",
+"R03CA02",
+"S01FB02"
+],
+"formula": "C10H15NO",
+"parent_cid": 9294,
+"title": "Ephedrine"
+},
+"936": {
+"atc": [
+"A11HA01"
+],
+"formula": "C6H6N2O",
+"parent_cid": 936,
+"title": "Nicotinamide"
+},
+"938": {
+"atc": [
+"C04AC01",
+"C10AD02"
+],
+"formula": "C6H5NO2",
+"parent_cid": 938,
+"title": "Nicotinic Acid"
+},
+"941361": {
+"atc": [
+"N07CA03"
+],
+"formula": "C26H26F2N2",
+"parent_cid": 941361,
+"title": "Flunarizine"
+},
+"9417": {
+"atc": [
+"N06AA05"
+],
+"formula": "C23H29N3O",
+"parent_cid": 9417,
+"title": "Opipramol"
+},
+"9433": {
+"atc": [
+"R03DA05"
+],
+"formula": "C16H24N10O4",
+"parent_cid": 2153,
+"title": "Aminophylline"
+},
+"9444": {
+"atc": [
+"L01BC07"
+],
+"formula": "C8H12N4O5",
+"parent_cid": 9444,
+"title": "Azacytidine"
+},
+"9552079": {
+"atc": [
+"A01AB03",
+"B05CA02",
+"D08AC02",
+"D09AA12",
+"R02AA05",
+"S01AX09",
+"S02AA09",
+"S03AA04"
+],
+"formula": "C22H30Cl2N10",
+"parent_cid": 9552079,
+"title": "Chlorhexidine"
+},
+"9552081": {
+"atc": [],
+"formula": "C34H54Cl2N10O14",
+"parent_cid": 9552079,
+"title": "Chlorhexidine Gluconate"
+},
+"9568614": {
+"atc": [
+"A02BC05"
+],
+"formula": "C17H19N3O3S",
+"parent_cid": 9568614,
+"title": "Esomeprazole"
+},
+"9571107": {
+"atc": [
+"J01MA15"
+],
+"formula": "C18H20FN5O4",
+"parent_cid": 9571107,
+"title": "Gemifloxacin"
+},
+"9574768": {
+"atc": [
+"J05AF13"
+],
+"formula": "C21H29N6O5P",
+"parent_cid": 9574768,
+"title": "Tenofovir Alafenamide"
+},
+"9578005": {
+"atc": [
+"A02BC06"
+],
+"formula": "C16H14F3N3O2S",
+"parent_cid": 9578005,
+"title": "Dexlansoprazole"
+},
+"9601226": {
+"atc": [
+"C09AA09"
+],
+"formula": "C30H46NO7P",
+"parent_cid": 9601226,
+"title": "Fosinopril"
+},
+"962": {
+"atc": [],
+"formula": "H2O",
+"parent_cid": null,
+"title": "Water"
+},
+"9651": {
+"atc": [
+"N06DA04"
+],
+"formula": "C17H21NO3",
+"parent_cid": 9651,
+"title": "(-)-Galantamine"
+},
+"9677": {
+"atc": [],
+"formula": "C28H44O3",
+"parent_cid": 9677,
+"title": "Nandrolone Decanoate"
+},
+"9690109": {
+"atc": [
+"N06BA13"
+],
+"formula": "C15H15NO2S",
+"parent_cid": 9690109,
+"title": "Armodafinil"
+},
+"969472": {
+"atc": [
+"N05CF04"
+],
+"formula": "C17H17ClN6O3",
+"parent_cid": 969472,
+"title": "Eszopiclone"
+},
+"978": {
+"atc": [
+"D02BA01"
+],
+"formula": "C7H7NO2",
+"parent_cid": 978,
+"title": "4-Aminobenzoic Acid"
+},
+"9782": {
+"atc": [
+"A07EA04",
+"C05AA05",
+"D07AC01",
+"D07XC01",
+"H02AB01",
+"R01AD06",
+"R03BA04",
+"S01BA06",
+"S01CB04",
+"S02BA07",
+"S03BA03"
+],
+"formula": "C22H29FO5",
+"parent_cid": 9782,
+"title": "Betamethasone"
+},
+"9811704": {
+"atc": [
+"A10BF01"
+],
+"formula": "C25H43NO18",
+"parent_cid": 9811704,
+"title": "Acarbose"
+},
+"9811834": {
+"atc": [],
+"formula": "C24H29NO5",
+"parent_cid": 9811834,
+"title": "Sacubitril"
+},
+"9817450": {
+"atc": [],
+"formula": "C9H12N4O3Zn",
+"parent_cid": 439224,
+"title": "Polaprezinc"
+},
+"9821849": {
+"atc": [],
+"formula": "C26H33NO2",
+"parent_cid": 9821849,
+"title": "Abiraterone Acetate"
+},
+"9822750": {
+"atc": [
+"C08CA17"
+],
+"formula": "C20H25ClN2O5",
+"parent_cid": 9822750,
+"title": "Levamlodipine"
+},
+"9823820": {
+"atc": [
+"L01EX08"
+],
+"formula": "C21H19ClN4O4",
+"parent_cid": 9823820,
+"title": "Lenvatinib"
+},
+"9826451": {
+"atc": [
+"A10BG04"
+],
+"formula": "C24H24N4O5S",
+"parent_cid": 9826451,
+"title": "Lobeglitazone"
+},
+"9835049": {
+"atc": [],
+"formula": "C7H11N3O6S",
+"parent_cid": 9835049,
+"title": "Avibactam"
+},
+"9837124": {
+"atc": [],
+"formula": "C4H8FeN2O4",
+"parent_cid": 750,
+"title": "Ferrous glycinate"
+},
+"9837243": {
+"atc": [
+"N03AX23"
+],
+"formula": "C11H20N2O2",
+"parent_cid": 9837243,
+"title": "Brivaracetam"
+},
+"9838022": {
+"atc": [
+"N02AX06"
+],
+"formula": "C14H23NO",
+"parent_cid": 9838022,
+"title": "Tapentadol"
+},
+"9846332": {
+"atc": [
+"D07AC12"
+],
+"formula": "C22H27ClF2O5",
+"parent_cid": 9846332,
+"title": "Halometasone"
+},
+"9850038": {
+"atc": [
+"J01MA24"
+],
+"formula": "C19H21FN2O4",
+"parent_cid": 9850038,
+"title": "Levonadifloxacin"
+},
+"9854073": {
+"atc": [
+"L01CD04"
+],
+"formula": "C45H57NO14",
+"parent_cid": 9854073,
+"title": "Cabazitaxel"
+},
+"9854489": {
+"atc": [
+"R01AD12",
+"R03BA09"
+],
+"formula": "C27H29F3O6S",
+"parent_cid": 9854489,
+"title": "Fluticasone Furoate"
+},
+"9863672": {
+"atc": [
+"S01EX07"
+],
+"formula": "C15H18FN3O2S",
+"parent_cid": 9863672,
+"title": "Ripasudil"
+},
+"9863827": {
+"atc": [
+"D06AX14"
+],
+"formula": "C21H21N3O3",
+"parent_cid": 9863827,
+"title": "Ozenoxacin"
+},
+"9865528": {
+"atc": [
+"G04BD12"
+],
+"formula": "C21H24N4O2S",
+"parent_cid": 9865528,
+"title": "Mirabegron"
+},
+"9867642": {
+"atc": [],
+"formula": "C21H19ClFNO4S",
+"parent_cid": 9867642,
+"title": "Laropiprant"
+},
+"9868491": {
+"atc": [
+"S01EE05"
+],
+"formula": "C25H34F2O5",
+"parent_cid": 9868491,
+"title": "Tafluprost"
+},
+"9869929": {
+"atc": [
+"G04BE10"
+],
+"formula": "C23H26ClN7O3",
+"parent_cid": 9869929,
+"title": "Avanafil"
+},
+"9870652": {
+"atc": [
+"C09CA10"
+],
+"formula": "C27H31N7OS",
+"parent_cid": 9870652,
+"title": "Fimasartan"
+},
+"9870843": {
+"atc": [
+"J01DD16"
+],
+"formula": "C19H18N6O5S3",
+"parent_cid": 9870843,
+"title": "Cefditoren"
+},
+"9871419": {
+"atc": [
+"B01AC24"
+],
+"formula": "C23H28F2N6O4S",
+"parent_cid": 9871419,
+"title": "Ticagrelor"
+},
+"9871420": {
+"atc": [],
+"formula": "C26H38N2O9",
+"parent_cid": 9871420,
+"title": "Remogliflozin Etabonate"
+},
+"9875401": {
+"atc": [
+"B01AF01"
+],
+"formula": "C19H18ClN3O5S",
+"parent_cid": 9875401,
+"title": "Rivaroxaban"
+},
+"9878": {
+"atc": [
+"C05AA06",
+"D07AB06",
+"D07XB04",
+"D10AA01",
+"S01BA07",
+"S01CB05"
+],
+"formula": "C22H29FO4",
+"parent_cid": 9878,
+"title": "Fluorometholone"
+},
+"9881504": {
+"atc": [
+"N03AF04"
+],
+"formula": "C15H14N2O2",
+"parent_cid": 9881504,
+"title": "Eslicarbazepine"
+},
+"9882105": {
+"atc": [
+"L01AB02"
+],
+"formula": "C6H14O8S2",
+"parent_cid": 9882105,
+"title": "Treosulfan"
+},
+"9887053": {
+"atc": [],
+"formula": "C8H14N2O4Pt",
+"parent_cid": null,
+"title": "cis-oxalato-trans-l-1,2-diaminocyclohexaneplatinum(II)"
+},
+"9887712": {
+"atc": [
+"A10BK01"
+],
+"formula": "C21H25ClO6",
+"parent_cid": 9887712,
+"title": "Dapagliflozin"
+},
+"9903482": {
+"atc": [],
+"formula": "C11H16N4O4",
+"parent_cid": 9903482,
+"title": "N-Acetyl-L-carnosine"
+},
+"9906855": {
+"atc": [
+"A02BC07"
+],
+"formula": "C18H21N3O3S",
+"parent_cid": 9906855,
+"title": "(+)-Rabeprazole"
+},
+"9912": {
+"atc": [
+"C04AD02"
+],
+"formula": "C19H26N6O6",
+"parent_cid": 9913,
+"title": "Xanthinol Nicotinate"
+},
+"9913": {
+"atc": [],
+"formula": "C13H21N5O4",
+"parent_cid": 9913,
+"title": "Xanthinol"
+},
+"9913767": {
+"atc": [
+"B01AC27"
+],
+"formula": "C26H32N4O4S",
+"parent_cid": 9913767,
+"title": "Selexipag"
+},
+"9915886": {
+"atc": [
+"M03BX05"
+],
+"formula": "C27H33NO10S",
+"parent_cid": 9915886,
+"title": "Thiocolchicoside"
+},
+"9924495": {
+"atc": [
+"N03AX22"
+],
+"formula": "C23H15N3O",
+"parent_cid": 9924495,
+"title": "Perampanel"
+},
+"9926791": {
+"atc": [
+"L04AF01"
+],
+"formula": "C16H20N6O",
+"parent_cid": 9926791,
+"title": "Tofacitinib"
+},
+"9931954": {
+"atc": [
+"L01XK03"
+],
+"formula": "C19H18FN3O",
+"parent_cid": 9931954,
+"title": "Rucaparib"
+},
+"9952916": {
+"atc": [],
+"formula": "C25H39NO3",
+"parent_cid": 9952916,
+"title": "Cetilistat"
+},
+"9966051": {
+"atc": [
+"N06AX26"
+],
+"formula": "C18H22N2S",
+"parent_cid": 9966051,
+"title": "Vortioxetine"
+}
+}
