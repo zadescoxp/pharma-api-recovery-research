@@ -1,0 +1,37 @@
+{
+  "products": 253973,
+  "top50_product_coverage_pct": 60.74,
+  "top50_gated": 19,
+  "top50_gate_classes": {
+    "pass": 31,
+    "antimicrobial": 16,
+    "hormone": 1,
+    "biologic": 1,
+    "controlled": 1
+  },
+  "top50_passing": 31,
+  "top50_passing_with_supported_route": 17,
+  "top50_passing_recover_supported": 4,
+  "top50_passing_crude_supported": 16,
+  "top50_passing_without_any_evidence": [
+    "aceclofenac",
+    "cetirizine",
+    "chlorphenamine maleate",
+    "domperidone",
+    "levosulpiride",
+    "mecobalamin",
+    "mefenamic acid",
+    "montelukast",
+    "nimesulide",
+    "ondansetron",
+    "phenylephrine",
+    "rabeprazole",
+    "telmisartan"
+  ],
+  "kb_rows": 44,
+  "kb_grade_counts": {
+    "A": 41,
+    "B": 3
+  },
+  "kb_distinct_dois": 36
+}
