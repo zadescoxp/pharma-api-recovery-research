@@ -1,0 +1,74 @@
+api,products,route,status,gap
+paracetamol,17585,stability,none,no API-specific post-expiry stability study; SLEP class prior used
+aceclofenac,9126,recover_and_purify,none,no Grade-A study found in the logged search
+aceclofenac,9126,crude_extract_industrial,none,no Grade-A study found in the logged search
+aceclofenac,9126,stability,none,no API-specific post-expiry stability study; SLEP class prior used
+domperidone,9019,recover_and_purify,none,no Grade-A study found in the logged search
+domperidone,9019,crude_extract_industrial,none,no Grade-A study found in the logged search
+domperidone,9019,stability,none,no API-specific post-expiry stability study; SLEP class prior used
+rabeprazole,7350,recover_and_purify,none,no Grade-A study found in the logged search
+rabeprazole,7350,crude_extract_industrial,none,no Grade-A study found in the logged search
+rabeprazole,7350,stability,none,no API-specific post-expiry stability study; SLEP class prior used
+levocetirizine,6207,recover_and_purify,none,no Grade-A study found in the logged search
+levocetirizine,6207,stability,none,no API-specific post-expiry stability study; SLEP class prior used
+diclofenac,6047,recover_and_purify,none,no Grade-A study found in the logged search
+diclofenac,6047,stability,none,no API-specific post-expiry stability study; SLEP class prior used
+pantoprazole,5909,recover_and_purify,none,no Grade-A study found in the logged search
+pantoprazole,5909,stability,none,no API-specific post-expiry stability study; SLEP class prior used
+glimepiride,5308,recover_and_purify,none,no Grade-A study found in the logged search
+glimepiride,5308,stability,none,no API-specific post-expiry stability study; SLEP class prior used
+montelukast,4925,recover_and_purify,none,no Grade-A study found in the logged search
+montelukast,4925,crude_extract_industrial,none,no Grade-A study found in the logged search
+telmisartan,4328,recover_and_purify,none,no Grade-A study found in the logged search
+telmisartan,4328,crude_extract_industrial,none,no Grade-A study found in the logged search
+telmisartan,4328,stability,none,no API-specific post-expiry stability study; SLEP class prior used
+mecobalamin,4047,recover_and_purify,none,no Grade-A study found in the logged search
+mecobalamin,4047,crude_extract_industrial,none,no Grade-A study found in the logged search
+mecobalamin,4047,stability,none,no API-specific post-expiry stability study; SLEP class prior used
+chlorphenamine maleate,3920,recover_and_purify,none,no Grade-A study found in the logged search
+chlorphenamine maleate,3920,crude_extract_industrial,none,no Grade-A study found in the logged search
+chlorphenamine maleate,3920,stability,none,no API-specific post-expiry stability study; SLEP class prior used
+ambroxol,3463,recover_and_purify,none,no Grade-A study found in the logged search
+ambroxol,3463,stability,none,no API-specific post-expiry stability study; SLEP class prior used
+nimesulide,3392,recover_and_purify,none,no Grade-A study found in the logged search
+nimesulide,3392,crude_extract_industrial,none,no Grade-A study found in the logged search
+nimesulide,3392,stability,none,no API-specific post-expiry stability study; SLEP class prior used
+amlodipine,2833,recover_and_purify,none,no Grade-A study found in the logged search
+amlodipine,2833,stability,none,no API-specific post-expiry stability study; SLEP class prior used
+mefenamic acid,2695,recover_and_purify,none,no Grade-A study found in the logged search
+mefenamic acid,2695,crude_extract_industrial,none,no Grade-A study found in the logged search
+mefenamic acid,2695,stability,none,no API-specific post-expiry stability study; SLEP class prior used
+pregabalin,2614,crude_extract_industrial,none,no Grade-A study found in the logged search
+pregabalin,2614,stability,none,no API-specific post-expiry stability study; SLEP class prior used
+ondansetron,2528,recover_and_purify,none,no Grade-A study found in the logged search
+ondansetron,2528,crude_extract_industrial,none,no Grade-A study found in the logged search
+ondansetron,2528,stability,none,no API-specific post-expiry stability study; SLEP class prior used
+rosuvastatin,2524,recover_and_purify,none,no Grade-A study found in the logged search
+rosuvastatin,2524,crude_extract_industrial,candidate,only Grade-B or non-waste (fresh API) evidence
+rosuvastatin,2524,stability,none,no API-specific post-expiry stability study; SLEP class prior used
+atorvastatin,2503,recover_and_purify,none,no Grade-A study found in the logged search
+atorvastatin,2503,stability,none,no API-specific post-expiry stability study; SLEP class prior used
+omeprazole,2403,recover_and_purify,none,no Grade-A study found in the logged search
+omeprazole,2403,stability,none,no API-specific post-expiry stability study; SLEP class prior used
+guaifenesin,2362,stability,none,no API-specific post-expiry stability study; SLEP class prior used
+thiocolchicoside,2131,recover_and_purify,none,no Grade-A study found in the logged search
+thiocolchicoside,2131,stability,none,no API-specific post-expiry stability study; SLEP class prior used
+etoricoxib,2003,recover_and_purify,none,no Grade-A study found in the logged search
+etoricoxib,2003,stability,none,no API-specific post-expiry stability study; SLEP class prior used
+phenylephrine,1923,recover_and_purify,none,no Grade-A study found in the logged search
+phenylephrine,1923,crude_extract_industrial,none,no Grade-A study found in the logged search
+phenylephrine,1923,stability,none,no API-specific post-expiry stability study; SLEP class prior used
+levosulpiride,1760,recover_and_purify,none,no Grade-A study found in the logged search
+levosulpiride,1760,crude_extract_industrial,none,no Grade-A study found in the logged search
+levosulpiride,1760,stability,none,no API-specific post-expiry stability study; SLEP class prior used
+cetirizine,1663,recover_and_purify,none,no Grade-A study found in the logged search
+cetirizine,1663,crude_extract_industrial,none,no Grade-A study found in the logged search
+cetirizine,1663,stability,none,no API-specific post-expiry stability study; SLEP class prior used
+hydrochlorothiazide,1643,recover_and_purify,none,no Grade-A study found in the logged search
+hydrochlorothiazide,1643,stability,none,no API-specific post-expiry stability study; SLEP class prior used
+metoprolol succinate,1606,recover_and_purify,none,no Grade-A study found in the logged search
+metoprolol succinate,1606,stability,none,no API-specific post-expiry stability study; SLEP class prior used
+fexofenadine,1559,recover_and_purify,none,no Grade-A study found in the logged search
+fexofenadine,1559,stability,none,no API-specific post-expiry stability study; SLEP class prior used
+losartan,825,crude_extract_industrial,none,no Grade-A study found in the logged search
+gabapentin,1386,stability,none,no API-specific post-expiry stability study; SLEP class prior used
