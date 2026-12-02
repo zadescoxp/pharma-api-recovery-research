@@ -1,0 +1,23 @@
+{
+ "doi": "10.1016/j.rechem.2026.103904",
+ "title": "Expired omeprazole as a time-dependent corrosion inhibitor for AISI 1018 steel: adsorption, interfacial evolution, and film stability",
+ "journal": "Results in Chemistry",
+ "year": 2026,
+ "authors": [
+  "Noriega, Omar Alejandro González",
+  "Nicolás, Alejandro Flores",
+  "Pérez, César Augusto García",
+  "Cárdenas, María Yesenia Díaz",
+  "Larios, Ana Karen Gálvez",
+  "Valis, Atenas Salome Medrano",
+  "Chavarín, Jorge Uruchurtu",
+  "Campos, Elsa Carmina Menchaca"
+ ],
+ "type": "journal-article",
+ "abstract": "This study examines the effectiveness of expired omeprazole as a corrosion inhibitor for carbon steel evaluated in 0.1 M Na₂SO₄ + 3 wt.% NaCl solution over 72 h at different concentrations (25, 50, 75, and 100 ppm). Omeprazole was characterized using FTIR and UV–Vis spectroscopy, which confirmed the presence of functional groups and chromophores associated with the expired drug. The identified functional groups, including aromatic rings and heteroatom-containing moieties, may contribute to the adsorption of the inhibitor on the steel surface through electron-donation mechanisms. The electrochemical tests included open-circuit potential (OCP), potentiodynamic polarization (PDP), linear polarization resistance (LPR), and electrochemical impedance spectroscopy (EIS). The electrochemical results demonstrated that the inhibitor behaves as an anodic-type corrosion inhibitor, and that the corrosion resistance depended on both inhibitor concentration and immersion time, with the optimum performance obtained at 75 ppm, reaching inhibition efficiencies of 70% and 66% according to LPR and EIS, respectively. The Frumkin isotherm provided the most consistent description among the adsorption models evaluated, with the best Frumkin fit obtained for LPR at 48 h (R 2 = 0.9134). The positive interaction parameter suggests possible attractive lateral interactions between neighboring adsorbed inhibitor species. Surface characterization using SEM and EDS revealed a significant reduction in corrosion damage in the presence of the inhibitor. Density functional theory (DFT) calculations identified the most reactive adsorption centers of expired omeprazole, supporting the proposed adsorption and corrosion inhibition mechanism.",
+ "abstract_source": "openalex",
+ "pmid": null,
+ "is_oa": true,
+ "crossref_status": 200,
+ "oa_url": "https://doi.org/10.1016/j.rechem.2026.103904"
+}

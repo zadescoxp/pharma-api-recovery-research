@@ -1,0 +1,16 @@
+{
+ "doi": "10.1016/j.ijpharm.2021.120235",
+ "title": "Blockchain Medledger: Hyperledger fabric enabled drug traceability system for counterfeit drugs in pharmaceutical industry",
+ "journal": "International Journal of Pharmaceutics",
+ "year": 2021,
+ "authors": [
+  "Uddin, Mueen"
+ ],
+ "type": "journal-article",
+ "abstract": "Counterfeit drugs are one of the most severe threats to the pharmaceutical industry. World Health Organization (WHO) highlights that nearly 1035% of the drugs, i.e., one out of ten medicines produced in the least developing countries, are counterfeit and have serious side effects on human lives. The upsurge in online and Internet-based pharmacies has made the safety and security of the drug supply chain process more intricate and complicated. This research proposes a new and novel track and trace blockchain-enabled Medledger system that leverages the Hyperledger Fabric blockchain platform using chaincodes (smart contracts). The proposed Medledger system helps to efficiently and securely execute drug supply chain transactions in a fabric enabled private permissioned distributed network of different pharmaceutical stakeholders. Our proposed traceability solution diminishes the need for a trusted centralized authority, intermediaries and provides transaction records, enhancing efficiency and safety with high integrity, reliability, and security that reduces the likelihood of meddling with stored data on the Medledger. Chaincodes are designed, coded, and implemented using sequence diagrams to govern and control the interaction amongst the participating stakeholders in the drug supply chain ecosystem. The proposed system perpetually stores and records all activities, events, and transactions on the blockchain's immutable Medledger linked with peer-to-peer decentralized file systems such as IPFS, Swarm, filecoin, etc. for storing and providing maximum transparency and traceability. We provide an insight into some of the ongoing implementation challenges for the hyperledger fabric platform. Finally, we discuss open challenges that serve as future research directions to improve the drug traceability solutions further.",
+ "abstract_source": "europepmc",
+ "pmid": "33549813",
+ "is_oa": false,
+ "crossref_status": 200,
+ "oa_url": null
+}

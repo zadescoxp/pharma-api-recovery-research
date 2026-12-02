@@ -1,0 +1,20 @@
+{
+ "doi": "10.1002/jps.20636",
+ "title": "Stability profiles of drug products extended beyond labeled expiration dates",
+ "journal": "Journal of Pharmaceutical Sciences",
+ "year": 2006,
+ "authors": [
+  "Lyon, Robbe C.",
+  "Taylor, Jeb S.",
+  "Porter, Donna A.",
+  "Prasanna, Hullahalli R.",
+  "Hussain, Ajaz S."
+ ],
+ "type": "journal-article",
+ "abstract": "The American Medical Association has questioned whether expiration dating markedly underestimates the actual shelf life of drug products. Results from the shelf life extension program (SLEP) have been evaluated to provide extensive data to address this issue. The SLEP has been administered by the Food and Drug Administration for the United States Department of Defense (DOD) for 20 years. This program probably contains the most extensive source of pharmaceutical stability data extant. This report summarizes extended stability profiles for 122 different drug products (3,005 different lots). The drug products were categorized into five groups based on incidence of initial extension failures and termination failures (extended lot eventually failed upon re-testing). Based on testing and stability assessment, 88% of the lots were extended at least 1 year beyond their original expiration date for an average extension of 66 months, but the additional stability period was highly variable. The SLEP data supports the assertion that many drug products, if properly stored, can be extended past the expiration date. Due to the lot-to-lot variability, the stability and quality of extended drug products can only be assured by periodic testing and systematic evaluation of each lot.",
+ "abstract_source": "europepmc",
+ "pmid": "16721796",
+ "is_oa": true,
+ "crossref_status": 200,
+ "oa_url": "https://zenodo.org/record/1229249"
+}

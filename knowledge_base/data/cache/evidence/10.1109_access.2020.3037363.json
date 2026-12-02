@@ -1,0 +1,19 @@
+{
+ "doi": "10.1109/access.2020.3037363",
+ "title": "Blockchain-Based Verifiable Tracking of Resellable Returned Drugs",
+ "journal": "IEEE Access",
+ "year": 2020,
+ "authors": [
+  "Debe, Mazin",
+  "Salah, Khaled",
+  "Jayaraman, Raja",
+  "Arshad, Junaid"
+ ],
+ "type": "journal-article",
+ "abstract": "An enormous amount of drug supply is regularly wasted due to several reasons related to incorrect prescription, purchase of unnecessary quantities, drug intolerance, allergy, or interactions. On the other hand, these medicines may be needed by patients who cannot afford to purchase them. To address this challenge, we propose a fully decentralized solution that governs the return and redistribution of unused drugs that are fit for usage. Our approach exploits the decentralized blockchain technology, smart contracts, and decentralized storage systems such as the Interplanetary File Systems (IPFS). We develop a system that provides the ability for customers as well as pharmacies to return re-usable, resellable drugs for donation or resale at a lower price. The proposed scheme tracks the production of drugs from manufacturers to traders that subsequently sell them to customers. Unused drugs can be returned after approval by specialized entities and then redistributed. In particular, we present the decentralized system architecture and implement a prototype on a test Ethereum blockchain platform to present the suggested workflow. Further, we provide system evaluation focused on assessing system functionality, performance, execution cost, and security of smart contracts and their robustness. We have also made our smart contracts code publicly available on Github.",
+ "abstract_source": "openalex",
+ "pmid": null,
+ "is_oa": true,
+ "crossref_status": 200,
+ "oa_url": "https://ieeexplore.ieee.org/ielx7/6287639/8948470/09256263.pdf"
+}
