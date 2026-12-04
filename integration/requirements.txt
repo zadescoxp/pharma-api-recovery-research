@@ -1,0 +1,10 @@
+fastapi>=0.110
+uvicorn>=0.29
+python-multipart>=0.0.9
+rapidfuzz
+pandas
+numpy
+# optional, for the photo path (P1 OCR):
+# paddlepaddle
+# paddleocr>=3.0
+# opencv-python-headless
