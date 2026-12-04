@@ -86,6 +86,74 @@ def build_features(api_map, apis, prods, kb):
     return key, feats
 
 
+def make_context(api_map, kb, key, feats, weights, threshold=THRESHOLD) -> dict:
+    """Everything route_product needs, built once (reused by the integration service)."""
+    amap = api_map.set_index("api_name_raw")
+    return {
+        "fidx": {(r.api, r.route): r for r in feats.itertuples()},
+        "ev": kb[kb.supports_route | kb.grade.eq("B")],
+        "amap": amap,
+        "verdict": {n: classify_ingredient(r.api_name_clean, r.atc_codes.split(";"),
+                                           r.atc_who_combination.split(";"))
+                    for n, r in amap.iterrows()},
+        "key": key, "weights": weights, "threshold": threshold,
+    }
+
+
+def route_product(pid, names: list[str], form: str, ctx: dict) -> dict:
+    """Gate, score and route one product given its dataset ingredient names and dosage form."""
+    fidx, ev, amap, verdict = ctx["fidx"], ctx["ev"], ctx["amap"], ctx["verdict"]
+    key, weights, threshold = ctx["key"], ctx["weights"], ctx["threshold"]
+    n_api = len(names)
+    g = gate_product([verdict[n] for n in names])
+    rec = {"product_id": pid, "dosage_form": form, "n_api": n_api, "gate_passed": g["passed"],
+           "gate_reason": g["reason"] or "", "route": "", "route_status": "", "route_reason": "",
+           "feasibility_score": "", "anchor_api": "", "evidence_ids": "",
+           **{c: "" for c in CRITERIA}}
+    if not g["passed"]:
+        rec.update(route="safe_disposal", route_status="gate", route_reason=g["reason"])
+        return rec
+    atcs = [amap.loc[n, "atc_codes"].split(";") for n in names]
+    formulas = [amap.loc[n, "molecular_formula"] for n in names]
+    if all(is_inorganic_mineral(f) for f in formulas):
+        rec.update(route="mineral_agriculture", route_status="candidate",
+                   route_reason="inorganic Ca/Mg/Zn/Fe/K salt; no Grade-A agronomic study in KB")
+        return rec
+    if all(any(c.startswith("A11") for c in a) for a in atcs):
+        rec.update(route="compost", route_status="candidate",
+                   route_reason="vitamins only (ATC A11); low recovery value; no Grade-A study in KB")
+        return rec
+    M = matrix_score(form, n_api)
+    best = None
+    for n in names:
+        kapi = key.get(n)
+        if not kapi:
+            continue
+        for route in ("recover_and_purify", "crude_extract_industrial"):
+            f = fidx.get((kapi, route))
+            if f is None or f.status == "none":
+                continue
+            S = f.S_api if pd.notna(f.S_api) else (SLEP_PRIOR if is_solid(form) else 0.0)
+            crit = {"S": S, "M": M, "Y": f.Y, "P": f.P, "V": f.V, "E": f.E, "D": f.D}
+            sc = score(crit, weights)
+            rank = (f.status == "supported", sc)
+            if best is None or rank > best[0]:
+                best = (rank, route, kapi, f.status, sc, crit)
+    if best is None:
+        rec.update(route="safe_disposal", route_status="no_evidence", route_reason="no_reuse_evidence")
+        return rec
+    _, route, kapi, status, sc, crit = best
+    ids = ev[(ev.api == kapi) & (ev.route == route)].evidence_id.unique().tolist()
+    rec.update(feasibility_score=sc, anchor_api=kapi, evidence_ids=";".join(ids),
+               **{c: round(v, 4) for c, v in crit.items()})
+    if sc < threshold:
+        rec.update(route="safe_disposal", route_status="below_threshold",
+                   route_reason=f"best option {route} ({status}) scored {sc} < {threshold}")
+    else:
+        rec.update(route=route, route_status=status, route_reason="")
+    return rec
+
+
 def main():
     run(write=True)
 
@@ -99,65 +167,10 @@ def run(weights: dict | None = None, threshold: float = THRESHOLD, write: bool =
     key, feats = build_features(api_map, apis, prods, kb)
     if write:
         feats.to_csv(OUT / "api_route_features.csv", index=False)
-    fidx = {(r.api, r.route): r for r in feats.itertuples()}
-    ev = kb[kb.supports_route | kb.grade.eq("B")]
-
-    amap = api_map.set_index("api_name_raw")
-    verdict = {n: classify_ingredient(r.api_name_clean, r.atc_codes.split(";"), r.atc_who_combination.split(";"))
-               for n, r in amap.iterrows()}
+    ctx = make_context(api_map, kb, key, feats, weights, threshold)
     prods = prods.set_index("product_id", drop=False)
-    rows = []
-    for pid, names in apis.groupby("product_id", sort=False)["api_name_normalized"]:
-        names = list(names)
-        p = prods.loc[pid]
-        form, n_api = p.dosage_form, len(names)
-        g = gate_product([verdict[n] for n in names])
-        rec = {"product_id": pid, "dosage_form": form, "n_api": n_api, "gate_passed": g["passed"],
-               "gate_reason": g["reason"] or "", "route": "", "route_status": "", "route_reason": "",
-               "feasibility_score": "", "anchor_api": "", "evidence_ids": "",
-               **{c: "" for c in CRITERIA}}
-        if not g["passed"]:
-            rec.update(route="safe_disposal", route_status="gate", route_reason=g["reason"])
-            rows.append(rec); continue
-        atcs = [amap.loc[n, "atc_codes"].split(";") for n in names]
-        formulas = [amap.loc[n, "molecular_formula"] for n in names]
-        if all(is_inorganic_mineral(f) for f in formulas):
-            rec.update(route="mineral_agriculture", route_status="candidate",
-                       route_reason="inorganic Ca/Mg/Zn/Fe/K salt; no Grade-A agronomic study in KB")
-            rows.append(rec); continue
-        if all(any(c.startswith("A11") for c in a) for a in atcs):
-            rec.update(route="compost", route_status="candidate",
-                       route_reason="vitamins only (ATC A11); low recovery value; no Grade-A study in KB")
-            rows.append(rec); continue
-        M = matrix_score(form, n_api)
-        best = None
-        for n in names:
-            kapi = key.get(n)
-            if not kapi:
-                continue
-            for route in ("recover_and_purify", "crude_extract_industrial"):
-                f = fidx.get((kapi, route))
-                if f is None or f.status == "none":
-                    continue
-                S = f.S_api if pd.notna(f.S_api) else (SLEP_PRIOR if is_solid(form) else 0.0)
-                crit = {"S": S, "M": M, "Y": f.Y, "P": f.P, "V": f.V, "E": f.E, "D": f.D}
-                sc = score(crit, weights)
-                rank = (f.status == "supported", sc)
-                if best is None or rank > best[0]:
-                    best = (rank, route, kapi, f.status, sc, crit)
-        if best is None:
-            rec.update(route="safe_disposal", route_status="no_evidence", route_reason="no_reuse_evidence")
-            rows.append(rec); continue
-        _, route, kapi, status, sc, crit = best
-        ids = ev[(ev.api == kapi) & (ev.route == route)].evidence_id.unique().tolist()
-        rec.update(feasibility_score=sc, anchor_api=kapi, evidence_ids=";".join(ids),
-                   **{c: round(v, 4) for c, v in crit.items()})
-        if sc < threshold:
-            rec.update(route="safe_disposal", route_status="below_threshold",
-                       route_reason=f"best option {route} ({status}) scored {sc} < {threshold}")
-        else:
-            rec.update(route=route, route_status=status, route_reason="")
-        rows.append(rec)
+    rows = [route_product(pid, list(names), prods.loc[pid].dosage_form, ctx)
+            for pid, names in apis.groupby("product_id", sort=False)["api_name_normalized"]]
 
     out = pd.DataFrame(rows)
     if not write:
