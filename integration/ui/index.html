@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>API Reuse Framework</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <span class="eyebrow">Expired-medicine API reuse framework</span>
+    <h1>Integrated pipeline</h1>
+    <p class="sub">Collect → identify (P1) → gate, score and route (P2) → record every step on the ledger (P3)</p>
+  </div>
+  <div class="pills">
+    <span class="pill" id="st-p1"><i></i>P1 identification</span>
+    <span class="pill" id="st-p2"><i></i>P2 assessment</span>
+    <span class="pill" id="st-p3"><i></i>P3 ledger</span>
+  </div>
+</header>
+
+<nav class="tabs" role="tablist">
+  <button class="tab active" data-tab="flow">Process an item</button>
+  <button class="tab" data-tab="catalogue">Catalogue results</button>
+</nav>
+
+<main id="flow" class="view">
+  <!-- 1 COLLECT -->
+  <section class="card step" id="step1">
+    <div class="step-h"><span class="stepnum">1</span><div><h2>Collect</h2><p>Take-back site and number of units in the returned pack lot.</p></div></div>
+    <div class="grid3">
+      <label>Record ID<input id="rid" /></label>
+      <label>Collection site<input id="site" value="TB-PUNE-014" /></label>
+      <label>Units collected<input id="units" type="number" min="1" value="30" /></label>
+    </div>
+  </section>
+
+  <!-- 2 IDENTIFY -->
+  <section class="card step" id="step2">
+    <div class="step-h"><span class="stepnum">2</span><div><h2>Identify <small>P1 · OCR + catalogue match</small></h2><p>Pick a pack photo from the public dataset, upload your own, or type a product name.</p></div></div>
+    <div class="seg" role="tablist">
+      <button class="segb active" data-src="samples">Sample photos</button>
+      <button class="segb" data-src="upload">Upload</button>
+      <button class="segb" data-src="type">Type a name</button>
+    </div>
+    <div class="src" id="src-samples"><div id="thumbs" class="thumbs"></div></div>
+    <div class="src hidden" id="src-upload">
+      <label class="drop"><input id="file" type="file" accept="image/*" /><span>Choose a medicine pack image…</span></label>
+    </div>
+    <div class="src hidden" id="src-type">
+      <form id="typeform" class="row"><input id="qname" placeholder="e.g. Glycomet 500 Tablet, Dolo 650, Pregaba 75" /><button>Match</button></form>
+      <div class="quick">Try: <a data-q="Glycomet 500 Tablet SR">Glycomet 500</a> <a data-q="Dolo 650 Tablet">Dolo 650</a> <a data-q="Losar 50 Tablet">Losar 50</a> <a data-q="Gabapin 300 Tablet">Gabapin 300</a> <a data-q="Augmentin 625 Duo Tablet">Augmentin 625</a> <a data-q="Addkay Tablet PR">Addkay (KCl)</a> <a data-q="Aquasol A Capsule">Aquasol A</a> <a data-q="Avil 25 Tablet">Avil 25</a></div>
+    </div>
+    <div id="idbusy" class="busy hidden"><span class="spin"></span><span id="idbusytext">Running OCR…</span></div>
+    <div id="idresult" class="hidden">
+      <div class="idgrid">
+        <img id="idimg" class="hidden" alt="Selected pack" />
+        <div>
+          <dl class="kv" id="ocrfields"></dl>
+          <div id="decision"></div>
+          <details><summary>Raw OCR text</summary><pre id="rawocr"></pre></details>
+        </div>
+      </div>
+      <h3>Catalogue matches</h3>
+      <div id="matches" class="matches"></div>
+    </div>
+  </section>
+
+  <!-- 3 ASSESS -->
+  <section class="card step disabled" id="step3">
+    <div class="step-h"><span class="stepnum">3</span><div><h2>Assess <small>P2 · hazard gate, feasibility score, route</small></h2><p>Computed live with the same rules used for the full 253,973-product run.</p></div></div>
+    <div id="assess" class="empty">Choose a catalogue match in step 2.</div>
+  </section>
+
+  <!-- 4 LEDGER -->
+  <section class="card step disabled" id="step4">
+    <div class="step-h"><span class="stepnum">4</span><div><h2>Record on the ledger <small>P3 · permissioned EVM</small></h2><p>Each stage hashes the shared record and writes it on-chain. Only allowed transitions are offered.</p></div></div>
+    <div id="ledger" class="empty">Assessment needed first.</div>
+  </section>
+</main>
+
+<main id="catalogue" class="view hidden">
+  <div id="cat" class="empty">Loading…</div>
+</main>
+
+<footer>Numbers in the assessment trace to <code>knowledge_base/kb/reuse_kb.csv</code> (DOI + quoted figure). “Candidate” routes have no Grade-A study for that API and are never shown as supported.</footer>
+<script src="app.js"></script>
+</body>
+</html>
