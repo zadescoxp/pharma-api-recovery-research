@@ -4,6 +4,7 @@ python-multipart>=0.0.9
 rapidfuzz
 pandas
 numpy
+requests
 # optional, for the photo path (P1 OCR):
 # paddlepaddle
 # paddleocr>=3.0

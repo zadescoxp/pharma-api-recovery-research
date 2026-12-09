@@ -7,7 +7,7 @@ LEDGER_PORT="${LEDGER_PORT:-3000}"
 APP_PORT="${APP_PORT:-8000}"
 
 if [ ! -d "$ROOT/ledger/node_modules" ]; then (cd "$ROOT/ledger" && npm install --no-audit --no-fund); fi
-python3 -c "import fastapi, uvicorn, multipart, rapidfuzz, pandas" 2>/dev/null || pip install -r "$ROOT/integration/requirements.txt"
+python3 -c "import fastapi, uvicorn, multipart, rapidfuzz, pandas, numpy, requests" 2>/dev/null || pip install -r "$ROOT/integration/requirements.txt"
 
 # P1 lookup table (gitignored, ~100 MB): build it once from the raw India CSV
 if [ ! -f "$ROOT/identification/data/processed/india_products_normalized.csv" ]; then
@@ -24,7 +24,7 @@ done
 # (reusing one store across chains makes /verify report a mismatch, correctly).
 mkdir -p "$ROOT/ledger/data"
 EVENT_STORE="$ROOT/ledger/data/events-demo-$(date +%Y%m%d-%H%M%S).jsonl"
-(cd "$ROOT/ledger" && PORT="$LEDGER_PORT" EVENT_STORE_PATH="$EVENT_STORE" npm run dev) &
+(cd "$ROOT/ledger" && HARDHAT_DISABLE_TELEMETRY_PROMPT=true PORT="$LEDGER_PORT" EVENT_STORE_PATH="$EVENT_STORE" npm run dev) &
 LEDGER_PID=$!
 trap 'kill $LEDGER_PID 2>/dev/null || true' EXIT
 
