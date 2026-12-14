@@ -1,0 +1,1171 @@
+\documentclass[12pt,a4paper]{report}
+
+% Packages
+\usepackage{times}              % Times New Roman font
+\usepackage{setspace}           % Line spacing
+\usepackage[a4paper, left=1.5in, right=1in, top=1in, bottom=1in]{geometry}
+\usepackage{titlesec}           % Chapter/section formatting
+\usepackage{fancyhdr}           % Header/Footer
+\usepackage{graphicx}           % Figures
+\usepackage{hyperref}           % Hyperlinks
+\usepackage{tocloft}            % TOC formatting
+\usepackage{lipsum}             % Dummy text (remove for real content)
+\usepackage{titlesec}
+\usepackage{etoolbox} % needed for patching TOC entries
+
+% Extra packages used only for project content (no formatting change)
+\usepackage{amsmath}            % Equations
+\usepackage{amssymb}            % \checkmark symbol
+\usepackage{float}              % [H] placement for figures and tables
+\usepackage{tikz}               % Block diagrams
+\usetikzlibrary{arrows.meta,positioning,shapes.geometric}
+\usepackage{pgfplots}           % Bar charts
+\pgfplotsset{compat=1.16}
+
+
+% Line spacing
+\onehalfspacing
+
+% Title formatting
+\titleformat{\chapter}[hang]{\bfseries\centering\LARGE}{Chapter \thechapter}{1em}{}
+\titleformat{\section}[hang]{\bfseries\Large}{\thesection}{1em}{}
+
+% Fancy Header/Footer
+\pagestyle{fancy}
+\fancyhf{}
+\lhead{\textit{Traceable Reuse of APIs from Expired Medicines}}
+\lfoot{\textit{Dept. of CSE,BMSCE}}
+\rfoot{\textit{Page \thepage}}
+
+% Make chapter pages use fancy style
+\makeatletter
+\let\ps@plain\ps@fancy
+\makeatother
+
+% Common styles for the block diagrams
+\tikzset{
+  box/.style={draw, rounded corners, align=center, minimum height=1.0cm, text width=2.6cm, font=\small},
+  smallbox/.style={draw, rounded corners, align=center, minimum height=0.8cm, text width=2.2cm, font=\footnotesize},
+  arr/.style={-{Stealth[length=2.5mm]}, thick}
+}
+
+\newcommand{\projtitle}{A Traceable Framework for Reusing Active Pharmaceutical Ingredients from Expired Medicines}
+
+\begin{document}
+
+% ---------- FRONT MATTER: ROMAN NUMBERS ----------
+\pagenumbering{roman}
+\setcounter{page}{1}
+
+% ----- Title Page -----
+\begin{titlepage}
+  \thispagestyle{empty}
+  \centering
+
+  {\Huge \textbf{A Traceable Framework for Reusing Active Pharmaceutical Ingredients from Expired Medicines}}\\[1.0cm]
+  \includegraphics[width=0.18\linewidth]{VTU-Logojpg.jpg}\\[0.9cm]
+  {\Large \textbf{MINI PROJECT REPORT}}\\[0.2cm]
+  {\large \textit{Submitted by}}\\[0.5cm]
+  {\large Student Name 1 (USN)}\\
+  {\large Student Name 2 (USN) }\\
+  {\large Student Name 3 (USN)}\\
+  {\large Student Name 4 (USN)}\\[0.7cm]
+  {\itshape in partial fulfillment for the award of the degree of}\\[0.15cm]
+  {\Large \textbf{BACHELOR OF ENGINEERING}}\\[0.2cm]
+  {\large in}\\[0.2cm]
+  {\Large \textbf{COMPUTER SCIENCE AND ENGINEERING}}\\[0.9cm]
+  {\large Under the Guidance of}\\
+  {\large \textbf{Guide name here}}\\
+  {\large Designation Here,Department of CSE, BMSCE}
+  \vfill
+  \includegraphics[width=0.18\linewidth]{bmscelogo.jpg}\\[0.5cm]
+  {\Large \textbf{B.M.S. COLLEGE OF ENGINEERING}}\\
+  {\large (Autonomous Institution under VTU)}\\
+  {\large BENGALURU - 560019}\\
+  {\large Academic Year - 2026–2027}
+
+\end{titlepage}
+% ----- Certificate -----
+\chapter*{Certificate}
+\thispagestyle{empty}
+\vspace{2cm}
+This is to certify that the mini project report entitled \textbf{\projtitle} is a bonafide work carried out by \textbf{Student Name 1 (USN: 1BMXXYYZZ), Student Name 2 (USN: 1BMXXYYZZ), Student Name 3 (USN: 1BMXXYYZZ) and Student Name 4 (USN: 1BMXXYYZZ)} in partial fulfillment of the requirements for the award of the degree of \textbf{Bachelor of Engineering} in \textbf{Computer Science and Engineering}, under my supervision during the academic year 2026–2027.The
+project report has been approved as it satisfies the academic requirements in respect of Mini
+Project (23CS5PWMIP) work prescribed for the said degree.
+
+\vspace{2cm}
+\begin{flushleft}
+Guide Signature\hspace{30mm} \hspace{50mm} HoD Signature \\
+(Guide Name) \hspace{25mm} \hspace{50mm} Dr. Kavitha Sooda
+\end{flushleft}
+\vspace{2cm}
+\begin{flushleft}
+Name and signature of Examiners along with date \\
+\vspace {1cm}
+Examiner 1 \\
+\vspace {1cm}
+Examiner 2 \\
+
+\end{flushleft}
+
+
+
+% ----- Abstract -----
+
+\chapter*{Abstract}
+\thispagestyle{empty}
+Large amounts of medicine expire every year in homes, pharmacies and hospitals. Most of it is
+thrown away or burnt, even though many expired tablets still contain most of their active
+pharmaceutical ingredient (API). Lab studies have shown that APIs such as paracetamol,
+metformin and losartan can be recovered from expired tablets with useful yields, and that
+many expired drugs work well as corrosion inhibitors for steel and copper. However, there is
+no software system that decides whether an expired medicine is safe to reuse, where it should
+go, and keeps a trustworthy record of it.
+
+This project builds such a system as a five-step software framework: (1) a photo of the
+medicine pack is read with optical character recognition (OCR) to get the name, batch number
+and expiry date; (2) the name is matched against a catalogue of 253,973 Indian medicine
+products to find its ingredients; (3) a hazard gate based on WHO ATC codes removes unsafe
+groups such as antibiotics, anticancer drugs, hormones, biologics and controlled substances;
+(4) a feasibility score, built as a weighted sum with weights from the Analytic Hierarchy
+Process (AHP), ranks the possible reuse routes; and (5) each product is sent to one of five
+fixed routes (recover and purify, crude extract for industry, mineral for agriculture,
+compost, or safe disposal). Every step is written to a blockchain ledger.
+
+No lab experiments were done. Instead, every reuse decision is backed by a published source.
+A knowledge base of 44 rows from 36 DOIs was built, with each source graded A (experimental
+study) or B (review or official source). A route is called ``supported'' only when at least
+one Grade-A study exists for that API.
+
+Results: PaddleOCR read expiry dates correctly in 71.4\% of labelled pack images, compared with
+28.6\% for Tesseract. The hazard gate passed 53.4\% of all 253,973 products and the router
+found a supported reuse route for 23.4\% of them. The AHP weights were consistent
+(consistency ratio 0.011) and routes stayed stable under weight changes (at most 2.4\% of
+products changed route). The blockchain ledger stored 10,000 records at about 7,382 records per
+second on a local test chain, and all 29 automated tests passed. The weakest step is name matching
+(23\% top-1 accuracy).
+
+\noindent\textbf{Keywords:} expired medicines, API recovery, OCR, hazard gate, AHP,
+blockchain, traceability, circular economy.
+%-------------Declaration ----------
+\chapter*{DECLARATION}
+\thispagestyle{empty}
+We, hereby declare that the Mini Project work entitled \textbf{\projtitle} is a bonafide work and has been carried out  by us under the guidance of Faculty Name, Designation, Department of  Computer Science and Engineering, B.M.S. College of Engineering, Bengaluru, in partial  fulfillment of the requirements of the degree of Bachelor of Engineering in Computer Science  and Engineering of Visvesvaraya Technological University, Belagavi.
+I further declare that, to the best of my knowledge and belief, this project has not been  submitted either in part or in full to any other university for the award of any degree.
+\vspace{0.3cm}
+\begin{flushleft}
+Candidate details:
+\end{flushleft}
+\vspace{0.1cm}
+\begin{center}
+\begin{tabular}{|c|l|c|c|}
+\hline
+\textbf{SL. NO.} & \textbf{Student Name} & \textbf{USN} & \textbf{Student’s Signature} \\
+\hline
+1 & Student Name 1 & USN & \\
+\hline
+2 & Student Name 2 & USN & \\
+\hline
+3 & Student Name 3  & USN & \\
+\hline
+4 & Student Name 4 & USN & \\
+\hline
+\end{tabular}
+\end{center}
+\begin{flushleft}
+Place: Bengaluru \\
+Date: \\
+\end{flushleft}
+Certified that these candidates are students of Computer Science and Engineering Department  of B.M.S. College of Engineering. They have carried out the mini project work of titled “\textbf{\projtitle}”as Mini Project  work. It is in partial fulfillment for completing the requirement for the award of B.E. degree  by VTU.
+\vspace{1cm}
+\begin{flushleft}
+Guide Name: \\
+Date: \\
+Signature \\
+\end{flushleft}
+% ----- Acknowledgment -----
+\chapter*{Acknowledgment}
+\thispagestyle{empty}
+We would like to extend our heartfelt gratitude to all the people involved in completing the Mini Project report successfully. Firstly, we thank our project guide \textbf {GUIDE NAME}, Designation  of the Department of Computer Science and Engineering, B.M.S. College of Engineering, for her constant guidance and motivating suggestions throughout the project.
+\par\medskip
+We would like to show our respect to \textbf {Cluster Head Name}, Head of the Department of Computer Science and Engineering (Cluster Name), for providing us with necessary facilities and support in completing the project.
+\par\medskip
+In addition, we would like to acknowledge the valuable suggestions made by other faculties from the Department of Computer Science and Engineering along with motivation provided by our friends and colleagues. Lastly, we would like to extend our thanks to our parents for supporting and guiding us in this process.
+\newpage
+% ----- TOC, LoF, LoT -----
+\tableofcontents
+\thispagestyle{empty}
+\newpage
+\listoffigures
+\thispagestyle{empty}
+\newpage
+\listoftables
+\thispagestyle{empty}
+
+% ---------- MAIN MATTER: ARABIC NUMBERS ----------
+\clearpage
+\pagenumbering{arabic}
+\setcounter{page}{1}
+
+% ----- Chapters -----
+
+
+\titleformat{\chapter}[display]
+{\normalfont\bfseries\centering\Large}
+{\chaptername\ \thechapter}
+{0.5cm}
+{\Large}
+%======================================================================
+\chapter {Introduction}
+%======================================================================
+\section{Background}
+Every medicine has an expiry date. After this date the manufacturer no longer guarantees full
+strength, so the medicine is removed from use. Expired medicines collect in homes, pharmacies,
+hospitals and warehouses. Today they are mostly burnt, sent to landfill or, worse, flushed or
+thrown into household waste, where the drugs can reach soil and water.
+
+Two facts suggest that this is wasteful. First, stability testing done for the United States
+Shelf Life Extension Program (SLEP) found that 88\% of tested lots could be extended by at
+least one year past their printed expiry date~\cite{lyon2006}. Second, a growing number of
+laboratory studies show that the active pharmaceutical ingredient (API) inside expired
+tablets can be recovered and purified~\cite{pratama2020,yousefi2025,galindo2025}, turned into
+useful chemicals~\cite{abad2024}, or used directly as a corrosion inhibitor for metals in
+industry~\cite{vaszilcsin2012,vaszilcsin2023}.
+
+What is missing is the \emph{software} that connects these pieces. A collection centre that
+receives a bag of expired medicine needs to know: What is this medicine? Is it safe to reuse
+at all? If yes, which reuse route is best? And how can a regulator later check what happened to
+it? This project answers these questions with a single pipeline:
+\begin{center}
+collect $\rightarrow$ OCR identify $\rightarrow$ match dataset $\rightarrow$ hazard gate
+$\rightarrow$ feasibility score $\rightarrow$ route, with every step recorded on a blockchain ledger.
+\end{center}
+
+\section{Motivation}
+\begin{itemize}
+  \item \textbf{Waste of value.} Many expired solid tablets still hold most of their API.
+        Burning them destroys material that published studies show can be recovered at
+        47--81\% yield with near 100\% purity~\cite{yousefi2025}.
+  \item \textbf{Environmental harm.} Wrong disposal releases drugs into water and soil.
+        A clear, safe route for each product reduces this.
+  \item \textbf{Safety first.} Some groups, such as antibiotics (risk of antimicrobial
+        resistance), anticancer drugs, hormones and controlled substances, must never be
+        reused. A strict, rule-based filter is needed before any reuse is considered.
+  \item \textbf{Trust.} Collection sites, labs and waste handlers are different
+        organisations. A shared, tamper-evident record lets each party check the others.
+  \item \textbf{No lab needed to start.} The decision logic can be built and tested on
+        public data and published results, so a student team can deliver a working,
+        measurable system without a chemistry laboratory.
+\end{itemize}
+
+\section{Scope of the Project}
+The project is a \textbf{software framework}; it does not perform any chemical experiments.
+\begin{itemize}
+  \item \textbf{In scope:} OCR of medicine packs; matching to the Indian medicine dataset
+        (253,973 products); mapping 1,716 ingredient names to PubChem and WHO ATC codes; a
+        rule-based hazard gate; an evidence-graded knowledge base; an AHP-weighted
+        feasibility score; routing of every product to one of five fixed routes; a
+        role-controlled blockchain ledger with REST API and dashboard; and load testing.
+  \item \textbf{Out of scope:} wet-lab recovery, purity testing, regulatory approval, and
+        live deployment at a real collection site.
+  \item \textbf{Fixed routes:} recover and purify, crude extract for industry, mineral for
+        agriculture, compost, and safe disposal.
+\end{itemize}
+
+\section{Problem Statement}
+\emph{Given a photo of an expired medicine pack, design and build a system that identifies the
+medicine and its APIs, rejects hazardous medicines, scores and selects the most suitable reuse
+route using only traceable published evidence, and records every step on a tamper-evident
+ledger, then measure each part of the system against published baselines.}
+
+\section{SDG Justification}
+\textbf{Primary SDG: SDG 12 -- Responsible Consumption and Production.}
+Target 12.4 asks for the environmentally sound management of chemicals and wastes throughout
+their life cycle, and target 12.5 asks to substantially reduce waste generation through
+prevention, reduction, recycling and reuse. Expired medicines are a chemical waste stream. This
+project contributes directly by (a) finding which expired products can be recycled instead of
+burnt (a supported reuse route was found for 23.4\% of all products in the dataset), (b)
+making sure hazardous groups always go to safe disposal, and (c) giving a traceable record of
+each item's life cycle so that recycling claims can be audited.
+
+%======================================================================
+\chapter{Literature Survey}
+%======================================================================
+\section{ Summarize Literature Review }
+The survey covers four areas: (i) recovery and reuse of APIs from expired drugs, (ii) stability
+of drugs after expiry, (iii) OCR for medicine packaging, and (iv) blockchain for drug
+traceability. A systematic search on OpenAlex was used for area (i), with five query templates
+per API (recovery, corrosion, electroplating, upcycling, post-expiry stability); the queries and
+dates are logged in the project repository.
+
+\paragraph{1. Pratama et al. (2020)~\cite{pratama2020}.} This study showed that APIs can be
+recovered from unused tablets and capsules using three simple steps: solid--liquid extraction,
+filtration and crystallisation. Acetaminophen (paracetamol), tetracycline HCl and ibuprofen were
+recovered with yields of 58.7, 73.1 and 67.6 wt\%, with high HPLC purity. It proves the
+\texttt{recover\_\allowbreak{}and\_\allowbreak{}purify} route is possible but uses one fixed process with no rule for
+choosing between routes.
+
+\paragraph{2. Yousefi Seyf et al. (2025)~\cite{yousefi2025}.} The authors recovered five APIs
+(ibuprofen, acetaminophen, lamotrigine, phenobarbital, carbamazepine) from expired or unused
+products. They used thermodynamic models to screen 62 FDA-approved solvents before doing
+experiments. Recovery was 47--81\%, with purity close to 100\%. This is our main benchmark for
+recovery yield. Their model picks a solvent, not a reuse destination.
+
+\paragraph{3. Galindo-Leon et al. (2025)~\cite{galindo2025}.} This work recovered metformin
+hydrochloride and losartan potassium from expired tablets with a simple extraction protocol,
+reaching 37\% and 88\% yield. NMR, HPLC, IR and X-ray methods confirmed high purity. It is the
+Grade-A source for two of our five pilot APIs.
+
+\paragraph{4. Abad-Grillo et al. (2024)~\cite{abad2024}.} Gabapentin and pregabalin were
+extracted from expired products and converted into new value-added chemicals such as lactams
+and spiro-amines. This shows ``upcycling'' as another reuse option and supports the
+recover route for two of our pilot APIs.
+
+\paragraph{5. Barcena et al. (2017)~\cite{barcena2017}.} A teaching-lab paper in which students
+extract guaifenesin from expired cough medicine and convert it to guaifenesin acetonide. It
+shows that recovered APIs can serve as teaching and synthesis feedstock.
+
+\paragraph{6. Vaszilcsin et al. (2012)~\cite{vaszilcsin2012}.} One of the first studies to
+propose expired drugs as corrosion inhibitors for metals. Since many drug molecules contain
+N, O and S atoms and aromatic rings, they stick to metal surfaces and slow down corrosion. This
+is the basis for our \texttt{crude\_\allowbreak{}extract\_\allowbreak{}industrial} route.
+
+\paragraph{7. Vaszilcsin et al. (2023)~\cite{vaszilcsin2023}.} A review that collects the
+inhibition efficiencies of many expired drugs for different metals and acids. It also notes
+that most authors did not check whether the drug was still chemically intact. We use it as a
+Grade-B source and as a map for finding Grade-A studies.
+
+\paragraph{8. Duca et al. (2021)~\cite{duca2021}.} Expired ceftazidime (an antibiotic) was used
+as an additive in copper and nickel electroplating baths. This is a different industrial use.
+However, ceftazidime is an antimicrobial, so our hazard gate blocks it; the paper is listed to
+show that the gate can override a technically possible route for safety reasons.
+
+\paragraph{9. Al-Gorair et al. (2021)~\cite{algorair2021}.} Expired paracetamol was tested as a
+corrosion inhibitor for low-carbon steel in sulphuric acid and reached 94.2\% inhibition
+efficiency. Together with similar studies it gives paracetamol three Grade-A sources for the
+industrial route.
+
+\paragraph{10. Onyeachu et al. (2020)~\cite{onyeachu2020}.} Expired metformin was shown to be a
+good corrosion inhibitor (about 90\% efficiency) using electrochemical tests and computer
+modelling. This supports the industrial route for metformin, one of the most common drugs in
+the Indian dataset.
+
+\paragraph{11. Singh et al. (2017)~\cite{singh2017}.} Expired atorvastatin protected mild steel
+in hydrochloric acid with up to 99.08\% efficiency. Statins are widely sold in India, so such
+results increase the share of products with a supported route.
+
+\paragraph{12. Fouda et al. (2018)~\cite{fouda2018}.} Expired pantoprazole sodium was tested on
+high-carbon steel in HCl and reached 95.1\% efficiency. Pantoprazole is among the top-50 APIs by
+product count in our dataset.
+
+\paragraph{13. Lyon et al. (2006)~\cite{lyon2006}.} This paper summarises 20 years of the US
+Shelf Life Extension Program: 122 drug products and 3,005 lots. 88\% of lots were extended by
+at least one year. It is our Grade-B source for the ``stability after expiry'' criterion in the
+feasibility score.
+
+\paragraph{14. Kutty et al. (2022)~\cite{kutty2022}.} HPLC tests on expired montelukast and
+albuterol products showed that the drugs kept a large share of their labelled strength
+(about 90\% for montelukast). It gives API-specific stability evidence for montelukast.
+
+\paragraph{15. Debe et al. (2020)~\cite{debe2020}.} The authors built an Ethereum smart contract
+system with IPFS storage for returning and redistributing \emph{unused} drugs for donation or
+resale. It is the closest blockchain work to ours. Their scheme has only one outcome
+(resale/donation), no hazard classes and no API recovery.
+
+\paragraph{16. Uddin (2021)~\cite{uddin2021}.} ``Medledger'' is a Hyperledger Fabric
+track-and-trace system to fight counterfeit drugs in the forward supply chain. It shows that a
+permissioned blockchain suits known pharmaceutical actors, which supports our choice of a
+permissioned design, but it has no return or reuse flow.
+
+\paragraph{17. Saistha and Sridevi (2025)~\cite{saistha2025}.} A YOLOv8 system that finds and
+reads expiry dates on 1,000 photos of medicine bottles, using image pre-processing such as
+denoising and CLAHE contrast enhancement. It reports an F1 of 95.7\%. This is our baseline for
+expiry-date reading, although it works on bottles while our images are blister strips.
+
+\paragraph{18. Koponen et al. (2022)~\cite{koponen2022}.} A systematic review of machine-vision
+methods for reading codes printed on products (expiry, batch). It lists common problems such
+as curved and shiny surfaces, low contrast and dot-matrix print; all of these are present on
+medicine blister packs.
+
+\paragraph{19. Smith (2007)~\cite{smith2007}.} Describes the design of the Tesseract OCR
+engine. Tesseract is the classic open-source OCR tool and is used in this project as the
+baseline engine.
+
+\paragraph{20. Du et al. (2020)~\cite{du2020}.} Introduces PP-OCR, the ultra-lightweight OCR
+system behind PaddleOCR, which first detects text boxes and then recognises the text in each
+box. It is the OCR engine used in our identification module.
+
+\paragraph{21. Saaty (1980)~\cite{saaty1980}.} Introduces the Analytic Hierarchy Process (AHP),
+a method that turns simple pairwise judgements (``A is 3 times as important as B'') into
+weights, and checks that the judgements are consistent. We use it to set the weights of the
+feasibility score.
+
+\paragraph{22. Kim et al. (2023)~\cite{kim2023}.} Describes PubChem, the public chemical
+database. We use PubChem compound IDs (CIDs) to give every ingredient name a single,
+standard identity.
+
+\paragraph{23. WHO ATC/DDD Index~\cite{whoatc}.} The WHO Anatomical Therapeutic Chemical (ATC)
+system groups drugs by body system and drug class (for example J01 = antibacterials for
+systemic use, L01 = antineoplastic agents). Our hazard gate is written as exact rules over these
+codes.
+
+\subsection*{Summary and research gap}
+Table~\ref{tab:gap} compares the main prior works by what they cover. Each prior work covers
+one layer, at most two. None combines identification, a hazard gate, a choice among several
+reuse routes, graded evidence and a traceable record. Filling this gap is the aim of this
+project.
+
+\begin{table}[H]
+\centering
+\caption{Capability comparison with prior work (\checkmark\ = present, -- = absent, P = partial)}
+\label{tab:gap}
+\footnotesize
+\begin{tabular}{|l|c|c|c|c|c|}
+\hline
+\textbf{Work} & \textbf{Identify} & \textbf{Trace} & \textbf{Hazard gate} & \textbf{Route choice} & \textbf{Evidence grade} \\
+\hline
+Debe et al.~\cite{debe2020}        & --  & \checkmark & P  & --  & -- \\
+Uddin~\cite{uddin2021}             & --  & \checkmark & -- & --  & -- \\
+Saistha \& Sridevi~\cite{saistha2025} & \checkmark & -- & -- & -- & -- \\
+Pratama et al.~\cite{pratama2020}  & --  & -- & -- & -- & -- \\
+Yousefi Seyf et al.~\cite{yousefi2025} & -- & -- & -- & P & -- \\
+Galindo-Leon et al.~\cite{galindo2025} & -- & -- & -- & -- & -- \\
+Vaszilcsin et al.~\cite{vaszilcsin2023} & -- & -- & -- & -- & P \\
+Lyon et al. (SLEP)~\cite{lyon2006} & --  & P  & P  & --  & \checkmark \\
+\hline
+\textbf{This project}              & \checkmark & \checkmark & \checkmark & \checkmark & \checkmark \\
+\hline
+\end{tabular}
+\end{table}
+
+%======================================================================
+\chapter{Software and Hardware Requirement Specification }
+%======================================================================
+\section{Software Requirements }
+\subsection*{Functional requirements}
+\begin{enumerate}
+  \item The system shall read a medicine pack image and extract the product name, batch number
+        and expiry date.
+  \item The system shall return the top three matching products from the Indian medicine
+        dataset, with their APIs, strengths and dosage form.
+  \item The system shall map each API name to a PubChem CID and WHO ATC code(s).
+  \item The system shall reject any product containing a hazardous ingredient, and record the
+        reason.
+  \item The system shall compute a feasibility score in $[0,1]$ for every allowed route, and
+        choose exactly one of the five fixed routes.
+  \item The system shall label each route as \emph{supported} or \emph{candidate} according
+        to the evidence rules.
+  \item The system shall record every life-cycle step (collected, identified, gated, tested,
+        recovered, dispatched, disposed) on a ledger, allow only the right role to write each
+        step, and let an auditor verify the stored records.
+\end{enumerate}
+
+\subsection*{Non-functional requirements}
+\begin{itemize}
+  \item \textbf{Traceability:} every number in the knowledge base has a DOI or official URL.
+  \item \textbf{Privacy:} only hashes and counts are stored on-chain; names and details stay
+        off-chain.
+  \item \textbf{Performance:} the ledger must handle a 10,000-record batch load.
+  \item \textbf{Reproducibility:} the whole pipeline can be re-run with one script.
+\end{itemize}
+
+\subsection*{Software stack}
+\begin{table}[H]
+\centering
+\caption{Software used in the project}
+\label{tab:software}
+\small
+\begin{tabular}{|l|l|}
+\hline
+\textbf{Item} & \textbf{Used for} \\
+\hline
+Python 3.10+ & Identification and knowledge-base modules \\
+PaddleOCR 3.x, Tesseract & OCR engine and OCR baseline \\
+OpenCV & Image pre-processing (grayscale, denoise, contrast) \\
+RapidFuzz & Fuzzy name matching \\
+pandas & Data cleaning, gate, scoring and routing \\
+PubChem PUG-REST, WHO ATC index & Ingredient identity and ATC codes \\
+OpenAlex, Crossref APIs & Literature search and DOI metadata \\
+Node.js 20+, Express & REST API for the ledger \\
+Solidity, Hardhat, ethers.js & Smart contract, local EVM chain, testing \\
+HTML, CSS, JavaScript & Dashboard \\
+Git and GitHub & Version control and team work \\
+\hline
+\end{tabular}
+\end{table}
+
+\section{Hardware Requirements }
+The project needs only ordinary computers; no GPU or special device is required.
+\begin{table}[H]
+\centering
+\caption{Hardware requirements}
+\label{tab:hardware}
+\begin{tabular}{|l|l|}
+\hline
+\textbf{Component} & \textbf{Minimum} \\
+\hline
+Processor & 64-bit quad-core CPU (Intel i5 / AMD Ryzen 5 or similar) \\
+RAM & 8 GB (16 GB recommended for OCR on many images) \\
+Storage & 5 GB free (dataset, caches, OCR models, node packages) \\
+Camera & Any smartphone camera for pack photos \\
+Network & Internet access for first-time PubChem/WHO look-ups \\
+\hline
+\end{tabular}
+\end{table}
+
+%======================================================================
+\chapter{Design}
+%======================================================================
+\section{High Level Design }
+Figure~\ref{fig:hld} shows the overall system. The work was split into three modules, each
+owned by one team member, and joined by a single shared JSON record.
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}[node distance=0.55cm and 0.5cm]
+  \node[box] (img) {Medicine pack\\photo};
+  \node[box, right=of img] (ocr) {\textbf{OCR}\\name, batch,\\expiry};
+  \node[box, right=of ocr] (match) {\textbf{Dataset match}\\253,973\\products};
+  \node[box, below=1.1cm of match] (gate) {\textbf{Hazard gate}\\WHO ATC rules};
+  \node[box, left=of gate] (score) {\textbf{Feasibility score}\\AHP weights};
+  \node[box, left=of score] (route) {\textbf{Router}\\5 fixed routes};
+  \node[box, below=1.1cm of score, text width=10.5cm] (ledger) {\textbf{Blockchain ledger}: every step is hashed and recorded\\(smart contract + REST API + dashboard)};
+  \node[box, right=0.5cm of gate, text width=2.2cm] (kb) {\textbf{Knowledge base}\\44 graded rows};
+  \draw[arr] (img) -- (ocr);
+  \draw[arr] (ocr) -- (match);
+  \draw[arr] (match) -- (gate);
+  \draw[arr] (gate) -- (score);
+  \draw[arr] (score) -- (route);
+  \draw[arr, dashed] (kb) -- (gate);
+  \draw[arr] (route) -- (route |- ledger.north);
+  \draw[arr] (score) -- (score |- ledger.north);
+  \draw[arr] (gate.south) -- (gate |- ledger.north);
+\end{tikzpicture}
+\caption{High level design of the framework}
+\label{fig:hld}
+\end{figure}
+
+\begin{itemize}
+  \item \textbf{Module 1 -- Identification (P1):} reads the pack photo with OCR and finds the
+        product in the Indian dataset.
+  \item \textbf{Module 2 -- Assessment (P2):} normalises API names, runs the hazard gate,
+        computes the feasibility score using the knowledge base, and picks a route.
+  \item \textbf{Module 3 -- Traceability (P3):} hashes the shared record after each step and
+        writes it to the blockchain ledger; offers a REST API and a dashboard.
+\end{itemize}
+
+\section{ Detailed Design }
+\subsection{Shared record}
+All modules read and write one JSON record. Module 1 fills \texttt{identification}, Module 2
+fills \texttt{assessment}, and the lab/dispatch steps fill \texttt{quantities}.
+{\footnotesize
+\begin{verbatim}
+{
+ "record_id": "uuid",
+ "identification": {"apis": [{"name": "metformin",
+      "pubchem_cid": 4091, "atc": "A10BA02", "strength_mg": 500}],
+      "dosage_form": "tablet"},
+ "assessment": {"gate": {"passed": true, "reason": null},
+      "feasibility_score": 0.71, "route": "recover_and_purify",
+      "evidence_ids": ["doi:..."]},
+ "quantities": {"units_tested": 5, "units_recovered": 20,
+      "units_left": 5}
+}
+\end{verbatim}
+}
+
+\subsection{Identification module}
+\begin{enumerate}
+  \item \textbf{Pre-processing:} the image is converted to grayscale, denoised and
+        contrast-enhanced; a threshold version is also produced (Figure~\ref{fig:prep}).
+  \item \textbf{OCR:} PaddleOCR finds text boxes and reads each line.
+  \item \textbf{Field extraction:} regular expressions pull out the batch number
+        (e.g.\ ``B.No.'') and expiry date (e.g.\ ``EXP 08/2024'').
+  \item \textbf{Name-line selection and matching:} the most likely product-name line is
+        compared with every product name using RapidFuzz; the top three are returned.
+  \item \textbf{Confidence decision:} the score sets a band -- high ($\geq 0.85$), medium
+        ($0.65$--$0.849$), low ($0.50$--$0.649$) or unmatched; only high matches that also
+        agree on strength and dosage form are accepted automatically, the rest go to manual
+        review.
+\end{enumerate}
+
+\subsection{Assessment module}
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}[node distance=0.6cm]
+  \node[smallbox] (in) {Product with\\APIs + ATC};
+  \node[diamond, draw, aspect=2, align=center, font=\footnotesize, right=0.7cm of in, inner sep=1pt] (g) {Any hazardous\\ingredient?};
+  \node[smallbox, right=0.9cm of g] (sd) {safe disposal\\(gate)};
+  \node[diamond, draw, aspect=2, align=center, font=\footnotesize, below=0.8cm of g, inner sep=1pt] (min) {All inorganic\\Ca/Mg/Zn/Fe/K?};
+  \node[smallbox, right=0.9cm of min] (ma) {mineral\\agriculture};
+  \node[diamond, draw, aspect=2, align=center, font=\footnotesize, below=0.8cm of min, inner sep=1pt] (vit) {All vitamins\\(ATC A11)?};
+  \node[smallbox, right=0.9cm of vit] (co) {compost};
+  \node[smallbox, below=0.8cm of vit, text width=4.2cm] (sc) {Score each route with evidence;\\pick best status, then highest $F$};
+  \node[diamond, draw, aspect=2, align=center, font=\footnotesize, below=0.7cm of sc, inner sep=1pt] (th) {$F \geq 0.5$?};
+  \node[smallbox, right=0.9cm of th] (rt) {chosen route};
+  \node[smallbox, left=0.9cm of th] (sd2) {safe disposal};
+  \draw[arr] (in) -- (g);
+  \draw[arr] (g) -- node[above, font=\footnotesize]{yes} (sd);
+  \draw[arr] (g) -- node[left, font=\footnotesize]{no} (min);
+  \draw[arr] (min) -- node[above, font=\footnotesize]{yes} (ma);
+  \draw[arr] (min) -- node[left, font=\footnotesize]{no} (vit);
+  \draw[arr] (vit) -- node[above, font=\footnotesize]{yes} (co);
+  \draw[arr] (vit) -- node[left, font=\footnotesize]{no} (sc);
+  \draw[arr] (sc) -- (th);
+  \draw[arr] (th) -- node[above, font=\footnotesize]{yes} (rt);
+  \draw[arr] (th) -- node[above, font=\footnotesize]{no} (sd2);
+\end{tikzpicture}
+\caption{Decision flow of the hazard gate and router}
+\label{fig:route}
+\end{figure}
+
+\paragraph{Hazard gate.} The gate is a list of exact ATC-prefix rules in five classes
+(Table~\ref{tab:gaterules}). A product fails if \emph{any} of its ingredients matches.
+Ingredients that have no ATC code and no name rule also fail, as ``unclassified'', to be on
+the safe side.
+
+\begin{table}[H]
+\centering
+\caption{Hazard gate classes (main ATC prefixes)}
+\label{tab:gaterules}
+\small
+\begin{tabular}{|l|p{8.3cm}|}
+\hline
+\textbf{Class} & \textbf{Rule (examples of ATC prefixes)} \\
+\hline
+Antimicrobial & J01, J02, J04, J05, P01--P03 and local anti-infectives (D01, D06, G01, S01A, \dots) \\
+Cytotoxic / immunosuppressant & L01, L04 \\
+Hormone & H, G03, A14, L02 \\
+Biologic & J06, J07, A10A (insulins), L03, B01AB, enzymes, vaccines, probiotics \\
+Controlled & opioid, benzodiazepine, barbiturate, Z-drug and stimulant ATC groups \\
+\hline
+\end{tabular}
+\end{table}
+
+\paragraph{Evidence rules.} Each knowledge-base row stores the DOI, grade, exact figure (yield
+\%, efficiency \%, potency \%) and a verbatim quote that is checked against the cached
+abstract. Grade A = peer-reviewed experiment on that API; Grade B = review, pharmacopoeia,
+regulator or database; Grade C (blogs, news) is never used. A route is \emph{supported} only
+with at least one Grade-A study; otherwise it is a \emph{candidate}.
+
+\subsection{Traceability module}
+Figure~\ref{fig:life} shows the allowed life-cycle states. The smart contract rejects any step
+that skips or repeats a state, and each step can only be written by its role
+(Table~\ref{tab:roles}).
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}[node distance=0.35cm and 0.45cm, st/.style={draw, rounded corners, font=\footnotesize, minimum height=0.7cm, minimum width=1.6cm}]
+  \node[st] (c) {Collected};
+  \node[st, right=of c] (i) {Identified};
+  \node[st, right=of i] (g) {Gated};
+  \node[st, right=of g] (t) {Tested};
+  \node[st, right=of t] (r) {Recovered};
+  \node[st, below=1.0cm of r] (d) {Dispatched};
+  \node[st, below=1.0cm of g, fill=gray!15] (x) {Disposed};
+  \draw[arr] (c) -- (i);
+  \draw[arr] (i) -- (g);
+  \draw[arr] (g) -- (t);
+  \draw[arr] (t) -- (r);
+  \draw[arr] (r) -- (d);
+  \draw[arr] (g) -- (x);
+  \draw[arr] (t) -- (x);
+  \draw[arr] (r.south west) -- (x.east);
+\end{tikzpicture}
+\caption{Life-cycle states enforced by the smart contract}
+\label{fig:life}
+\end{figure}
+
+\begin{table}[H]
+\centering
+\caption{Roles allowed to write each life-cycle event}
+\label{tab:roles}
+\begin{tabular}{|l|l|l|}
+\hline
+\textbf{Event} & \textbf{Contract role} & \textbf{Typical owner} \\
+\hline
+collected & COLLECTOR\_ROLE & take-back site \\
+identified & IDENTIFIER\_ROLE & OCR / matching service \\
+gated & ASSESSOR\_ROLE & hazard and routing service \\
+tested, recovered & LAB\_ROLE & approved recovery lab \\
+dispatched & DISPATCHER\_ROLE & logistics / receiver \\
+disposed & DISPOSER\_ROLE & authorised waste operator \\
+\hline
+\end{tabular}
+\end{table}
+
+Only a SHA-256 hash of the record, the stage, the actor, a timestamp and quantity counts go
+on-chain. The full record stays off-chain. This keeps medicine names and site details private
+while still letting anyone with the record prove it was not changed.
+
+%======================================================================
+\chapter{Implementation}
+%======================================================================
+Each section below describes how the design was built and how it differs from existing
+solutions.
+\section{ Proposed Methodology }
+\begin{enumerate}
+  \item \textbf{Data preparation.} The Indian medicine dataset (253,973 products; columns
+        include name, price, manufacturer, pack size and two composition slots) was parsed
+        into one row per product $\times$ ingredient (366,144 ingredient rows, 1,716 distinct
+        ingredient names). Strengths were split from names, e.g.\ ``Paracetamol (500mg)''.
+  \item \textbf{Name normalisation.} Spellings were fixed by logged rules (``sulphate''
+        $\rightarrow$ ``sulfate'', ``Amoxycillin'' $\rightarrow$ ``Amoxicillin''; 39 names
+        fixed). Each name was matched to PubChem by exact synonym, and ATC codes were taken
+        only from WHO sources.
+  \item \textbf{Knowledge base.} The literature was searched for the top 50 APIs (which cover
+        60.74\% of all products). Only sources whose quoted figure could be found in the
+        abstract or open full text were kept: 44 rows from 36 DOIs (41 Grade A, 3 Grade B).
+  \item \textbf{Gate, score and route} were run on all 253,973 products.
+  \item \textbf{Ledger.} A Solidity contract, REST API and dashboard were built and tested; a
+        10,000-record load test was run.
+  \item \textbf{Evaluation.} Each module was measured: OCR field accuracy, matching accuracy,
+        gate and route coverage, AHP consistency, weight sensitivity, and ledger
+        throughput and gas cost.
+\end{enumerate}
+
+\textbf{What is different from existing work:} instead of one fixed reuse process, every
+product is screened for safety and then sent to the best of several routes; every decision is
+tied to a graded, published source; and every step is recorded on a tamper-evident ledger.
+
+\section{ Algorithm used for Implementation }
+\subsection{Algorithm 1: Fuzzy product matching}
+\begin{enumerate}
+  \item Clean the OCR name line: upper-case, remove punctuation and extra spaces.
+  \item For every catalogue product name $p$, compute a similarity score $s(p)$ in $[0,1]$
+        with RapidFuzz (based on edit distance: the fewer insertions, deletions and
+        substitutions needed to turn one string into the other, the higher the score).
+  \item Return the three products with the highest $s(p)$ and assign a confidence band.
+\end{enumerate}
+
+\subsection{Algorithm 2: Feasibility score with AHP weights}
+For a product $p$ and a route $r$, the feasibility score is a weighted sum of seven criteria,
+each scaled to $[0,1]$:
+\begin{equation}
+F(p,r) = \sum_{i=1}^{7} w_i \, c_i(p,r), \qquad \sum_{i=1}^{7} w_i = 1
+\label{eq:F}
+\end{equation}
+The criteria are: S = stability after expiry, M = matrix complexity (single API in a solid
+tablet is easiest), Y = expected recovery yield, P = purity the destination needs, V = volume
+available, E = economic value, D = destination evidence. A criterion with no evidence scores 0
+(it is never guessed). For example, $D = \min(1, n_A/3)$, where $n_A$ is the number of Grade-A
+studies for that API and route.
+
+The weights $w_i$ come from AHP~\cite{saaty1980}. The team fills a $7\times7$ matrix $A$ where
+$a_{ij}$ says how much more important criterion $i$ is than $j$ (scale 1--9) and
+$a_{ji}=1/a_{ij}$. The weights are the normalised principal eigenvector of $A$:
+\begin{equation}
+A\,\mathbf{w} = \lambda_{\max}\,\mathbf{w}
+\end{equation}
+To check that the judgements do not contradict each other, the consistency index (CI) and
+consistency ratio (CR) are computed, with $n=7$ and random index $RI=1.32$:
+\begin{equation}
+CI = \frac{\lambda_{\max}-n}{n-1}, \qquad CR = \frac{CI}{RI}
+\end{equation}
+The judgements are accepted if $CR<0.10$. Our matrix gave $\lambda_{\max}=7.0905$,
+$CI=0.0151$ and $CR=0.0114$, which is well below the limit. The resulting weights are in
+Table~\ref{tab:weights}.
+
+\begin{table}[H]
+\centering
+\caption{AHP weights of the seven criteria}
+\label{tab:weights}
+\begin{tabular}{|c|c|c|c|c|c|c|}
+\hline
+S & M & Y & P & V & E & D \\
+\hline
+0.268 & 0.099 & 0.165 & 0.099 & 0.061 & 0.040 & 0.268 \\
+\hline
+\end{tabular}
+\end{table}
+
+\subsection{Algorithm 3: Routing}
+\begin{enumerate}
+  \item If the hazard gate fails $\rightarrow$ \texttt{safe\_\allowbreak{}disposal}.
+  \item Else if every ingredient is an inorganic Ca, Mg, Zn, Fe or K salt $\rightarrow$
+        \texttt{mineral\_\allowbreak{}agriculture}.
+  \item Else if every ingredient is a vitamin (ATC A11) $\rightarrow$ \texttt{compost}.
+  \item Else, for each route with evidence, compute $F(p,r)$ by Equation~\ref{eq:F}. Prefer
+        \emph{supported} over \emph{candidate}, then the highest $F$.
+  \item If the best $F \geq 0.5$, choose that route; otherwise \texttt{safe\_\allowbreak{}disposal}.
+\end{enumerate}
+
+\subsection{Algorithm 4: Canonical hashing and verification}
+\begin{enumerate}
+  \item Remove the \texttt{ledger} receipt field from the record (otherwise the hash would
+        depend on itself).
+  \item Write the remaining JSON with keys in a fixed (sorted) order, so the same data always
+        gives the same text.
+  \item Compute $H = \mathrm{SHA256}(\text{canonical JSON})$ and send $H$ to the contract with
+        the stage and quantities.
+  \item To verify, re-compute $H$ for every stored snapshot and compare it with the hash in
+        the matching on-chain event. Any change, deletion or re-ordering makes the check fail.
+\end{enumerate}
+
+\section{ Tools and Technologies Used  }
+\begin{itemize}
+  \item \textbf{PaddleOCR / Tesseract:} text detection and recognition on pack photos.
+  \item \textbf{OpenCV:} grayscale, denoising, contrast enhancement and thresholding.
+  \item \textbf{RapidFuzz:} fast fuzzy string matching for product names.
+  \item \textbf{pandas:} processing 253,973 products and 366,144 ingredient rows.
+  \item \textbf{PubChem and WHO ATC:} standard identity and drug class of each ingredient.
+  \item \textbf{OpenAlex and Crossref:} literature search and DOI metadata for the knowledge
+        base.
+  \item \textbf{Solidity and Hardhat:} the \texttt{MedicineLifecycleLedger} smart contract and a
+        local Ethereum-compatible (EVM) chain for testing.
+  \item \textbf{Node.js, Express and ethers.js:} the REST API that validates, hashes and writes
+        records.
+  \item \textbf{HTML/CSS/JavaScript:} the dashboard for writing events, viewing timelines and
+        verifying records.
+\end{itemize}
+
+\section{ Testing}
+Automated unit and integration tests were written for each module. All 29 tests pass
+(Table~\ref{tab:tests}).
+
+\begin{table}[H]
+\centering
+\caption{Automated tests}
+\label{tab:tests}
+\small
+\begin{tabular}{|l|p{8.3cm}|c|}
+\hline
+\textbf{Module} & \textbf{What is tested} & \textbf{Passed} \\
+\hline
+Identification & confidence bands, ambiguity margin, strength and dosage-form checks & 7/7 \\
+Hazard gate & each hazard class, multi-code substances, unclassified ingredients & 8/8 \\
+Smart contract & reuse and disposal paths, out-of-order events, wrong role, bad quantities, batch intake, role revoke & 8/8 \\
+REST API & write--read--verify, ID mismatch, API keys & 3/3 \\
+Hashing & key-order independence, receipt excluded, change detection & 3/3 \\
+\hline
+\textbf{Total} & & \textbf{29/29} \\
+\hline
+\end{tabular}
+\end{table}
+
+In addition, an end-to-end demo writes all six events of the recovery path
+(collected $\rightarrow$ dispatched) for one record and runs the integrity check, which
+returns PASS.
+
+%======================================================================
+\chapter{Result and Discussion}
+%======================================================================
+\section{OCR and identification}
+Figure~\ref{fig:prep} shows the pre-processing steps and Figure~\ref{fig:ocr} shows the text
+boxes found by PaddleOCR on a blister strip.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{figures/preprocessing.jpg}
+\caption{Image pre-processing steps on a blister pack}
+\label{fig:prep}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{figures/ocr_result.jpg}
+\caption{PaddleOCR output: detected text boxes (left) and recognised text (right)}
+\label{fig:ocr}
+\end{figure}
+
+\begin{table}[H]
+\centering
+\caption{Field extraction accuracy on 20 labelled pack images}
+\label{tab:ocr}
+\begin{tabular}{|l|c|c|}
+\hline
+\textbf{OCR engine} & \textbf{Batch no. accuracy} (n=12) & \textbf{Expiry accuracy} (n=14) \\
+\hline
+Tesseract (baseline) & 8.33\% & 28.57\% \\
+PaddleOCR (ours) & \textbf{50.00\%} & \textbf{71.43\%} \\
+\hline
+\end{tabular}
+\end{table}
+
+PaddleOCR is clearly better than Tesseract on shiny, curved blister packs (Table~\ref{tab:ocr}).
+The published YOLOv8 system~\cite{saistha2025} reports 95.7\% F1 for expiry dates, but on
+1,000 bottle images, not on blister strips, so the numbers are not directly comparable.
+
+\begin{table}[H]
+\centering
+\caption{Product matching on 13 images with a catalogue entry}
+\label{tab:match}
+\begin{tabular}{|l|c|}
+\hline
+\textbf{Metric} & \textbf{Value} \\
+\hline
+Top-1 product accuracy & 23.08\% (3/13) \\
+Top-3 product accuracy & 23.08\% (3/13) \\
+Top-1 API exact match & 46.15\% (6/13) \\
+API precision / recall / F1 & 73.68\% / 51.85\% / 60.87\% \\
+\hline
+\end{tabular}
+\end{table}
+
+Matching is the weakest step (Table~\ref{tab:match}). The errors come mainly from picking the
+wrong text line as the product name and from many products having almost the same name.
+Even when the exact product is wrong, the API is often right, which is what the later steps
+actually need.
+
+\section{Name normalisation}
+Out of 1,716 distinct ingredient names, 1,415 got a PubChem CID and 1,354 got a WHO ATC code.
+Because common names repeat across products, this covers 96.34\% of all ingredient rows with a
+CID and 93.97\% with an ATC code.
+
+\section{Hazard gate}
+\begin{table}[H]
+\centering
+\caption{Hazard gate result on all 253,973 products}
+\label{tab:gate}
+\begin{tabular}{|l|r|r|}
+\hline
+\textbf{Outcome} & \textbf{Products} & \textbf{Share} \\
+\hline
+Passed & 135,698 & 53.43\% \\
+Failed -- antimicrobial & 84,455 & 33.25\% \\
+Failed -- hormone & 10,130 & 3.99\% \\
+Failed -- unclassified ingredient & 7,575 & 2.98\% \\
+Failed -- controlled & 6,900 & 2.72\% \\
+Failed -- biologic & 5,699 & 2.24\% \\
+Failed -- cytotoxic & 3,516 & 1.38\% \\
+\hline
+\end{tabular}
+\end{table}
+About one third of the Indian market is antimicrobials, so a large share is (correctly) sent to
+safe disposal (Table~\ref{tab:gate}).
+
+\section{Routing coverage}
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+  xbar, width=0.82\linewidth, height=7cm,
+  xlabel={Share of all 253,973 products (\%)},
+  symbolic y coords={mineral - candidate,compost - candidate,crude extract - candidate,recover and purify - supported,below threshold,crude extract - supported,no evidence,gate failed},
+  ytick=data, xmin=0, xmax=55,
+  nodes near coords, nodes near coords align={horizontal},
+  every node near coord/.append style={font=\footnotesize, /pgf/number format/fixed, /pgf/number format/precision=2},
+  yticklabel style={font=\footnotesize}, bar width=9pt,
+  enlarge y limits=0.08
+]
+\addplot[fill=gray!60] coordinates {
+ (0.05,mineral - candidate) (0.13,compost - candidate) (0.99,crude extract - candidate)
+ (1.23,recover and purify - supported) (1.56,below threshold) (22.21,crude extract - supported)
+ (27.27,no evidence) (46.57,gate failed)};
+\end{axis}
+\end{tikzpicture}
+\caption{Final route of every product (``gate failed'', ``no evidence'' and ``below threshold'' all go to safe disposal)}
+\label{fig:routes}
+\end{figure}
+
+A supported reuse route was found for 59,537 products (23.44\%) and a candidate route for
+2,958 more (1.16\%) (Figure~\ref{fig:routes}). The 27.27\% marked ``no evidence'' passed the
+gate but no published study exists for their APIs. These gaps are reported as a result, not
+filled with guesses: for example 13 of the 31 safe top-50 APIs (such as aceclofenac,
+domperidone, cetirizine and telmisartan) have no usable study yet.
+
+\section{Case study: five pilot APIs}
+\begin{table}[H]
+\centering
+\caption{Route chosen for the five pilot APIs}
+\label{tab:case}
+\begin{tabular}{|l|l|c|c|}
+\hline
+\textbf{API} & \textbf{Chosen route} & \textbf{Score $F$} & \textbf{Grade-A studies} \\
+\hline
+Paracetamol & crude\_extract\_industrial & 0.951 & 3 \\
+Metformin & crude\_extract\_industrial & 0.857 & 2 \\
+Losartan & recover\_and\_purify & 0.738 & 1 \\
+Gabapentin & crude\_extract\_industrial & 0.768 & 1 \\
+Pregabalin & recover\_and\_purify & 0.558 & 1 \\
+\hline
+\end{tabular}
+\end{table}
+All five pilots pass the gate and get a supported route (Table~\ref{tab:case}). Losartan goes to
+recovery because of its high published yield (88\%), while metformin, with only 37\% recovery
+yield, goes to the industrial (corrosion inhibitor) route where more studies exist.
+
+\section{Sensitivity of the weights}
+To check that the result does not depend too much on the chosen weights:
+\begin{itemize}
+  \item Multiplying any one weight by 0.5, 0.8, 1.2 or 1.5 changed the route of at most
+        2.44\% of products (largest effect: halving stability S).
+  \item Using equal weights changed 1.55\% of routes; setting economic value E to zero
+        changed 0.89\%.
+  \item In 2,000 random weight draws, paracetamol, metformin and losartan kept their route
+        in 100\% of draws near the AHP weights; pregabalin, the closest case, kept it in
+        88.7\%.
+\end{itemize}
+So the routing is stable. A small check of the score against published recovery yields for five
+APIs gave a weak correlation (Spearman 0.10); with only five points this cannot confirm or
+reject the score, and more experimental data is needed.
+
+\section{Blockchain ledger}
+Figure~\ref{fig:dash} shows the dashboard after a full recovery path was written and verified.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.85\linewidth]{figures/dashboard.jpg}
+\caption{Ledger dashboard: record writer (left) and verified item timeline (right)}
+\label{fig:dash}
+\end{figure}
+
+\begin{table}[H]
+\centering
+\caption{Ledger load test (10,000 records, local Hardhat EVM)}
+\label{tab:load}
+\begin{tabular}{|l|r|}
+\hline
+\textbf{Metric} & \textbf{Result} \\
+\hline
+Records / batches & 10,000 / 200 batches of 50 \\
+Total time & 1.355 s \\
+Throughput & 7,382 records/s \\
+Mean / p95 batch latency & 4.36 ms / 5.33 ms \\
+Mean gas per collected record & 52,246 \\
+Full recovery path (6 events) & 289,446 gas \\
+Gate-and-dispose path (4 events) & 203,889 gas \\
+\hline
+\end{tabular}
+\end{table}
+Throughput is computed as
+\begin{equation}
+\text{Throughput} = \frac{\text{records written}}{\text{total time}} = \frac{10{,}000}{1.355\ \text{s}} \approx 7{,}382\ \text{records/s}.
+\end{equation}
+These numbers come from a single-machine development chain (Table~\ref{tab:load}). They show
+that the contract is cheap and correct, but they are not a claim about a real multi-node
+network, where latency will be higher. Compared with Debe et al.~\cite{debe2020}, our ledger
+adds a hazard gate step, several end routes, quantity tracking (tested / recovered / left) and
+role-based access per stage.
+
+%======================================================================
+\chapter{Conclusion and Future Work}
+%======================================================================
+\section*{Conclusion}
+This project built and tested a complete software framework that takes a photo of an expired
+medicine and decides, safely and traceably, what should happen to it. The main points are:
+\begin{itemize}
+  \item PaddleOCR reads expiry dates far better than Tesseract on blister packs (71.4\% vs
+        28.6\%).
+  \item A strict WHO-ATC hazard gate removes 46.6\% of products, mostly antibiotics, so they
+        always go to safe disposal.
+  \item An AHP-weighted score (CR = 0.011) and evidence-graded knowledge base find a
+        supported reuse route for 23.4\% of the 253,973 products, and the result is stable
+        under weight changes.
+  \item A permissioned blockchain ledger records each step with role checks and integrity
+        verification, handling 10,000 records in about 1.4 s on a local chain.
+  \item Missing evidence is reported openly: 27.3\% of products are safe but have no
+        published reuse study yet, which tells researchers where lab work is most needed.
+\end{itemize}
+
+\section*{Limitations and future work}
+\begin{itemize}
+  \item \textbf{Weak product matching (23\% top-1).} Use the batch, strength and manufacturer
+        fields in ranking, train a model to pick the name line, and collect a larger
+        labelled image set.
+  \item \textbf{Small OCR test set (20 images).} Label several hundred pack photos and add
+        a YOLO-style text detector for expiry and batch fields.
+  \item \textbf{Evidence gaps.} 13 safe top-50 APIs have no study; partner with a chemistry lab
+        to test the highest-volume ones first.
+  \item \textbf{Proxy data.} Economic value uses retail price; controlled substances use ATC
+        classes instead of the Indian NDPS schedule. Replace both with official data.
+  \item \textbf{Local chain only.} Repeat the load test on a multi-node consortium network and
+        add institutional login (OIDC/mTLS) and hardware key storage.
+  \item \textbf{Only two composition slots} in the dataset, so some combination products may
+        be incomplete; cross-check with the US FDA label dataset.
+\end{itemize}
+
+
+
+\clearpage
+\newpage
+\newpage
+\renewcommand{\bibname}{References}
+\addcontentsline{toc}{chapter}{References}
+
+\begin{thebibliography}{99}
+
+\bibitem{pratama2020}
+D.~E. Pratama \emph{et al.}, ``Recovery of active pharmaceutical ingredients from unused solid dosage-form drugs,'' \textit{ACS Omega}, 2020, doi:10.1021/acsomega.0c03878.
+
+\bibitem{yousefi2025}
+J.~Yousefi Seyf \emph{et al.}, ``Valorization of pharmaceutical waste by recovery of active pharmaceutical ingredients from expired or unused finished pharmaceutical products with thermodynamic modeling,'' \textit{Organic Process Research \& Development}, 2025, doi:10.1021/acs.oprd.5c00093.
+
+\bibitem{galindo2025}
+L.~Galindo-Leon \emph{et al.}, ``Recycling of active pharmaceutical ingredients metformin hydrochloride and losartan potassium from expired medications and crystal structure of a new losartan polymorphic form,'' \textit{Journal of Pharmaceutical and Biomedical Analysis}, 2025, doi:10.1016/j.jpba.2025.117090.
+
+\bibitem{abad2024}
+T.~Abad-Grillo \emph{et al.}, ``Chemical upcycling of expired pharmaceuticals as a source of value-added chemicals for organic synthesis and medicinal chemistry,'' \textit{Molecules}, vol.~29, no.~20, p.~4811, 2024, doi:10.3390/molecules29204811.
+
+\bibitem{barcena2017}
+H.~Barcena \emph{et al.}, ``Chemical upcycling of expired drugs: Synthesis of guaifenesin acetonide,'' \textit{Journal of Chemical Education}, 2017, doi:10.1021/acs.jchemed.6b00671.
+
+\bibitem{vaszilcsin2012}
+N.~Vaszilcsin \emph{et al.}, ``Corrosion inhibitors from expired drugs,'' \textit{International Journal of Pharmaceutics}, 2012, doi:10.1016/j.ijpharm.2012.04.015.
+
+\bibitem{vaszilcsin2023}
+N.~Vaszilcsin \emph{et al.}, ``Efficiency of expired drugs used as corrosion inhibitors: A review,'' \textit{Materials}, vol.~16, p.~5555, 2023, doi:10.3390/ma16165555.
+
+\bibitem{duca2021}
+D.-A. Duca \emph{et al.}, ``Recycling of expired Ceftamil drug as additive in the copper and nickel electrodeposition from acid baths,'' \textit{International Journal of Environmental Research and Public Health}, vol.~18, p.~9476, 2021, doi:10.3390/ijerph18189476.
+
+\bibitem{algorair2021}
+A.~S. Al-Gorair \emph{et al.}, ``Expired paracetamol as corrosion inhibitor for low carbon steel in sulfuric acid,'' \textit{International Journal of Electrochemical Science}, 2021, doi:10.20964/2021.07.73.
+
+\bibitem{onyeachu2020}
+I.~B. Onyeachu \emph{et al.}, ``Electrochemical and computational insights on the application of expired metformin drug as a novel inhibitor for the sweet corrosion of C1018 steel,'' \textit{ACS Omega}, 2020, doi:10.1021/acsomega.0c03364.
+
+\bibitem{singh2017}
+P.~Singh \emph{et al.}, ``Expired atorvastatin drug as corrosion inhibitor for mild steel in hydrochloric acid solution,'' \textit{International Journal of Industrial Chemistry}, 2017, doi:10.1007/s40090-017-0120-5.
+
+\bibitem{fouda2018}
+A.~S. Fouda \emph{et al.}, ``Expired drug (pantoprazole sodium) as a corrosion inhibitor for high carbon steel in hydrochloric acid solution,'' \textit{International Journal of Electrochemical Science}, 2018, doi:10.20964/2018.07.33.
+
+\bibitem{lyon2006}
+R.~C. Lyon \emph{et al.}, ``Stability profiles of drug products extended beyond labeled expiration dates,'' \textit{Journal of Pharmaceutical Sciences}, 2006, doi:10.1002/jps.20636.
+
+\bibitem{kutty2022}
+R.~G. Kutty \emph{et al.}, ``Determination of albuterol and montelukast post-expiry drug strength by HPLC,'' \textit{Heliyon}, 2022, doi:10.1016/j.heliyon.2022.e10104.
+
+\bibitem{debe2020}
+M.~Debe, K.~Salah, R.~Jayaraman and J.~Arshad, ``Blockchain-based verifiable tracking of resellable returned drugs,'' \textit{IEEE Access}, 2020, doi:10.1109/ACCESS.2020.3037363.
+
+\bibitem{uddin2021}
+M.~Uddin, ``Blockchain Medledger: Hyperledger Fabric enabled drug traceability system for counterfeit drugs in pharmaceutical industry,'' \textit{International Journal of Pharmaceutics}, 2021, doi:10.1016/j.ijpharm.2021.120235.
+
+\bibitem{saistha2025}
+N.~Saistha and S.~Sridevi, ``Deep learning-driven expiry date recognition on medicine bottles via YOLOv8 segmentation and multi-stage image denoising,'' \textit{International Journal of Electrical and Electronics Research}, 2025, doi:10.37391/ijeer.130432.
+
+\bibitem{koponen2022}
+J.~Koponen, K.~Haataja and P.~Toivanen, ``Recent advancements in machine vision methods for product code recognition: A systematic review,'' \textit{F1000Research}, 2022, doi:10.12688/f1000research.124796.1.
+
+\bibitem{smith2007}
+R.~Smith, ``An overview of the Tesseract OCR engine,'' in \textit{Proc. 9th Int. Conf. Document Analysis and Recognition (ICDAR)}, vol.~2, 2007, doi:10.1109/ICDAR.2007.4376991.
+
+\bibitem{du2020}
+Y.~Du \emph{et al.}, ``PP-OCR: A practical ultra lightweight OCR system,'' arXiv:2009.09941, 2020.
+
+\bibitem{saaty1980}
+T.~L. Saaty, \textit{The Analytic Hierarchy Process}, McGraw-Hill, 1980.
+
+\bibitem{kim2023}
+S.~Kim \emph{et al.}, ``PubChem 2023 update,'' \textit{Nucleic Acids Research}, vol.~51, no.~D1, pp.~D1373--D1380, 2023, doi:10.1093/nar/gkac956.
+
+\bibitem{whoatc}
+WHO Collaborating Centre for Drug Statistics Methodology, \textit{ATC/DDD Index}, \url{https://atcddd.fhi.no/atc_ddd_index/}.
+
+\end{thebibliography}
+
+% ----- Appendices -----
+\newpage
+\appendix
+\renewcommand{\thechapter}{\Alph{chapter}}
+\renewcommand{\thesection}{\Roman{section}}
+
+\section {Appendix A: Similarity report, AI Generated report}
+Put the Similarity report and AI Generated Report
+\clearpage
+
+
+
+\end{document}
