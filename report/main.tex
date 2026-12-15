@@ -49,6 +49,9 @@
   arr/.style={-{Stealth[length=2.5mm]}, thick}
 }
 
+% Source line printed directly under every figure
+\newcommand{\figsource}[1]{\par\vspace{2pt}{\footnotesize\textit{Source:} #1}}
+
 \newcommand{\projtitle}{A Traceable Framework for Reusing Active Pharmaceutical Ingredients from Expired Medicines}
 
 \begin{document}
@@ -74,7 +77,7 @@
   {\large in}\\[0.2cm]
   {\Large \textbf{COMPUTER SCIENCE AND ENGINEERING}}\\[0.9cm]
   {\large Under the Guidance of}\\
-  {\large \textbf{Guide name here}}\\
+  {\large \textbf{Jayarekha P}}\\
   {\large Designation Here,Department of CSE, BMSCE}
   \vfill
   \includegraphics[width=0.18\linewidth]{bmscelogo.jpg}\\[0.5cm]
@@ -85,9 +88,15 @@
 
 \end{titlepage}
 % ----- Certificate -----
-\chapter*{Certificate}
+\clearpage
 \thispagestyle{empty}
-\vspace{2cm}
+\begin{center}
+\includegraphics[width=0.18\linewidth]{bmscelogo.jpg}\\[0.4cm]
+{\Large \textbf{B.M.S. COLLEGE OF ENGINEERING}}\\[0.1cm]
+{\large Department of Computer Science and Engineering}\\[1.0cm]
+{\LARGE \textbf{Certificate}}
+\end{center}
+\vspace{1cm}
 This is to certify that the mini project report entitled \textbf{\projtitle} is a bonafide work carried out by \textbf{Prasanna Sharma (USN: 1BF24CS225), Priya Raj Laxmi (USN: 1BF24CS232) and Namit Raj (USN: 1BF24CS190)} in partial fulfillment of the requirements for the award of the degree of \textbf{Bachelor of Engineering} in \textbf{Computer Science and Engineering}, under my supervision during the academic year 2026–2027.The
 project report has been approved as it satisfies the academic requirements in respect of Mini
 Project (23CS5PWMIP) work prescribed for the said degree.
@@ -95,7 +104,7 @@ Project (23CS5PWMIP) work prescribed for the said degree.
 \vspace{2cm}
 \begin{flushleft}
 Guide Signature\hspace{30mm} \hspace{50mm} HoD Signature \\
-(Guide Name) \hspace{25mm} \hspace{50mm} Dr. Kavitha Sooda
+(Jayarekha P) \hspace{25mm} \hspace{50mm} Shubha Rao
 \end{flushleft}
 \vspace{2cm}
 \begin{flushleft}
@@ -149,7 +158,7 @@ blockchain, traceability, circular economy.
 %-------------Declaration ----------
 \chapter*{DECLARATION}
 \thispagestyle{empty}
-We, hereby declare that the Mini Project work entitled \textbf{\projtitle} is a bonafide work and has been carried out  by us under the guidance of Faculty Name, Designation, Department of  Computer Science and Engineering, B.M.S. College of Engineering, Bengaluru, in partial  fulfillment of the requirements of the degree of Bachelor of Engineering in Computer Science  and Engineering of Visvesvaraya Technological University, Belagavi.
+We, hereby declare that the Mini Project work entitled \textbf{\projtitle} is a bonafide work and has been carried out  by us under the guidance of Jayarekha P, Designation, Department of  Computer Science and Engineering, B.M.S. College of Engineering, Bengaluru, in partial  fulfillment of the requirements of the degree of Bachelor of Engineering in Computer Science  and Engineering of Visvesvaraya Technological University, Belagavi.
 I further declare that, to the best of my knowledge and belief, this project has not been  submitted either in part or in full to any other university for the award of any degree.
 \vspace{0.3cm}
 \begin{flushleft}
@@ -176,16 +185,19 @@ Date: \\
 Certified that these candidates are students of Computer Science and Engineering Department  of B.M.S. College of Engineering. They have carried out the mini project work of titled “\textbf{\projtitle}”as Mini Project  work. It is in partial fulfillment for completing the requirement for the award of B.E. degree  by VTU.
 \vspace{1cm}
 \begin{flushleft}
-Guide Name: \\
+Guide Name: Jayarekha P \\
 Date: \\
 Signature \\
 \end{flushleft}
+% ----- From here on: more space between header/footer and the text -----
+\newgeometry{left=1.5in, right=1in, top=0.8in, bottom=0.8in, headheight=15pt,
+            headsep=0.4in, footskip=0.55in, includehead, includefoot}
 % ----- Acknowledgment -----
 \chapter*{Acknowledgment}
 \thispagestyle{empty}
-We would like to extend our heartfelt gratitude to all the people involved in completing the Mini Project report successfully. Firstly, we thank our project guide \textbf {GUIDE NAME}, Designation  of the Department of Computer Science and Engineering, B.M.S. College of Engineering, for her constant guidance and motivating suggestions throughout the project.
+We would like to extend our heartfelt gratitude to all the people involved in completing the Mini Project report successfully. Firstly, we thank our project guide \textbf{Jayarekha P}, Designation  of the Department of Computer Science and Engineering, B.M.S. College of Engineering, for the constant guidance and motivating suggestions throughout the project.
 \par\medskip
-We would like to show our respect to \textbf {Cluster Head Name}, Head of the Department of Computer Science and Engineering (Cluster Name), for providing us with necessary facilities and support in completing the project.
+We would like to show our respect to \textbf{Shubha Rao}, Head of the Department of Computer Science and Engineering, for providing us with necessary facilities and support in completing the project.
 \par\medskip
 In addition, we would like to acknowledge the valuable suggestions made by other faculties from the Department of Computer Science and Engineering along with motivation provided by our friends and colleagues. Lastly, we would like to extend our thanks to our parents for supporting and guiding us in this process.
 \newpage
@@ -514,8 +526,7 @@ Network & Internet access for first-time PubChem/WHO look-ups \\
 \chapter{Design}
 %======================================================================
 \section{High Level Design }
-Figure~\ref{fig:hld} shows the overall system. The work was split into three modules, each
-owned by one team member, and joined by a single shared JSON record.
+The overall system is shown below.
 
 \begin{figure}[H]
 \centering
@@ -540,7 +551,11 @@ owned by one team member, and joined by a single shared JSON record.
 \end{tikzpicture}
 \caption{High level design of the framework}
 \label{fig:hld}
+\figsource{Drawn by the authors.}
 \end{figure}
+
+\noindent Figure~\ref{fig:hld} shows the overall system. The work was split into three modules, each
+owned by one team member, and joined by a single shared JSON record.
 
 \begin{itemize}
   \item \textbf{Module 1 -- Identification (P1):} reads the pack photo with OCR and finds the
@@ -587,6 +602,7 @@ fills \texttt{assessment}, and the lab/dispatch steps fill \texttt{quantities}.
 \end{enumerate}
 
 \subsection{Assessment module}
+The decision flow of the assessment module is shown below.
 \begin{figure}[H]
 \centering
 \begin{tikzpicture}[node distance=0.6cm]
@@ -614,7 +630,11 @@ fills \texttt{assessment}, and the lab/dispatch steps fill \texttt{quantities}.
 \end{tikzpicture}
 \caption{Decision flow of the hazard gate and router}
 \label{fig:route}
+\figsource{Drawn by the authors.}
 \end{figure}
+
+\noindent Figure~\ref{fig:route} shows the order of the checks: the hazard gate first, then the two
+special routes (mineral and compost), and finally the feasibility score with its 0.5 threshold.
 
 \paragraph{Hazard gate.} The gate is a list of exact ATC-prefix rules in five classes
 (Table~\ref{tab:gaterules}). A product fails if \emph{any} of its ingredients matches.
@@ -646,9 +666,7 @@ regulator or database; Grade C (blogs, news) is never used. A route is \emph{sup
 with at least one Grade-A study; otherwise it is a \emph{candidate}.
 
 \subsection{Traceability module}
-Figure~\ref{fig:life} shows the allowed life-cycle states. The smart contract rejects any step
-that skips or repeats a state, and each step can only be written by its role
-(Table~\ref{tab:roles}).
+The life-cycle states allowed by the ledger are shown below.
 
 \begin{figure}[H]
 \centering
@@ -671,7 +689,12 @@ that skips or repeats a state, and each step can only be written by its role
 \end{tikzpicture}
 \caption{Life-cycle states enforced by the smart contract}
 \label{fig:life}
+\figsource{Drawn by the authors from the \texttt{MedicineLifecycleLedger} contract.}
 \end{figure}
+
+\noindent Figure~\ref{fig:life} shows the allowed life-cycle states. The smart contract rejects any step
+that skips or repeats a state, and each step can only be written by its role
+(Table~\ref{tab:roles}).
 
 \begin{table}[H]
 \centering
@@ -848,22 +871,31 @@ returns PASS.
 \chapter{Result and Discussion}
 %======================================================================
 \section{OCR and identification}
-Figure~\ref{fig:prep} shows the pre-processing steps and Figure~\ref{fig:ocr} shows the text
-boxes found by PaddleOCR on a blister strip.
+Each pack photo is first cleaned up and then read by the OCR engine.
 
 \begin{figure}[H]
 \centering
 \includegraphics[width=\linewidth]{figures/preprocessing.jpg}
 \caption{Image pre-processing steps on a blister pack}
 \label{fig:prep}
+\figsource{Output of the project's OpenCV pre-processing step on a pack photo from the public
+Roboflow tablet image dataset used in this project.}
 \end{figure}
+
+\noindent Figure~\ref{fig:prep} shows the pre-processing steps: grayscale, denoising, contrast
+enhancement and thresholding. These make faint or shiny print easier to read.
 
 \begin{figure}[H]
 \centering
 \includegraphics[width=\linewidth]{figures/ocr_result.jpg}
 \caption{PaddleOCR output: detected text boxes (left) and recognised text (right)}
 \label{fig:ocr}
+\figsource{Output of the project's identification module (PaddleOCR) on the same Roboflow
+dataset image.}
 \end{figure}
+
+\noindent Figure~\ref{fig:ocr} shows the text boxes found by PaddleOCR on the blister strip. The
+product name, strength, batch number and expiry date are all detected.
 
 \begin{table}[H]
 \centering
@@ -932,6 +964,7 @@ About one third of the Indian market is antimicrobials, so a large share is (cor
 safe disposal (Table~\ref{tab:gate}).
 
 \section{Routing coverage}
+The final route of every product in the dataset is shown below.
 \begin{figure}[H]
 \centering
 \begin{tikzpicture}
@@ -953,10 +986,12 @@ safe disposal (Table~\ref{tab:gate}).
 \end{tikzpicture}
 \caption{Final route of every product (``gate failed'', ``no evidence'' and ``below threshold'' all go to safe disposal)}
 \label{fig:routes}
+\figsource{Authors' analysis of the A--Z Medicines Dataset of India (253,973 products);
+values from \texttt{knowledge\_base/data/processed/route\_summary.json}.}
 \end{figure}
 
-A supported reuse route was found for 59,537 products (23.44\%) and a candidate route for
-2,958 more (1.16\%) (Figure~\ref{fig:routes}). The 27.27\% marked ``no evidence'' passed the
+\noindent As Figure~\ref{fig:routes} shows, a supported reuse route was found for 59,537 products
+(23.44\%) and a candidate route for 2,958 more (1.16\%). The 27.27\% marked ``no evidence'' passed the
 gate but no published study exists for their APIs. These gaps are reported as a result, not
 filled with guesses: for example 13 of the 31 safe top-50 APIs (such as aceclofenac,
 domperidone, cetirizine and telmisartan) have no usable study yet.
@@ -998,14 +1033,19 @@ APIs gave a weak correlation (Spearman 0.10); with only five points this cannot 
 reject the score, and more experimental data is needed.
 
 \section{Blockchain ledger}
-Figure~\ref{fig:dash} shows the dashboard after a full recovery path was written and verified.
+The ledger dashboard is shown below.
 
 \begin{figure}[H]
 \centering
 \includegraphics[width=0.85\linewidth]{figures/dashboard.jpg}
 \caption{Ledger dashboard: record writer (left) and verified item timeline (right)}
 \label{fig:dash}
+\figsource{Screenshot of the project's ledger dashboard, taken after running the demo script
+on a local Hardhat chain.}
 \end{figure}
+
+\noindent Figure~\ref{fig:dash} shows the dashboard after a full recovery path (six events) was
+written. The ``Integrity verified'' badge means every stored record matched its hash on the chain.
 
 \begin{table}[H]
 \centering
