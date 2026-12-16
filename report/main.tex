@@ -21,6 +21,12 @@
 \usetikzlibrary{arrows.meta,positioning,shapes.geometric}
 \usepackage{pgfplots}           % Bar charts
 \usepackage{pdfpages}           % Insert the similarity report PDF in Appendix A
+\usepackage{needspace}          % Keep headings from starting at the very bottom of a page
+% If a heading would start near the end of a page, move it to the next page
+\preto\section{\Needspace{8\baselineskip}}
+\preto\subsection{\Needspace{6\baselineskip}}
+\preto\subsubsection{\Needspace{5\baselineskip}}
+\preto\paragraph{\Needspace{4\baselineskip}}
 \pgfplotsset{compat=1.16}
 
 
@@ -578,6 +584,7 @@ fills \texttt{assessment}, and the lab/dispatch steps fill \texttt{quantities}.
         review.
 \end{enumerate}
 
+\Needspace{0.75\textheight}
 \subsection{Assessment module}
 The decision flow of the assessment module is shown below.
 \begin{figure}[H]
@@ -642,6 +649,7 @@ abstract. Grade A = peer-reviewed experiment on that API; Grade B = review, phar
 regulator or database; Grade C (blogs, news) is never used. A route is \emph{supported} only
 with at least one Grade-A study; otherwise it is a \emph{candidate}.
 
+\Needspace{0.4\textheight}
 \subsection{Traceability module}
 The life-cycle states allowed by the ledger are shown below.
 
@@ -847,6 +855,7 @@ returns PASS.
 %======================================================================
 \chapter{Result and Discussion}
 %======================================================================
+\Needspace{0.45\textheight}
 \section{OCR and identification}
 Each pack photo is first cleaned up and then read by the OCR engine.
 
@@ -940,6 +949,7 @@ Failed -- cytotoxic & 3,516 & 1.38\% \\
 About one third of the Indian market is antimicrobials, so a large share is (correctly) sent to
 safe disposal (Table~\ref{tab:gate}).
 
+\Needspace{0.55\textheight}
 \section{Routing coverage}
 The final route of every product in the dataset is shown below.
 \begin{figure}[H]
@@ -1009,6 +1019,7 @@ So the routing is stable. A small check of the score against published recovery 
 APIs gave a weak correlation (Spearman 0.10); with only five points this cannot confirm or
 reject the score, and more experimental data is needed.
 
+\Needspace{0.75\textheight}
 \section{Blockchain ledger}
 The ledger dashboard is shown below.
 
