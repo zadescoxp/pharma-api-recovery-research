@@ -103,10 +103,17 @@ project report has been approved as it satisfies the academic requirements in re
 Project (23CS5PWMIP) work prescribed for the said degree.
 
 \vspace{2cm}
-\begin{flushleft}
-Guide Signature\hspace{30mm} \hspace{50mm} HoD Signature \\
-(Jayarekha P) \hspace{25mm} \hspace{50mm} Shubha Rao
-\end{flushleft}
+\noindent
+\begin{tabular}{@{}l}
+Guide Signature \\
+(Jayarekha P)
+\end{tabular}
+\hfill
+\begin{tabular}{l@{}}
+HoD Signature \\
+(Shubha Rao)
+\end{tabular}
+
 \vspace{2cm}
 \begin{flushleft}
 Name and signature of Examiners along with date \\
@@ -123,39 +130,7 @@ Examiner 2 \\
 
 \chapter*{Abstract}
 \thispagestyle{empty}
-Large amounts of medicine expire every year in homes, pharmacies and hospitals. Most of it is
-thrown away or burnt, even though many expired tablets still contain most of their active
-pharmaceutical ingredient (API). Lab studies have shown that APIs such as paracetamol,
-metformin and losartan can be recovered from expired tablets with useful yields, and that
-many expired drugs work well as corrosion inhibitors for steel and copper. However, there is
-no software system that decides whether an expired medicine is safe to reuse, where it should
-go, and keeps a trustworthy record of it.
-
-This project builds such a system as a five-step software framework: (1) a photo of the
-medicine pack is read with optical character recognition (OCR) to get the name, batch number
-and expiry date; (2) the name is matched against a catalogue of 253,973 Indian medicine
-products to find its ingredients; (3) a hazard gate based on WHO ATC codes removes unsafe
-groups such as antibiotics, anticancer drugs, hormones, biologics and controlled substances;
-(4) a feasibility score, built as a weighted sum with weights from the Analytic Hierarchy
-Process (AHP), ranks the possible reuse routes; and (5) each product is sent to one of five
-fixed routes (recover and purify, crude extract for industry, mineral for agriculture,
-compost, or safe disposal). Every step is written to a blockchain ledger.
-
-No lab experiments were done. Instead, every reuse decision is backed by a published source.
-A knowledge base of 44 rows from 36 DOIs was built, with each source graded A (experimental
-study) or B (review or official source). A route is called ``supported'' only when at least
-one Grade-A study exists for that API.
-
-Results: PaddleOCR read expiry dates correctly in 71.4\% of labelled pack images, compared with
-28.6\% for Tesseract. The hazard gate passed 53.4\% of all 253,973 products and the router
-found a supported reuse route for 23.4\% of them. The AHP weights were consistent
-(consistency ratio 0.011) and routes stayed stable under weight changes (at most 2.4\% of
-products changed route). The blockchain ledger stored 10,000 records at about 7,382 records per
-second on a local test chain, and all 29 automated tests passed. The weakest step is name matching
-(23\% top-1 accuracy).
-
-\noindent\textbf{Keywords:} expired medicines, API recovery, OCR, hazard gate, AHP,
-blockchain, traceability, circular economy.
+Large amounts of medicine expire every year and are burnt or dumped, although many expired tablets still contain most of their active pharmaceutical ingredient (API). This project builds a software framework that decides, for each expired medicine, whether it is safe to reuse and where it should go. A pack photo is read with OCR, the name is matched against 253,973 Indian medicine products, a WHO ATC hazard gate removes unsafe drugs, an AHP-weighted feasibility score ranks reuse routes, and each product is sent to one of five fixed routes, with every step recorded on a permissioned blockchain ledger. Each decision is backed by published, graded evidence. PaddleOCR read expiry dates correctly in 71.4\% of test images, the gate passed 53.4\% of products, and a supported reuse route was found for 23.4\% of them. The ledger stored 10,000 records at 7,382 records per second, and all 29 automated tests passed.
 %-------------Declaration ----------
 \chapter*{DECLARATION}
 \thispagestyle{empty}
@@ -191,8 +166,8 @@ Date: \\
 Signature \\
 \end{flushleft}
 % ----- From here on: more space between header/footer and the text -----
-\newgeometry{left=1.5in, right=1in, top=0.8in, bottom=0.8in, headheight=15pt,
-            headsep=0.4in, footskip=0.55in, includehead, includefoot}
+\newgeometry{left=1.5in, right=1in, top=0.9in, bottom=0.9in, headheight=15pt,
+            headsep=0.2in, footskip=0.45in, includehead, includefoot}
 % ----- Acknowledgment -----
 \chapter*{Acknowledgment}
 \thispagestyle{empty}
@@ -225,6 +200,7 @@ In addition, we would like to acknowledge the valuable suggestions made by other
 {\chaptername\ \thechapter}
 {0.5cm}
 {\Large}
+\titlespacing*{\chapter}{0pt}{0pt}{25pt}
 %======================================================================
 \chapter {Introduction}
 %======================================================================
